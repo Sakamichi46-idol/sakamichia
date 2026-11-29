@@ -6,7 +6,7 @@
 
 <div class="card fm-settings">
 <h3>01 / フォーメーション設定</h3>
-<div class="fm-setrow"><label>列数 <select id="fmCols"><option value="1">1列</option><option value="2">2列</option><option value="3">3列</option><option value="4">4列</option><option value="5">5列</option></select></label><span>編成人数 <b id="fmTotal">18人</b></span><label><input type="checkbox" id="fmCenter" checked> センター位置を表示する</label></div>
+<div class="fm-setrow"><label>列数 <select id="fmCols"><option value="1">1列</option><option value="2">2列</option><option value="3">3列</option><option value="4">4列</option><option value="5">5列</option></select></label><span>編成人数 <b id="fmTotal">18人</b></span><label><input type="checkbox" id="fmCenter" checked> センター位置を表示する</label><label><input type="checkbox" id="fmCount" checked> 編成人数を表示する</label></div>
 <div id="fmRowCounts" class="fm-rowcounts"></div>
 <p class="fm-note">列数や人数を変更すると、現在の配置は初期化されます。</p>
 </div>
@@ -30,6 +30,6 @@
 
 </section></main>
 <footer><div class="wrap">作成内容はこの端末の中だけに保存されます。サカミチアは個人運営の非公式ファンサイトです。公式運営とは関係ありません。記事・写真・楽曲の権利は各権利者に帰属します。</div></footer>
-<dialog id="fmDlg"><div id="fmDlgBody"></div><div class="dlg-actions"><button type="button" id="fmShare">共有する</button><button type="button" id="fmDownload">ダウンロード</button><button type="button" onclick="document.getElementById('fmDlg').close()">閉じる</button></div></dialog>
+<dialog id="fmDlg"><div id="fmDlgBody"></div><div style="display:flex;gap:8px 18px;flex-wrap:wrap;margin:12px 0 2px"><label><input type="checkbox" id="fmDlgCenter" checked> センター位置を表示</label><label><input type="checkbox" id="fmDlgCount" checked> 編成人数を表示</label></div><div class="dlg-actions"><button type="button" id="fmShare">共有する</button><button type="button" id="fmDownload">ダウンロード</button><button type="button" onclick="document.getElementById('fmDlg').close()">閉じる</button></div></dialog>
 <script src="../assets/js/common.js"></script><script src="../assets/js/formation.js"></script>
 </body></html>

@@ -17,7 +17,7 @@ const familyOf = m => FAMILY[lastGroupOf(m)] || lastGroupOf(m);
 const genKeyOf = m => (m.gen > 0 ? m.gen : 99);
 const MAXROWS = 5, MAXPERROW = 12;
 let MEMBERS = [], PHOTOS = {}, BYNAME = {};
-let state = { title: "マイ坂道選抜", rows: [5, 6, 7], showCenter: true, positions: Array(18).fill(null) };
+let state = { title: "マイ坂道選抜", rows: [5, 6, 7], showCenter: true, showCount: true, positions: Array(18).fill(null) };
 let selected = null, undoStack = [];
 let fGroup = "all", fStatus = "all", fQuery = "";
 // 期の複数選択プルダウン（値は期番号の文字列の Set、選択同士は OR、空＝すべての期）
@@ -79,6 +79,9 @@ function renderSettings() {
   document.getElementById("fmCols").value = String(state.rows.length);
   document.getElementById("fmTotal").textContent = total() + "人";
   document.getElementById("fmCenter").checked = state.showCenter;
+  document.getElementById("fmCount").checked = state.showCount !== false;
+  const dc = document.getElementById("fmDlgCenter"); if (dc) dc.checked = state.showCenter;
+  const dn = document.getElementById("fmDlgCount"); if (dn) dn.checked = state.showCount !== false;
   const host = document.getElementById("fmRowCounts");
   host.innerHTML = state.rows.map((n, i) =>
     `<span class="fm-stepper">${i + 1}列目 <button type="button" data-row="${i}" data-d="-1" ${n <= 1 ? "disabled" : ""} aria-label="${i + 1}列目を減らす">−</button><b>${n}人</b><button type="button" data-row="${i}" data-d="1" ${n >= MAXPERROW ? "disabled" : ""} aria-label="${i + 1}列目を増やす">＋</button></span>`).join("");
@@ -137,7 +140,7 @@ function render() { renderSettings(); renderBoard(); renderCandidates(); }
 
 function commit(mut, msg) { snapshot(); mut(); selected = null; save(); render(); }
 function resetPositions(rows) {
-  state = { title: state.title, showCenter: state.showCenter, rows, positions: Array(rows.reduce((a, b) => a + b, 0)).fill(null) };
+  state = { title: state.title, showCenter: state.showCenter, showCount: state.showCount, rows, positions: Array(rows.reduce((a, b) => a + b, 0)).fill(null) };
 }
 function changeRows(next) {
   if (placedCount() && !confirm("列数や人数を変更すると現在の配置は初期化されます。変更しますか？")) { renderSettings(); return; }
@@ -179,7 +182,8 @@ async function buildExportCanvas() {
   const maxn = Math.max(...state.rows);
   const tileW = Math.min(168, (W - PAD * 2 - GAP * (maxn - 1)) / maxn);
   const photoH = tileW * 1.25, nameH = Math.max(30, tileW * 0.30), rowH = photoH + nameH;
-  const titleH = 92, rowGap = 16;
+  const showCount = state.showCount !== false;
+  const titleH = showCount ? 92 : 62, rowGap = 16;
   const H = PAD + titleH + state.rows.length * rowH + (state.rows.length - 1) * rowGap + PAD;
   const cv = document.createElement("canvas"); cv.width = W; cv.height = H;
   const ctx = cv.getContext("2d");
@@ -187,8 +191,10 @@ async function buildExportCanvas() {
   ctx.fillStyle = "#2b2430"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
   ctx.font = "700 40px 'Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP',sans-serif";
   ctx.fillText(state.title || "マイ坂道選抜", W / 2, PAD + 34);
-  ctx.font = "20px sans-serif"; ctx.fillStyle = "#7a7080";
-  ctx.fillText(`${placedCount()}人編成`, W / 2, PAD + 68);
+  if (showCount) {
+    ctx.font = "20px sans-serif"; ctx.fillStyle = "#7a7080";
+    ctx.fillText(`${placedCount()}人編成`, W / 2, PAD + 68);
+  }
   const offs = rowOffsets();
   const imgs = {};
   await Promise.all(state.positions.filter(Boolean).map(async n => { imgs[n] = await loadImg(photoURL(n)); }));
@@ -236,12 +242,16 @@ function download(blob, name) {
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 4000);
 }
-async function openExport() {
-  if (!placedCount()) { alert("先にメンバーを配置してください。"); return; }
+async function refreshExportPreview() {
   const cv = await buildExportCanvas();
   exportBlob = await new Promise(r => cv.toBlob(r, "image/png"));
   document.getElementById("fmDlgBody").innerHTML =
     `<h3 style="margin-top:0">${esc(state.title || "マイ坂道選抜")}</h3><img src="${cv.toDataURL("image/png")}" alt="フォーメーション画像" style="max-width:100%;height:auto;border:1px solid var(--line);border-radius:12px">`;
+}
+async function openExport() {
+  if (!placedCount()) { alert("先にメンバーを配置してください。"); return; }
+  renderSettings();
+  await refreshExportPreview();
   document.getElementById("fmDlg").showModal();
 }
 
@@ -284,7 +294,10 @@ async function init() {
     next.length = want;
     if (next.join() !== state.rows.join()) changeRows(next); else renderSettings();
   });
-  document.getElementById("fmCenter").addEventListener("input", e => { snapshot(); state.showCenter = e.target.checked; save(); renderBoard(); });
+  document.getElementById("fmCenter").addEventListener("input", e => { snapshot(); state.showCenter = e.target.checked; save(); renderSettings(); renderBoard(); });
+  document.getElementById("fmCount").addEventListener("input", e => { state.showCount = e.target.checked; save(); renderSettings(); });
+  document.getElementById("fmDlgCenter").addEventListener("input", async e => { state.showCenter = e.target.checked; save(); renderSettings(); renderBoard(); await refreshExportPreview(); });
+  document.getElementById("fmDlgCount").addEventListener("input", async e => { state.showCount = e.target.checked; save(); renderSettings(); await refreshExportPreview(); });
   document.getElementById("fmTitle").addEventListener("input", e => { state.title = e.target.value; save(); });
   document.getElementById("fmUndo").addEventListener("click", () => {
     const prev = undoStack.pop(); if (!prev) return;
@@ -301,7 +314,7 @@ async function init() {
   document.getElementById("fmReset").addEventListener("click", () => {
     if (!confirm("列数・タイトルも含めて最初から作り直しますか？")) return;
     snapshot();
-    state = { title: "マイ坂道選抜", rows: [5, 6, 7], showCenter: true, positions: Array(18).fill(null) };
+    state = { title: "マイ坂道選抜", rows: [5, 6, 7], showCenter: true, showCount: true, positions: Array(18).fill(null) };
     selected = null; save(); render();
   });
   document.getElementById("fmExport").addEventListener("click", openExport);
