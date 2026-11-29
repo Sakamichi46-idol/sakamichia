@@ -121,6 +121,9 @@ function setAttend(id, state){
   syncAttendCtl(id);
   renderAttend();
   render();
+  if (typeof showToast === "function") {
+    showToast(state === "venue" ? "「参戦した」で記録しました" : state === "stream" ? "「配信で見た」で記録しました" : "参戦記録を取り消しました");
+  }
 }
 const GROUP_LIST=["乃木坂46","櫻坂46","日向坂46","欅坂46","けやき坂46"];
 let JOINT_IDS=new Set();

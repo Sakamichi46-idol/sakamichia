@@ -711,3 +711,70 @@ document.addEventListener("DOMContentLoaded",()=>{
     if(e.key==="Escape"&&document.body.classList.contains("drawer-open"))setOpen(false);
   });
 });
+
+// ===== 小さな動き（2026-11-29） =====
+// リップル：ボタン・チップ・選択肢を押した位置から波紋を広げる。
+// 既存の :active の沈み込みと併用し、押下の瞬間だけ出す（遷移や判定表示とは競合しない）。
+document.addEventListener("pointerdown", (e) => {
+  if (e.button != null && e.button !== 0) return;
+  const el = e.target && e.target.closest ? e.target.closest(".btn,.ychip,.quiz-opt,.mz-choice,.msel-btn,.pager button") : null;
+  if (!el || el.disabled) return;
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const r = el.getBoundingClientRect();
+  if (!r.width || !r.height) return;
+  el.classList.add("rip-host");
+  const d = Math.max(r.width, r.height) * 2.2;
+  const s = document.createElement("span");
+  s.className = "ripple";
+  s.style.width = s.style.height = d + "px";
+  s.style.left = (e.clientX - r.left) + "px";
+  s.style.top = (e.clientY - r.top) + "px";
+  el.appendChild(s);
+  setTimeout(() => { s.remove(); }, 600);
+}, { passive: true });
+
+// トースト：完了が分かりにくい操作の結果を下部に短く知らせる。
+// モーダルダイアログ表示中は、そのダイアログの中に出す（外に出すと背面に隠れるため）。
+function showToast(msg) {
+  let t = document.querySelector(".app-toast");
+  if (!t) { t = document.createElement("div"); t.className = "app-toast"; t.setAttribute("role", "status"); }
+  const host = document.querySelector("dialog[open]") || document.body;
+  if (t.parentNode !== host) host.appendChild(t);
+  t.textContent = msg;
+  requestAnimationFrame(() => t.classList.add("show"));
+  clearTimeout(t._hideTimer);
+  t._hideTimer = setTimeout(() => t.classList.remove("show"), 2200);
+}
+
+// ボトムシート：スマホ幅のときだけ、詳細フィルター（#advanced / #advPanel）を
+// 下からせり出すシートとして表示する。開閉そのものは各ページの既存トグルに任せ、
+// ここではパネルの hidden の変化に合わせて見た目と背景幕だけを同期する。
+document.addEventListener("DOMContentLoaded", () => {
+  const panel = document.getElementById("advanced") || document.getElementById("advPanel");
+  const toggle = document.getElementById("advToggle");
+  if (!panel || !toggle) return;
+  const mq = window.matchMedia("(max-width: 768px)");
+  let backdrop = null;
+  const sync = () => {
+    const open = !panel.hidden && mq.matches;
+    panel.classList.toggle("sheet-on", open);
+    document.body.classList.toggle("sheet-open", open);
+    if (open && !backdrop) {
+      backdrop = document.createElement("div");
+      backdrop.className = "sheet-backdrop";
+      backdrop.addEventListener("click", () => toggle.click());
+      document.body.appendChild(backdrop);
+      requestAnimationFrame(() => backdrop.classList.add("show"));
+    } else if (!open && backdrop) {
+      const b = backdrop; backdrop = null;
+      b.classList.remove("show");
+      setTimeout(() => b.remove(), 260);
+    }
+  };
+  new MutationObserver(sync).observe(panel, { attributes: true, attributeFilter: ["hidden"] });
+  if (mq.addEventListener) mq.addEventListener("change", sync);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !panel.hidden && mq.matches) toggle.click();
+  });
+  sync();
+});

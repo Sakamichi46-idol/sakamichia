@@ -144,7 +144,7 @@ function fqPerBlank(q) { return Math.round(FQ_POINTS / q.blanks.length); }
 function fqTile(name, opts) {
   const url = fqPhoto(name);
   const ph = url ? `<img loading="lazy" src="${esc(url)}" alt="">` : `<span class="fq-initial" style="background:${FQ_GCOL[FQ.list[FQ.i].group] || "#999"}">${esc(name.slice(0, 1))}</span>`;
-  return `<div class="fq-tile${opts.ctr ? " ctr" : ""}${opts.cls ? " " + opts.cls : ""}">${ph}${fqNameHtml(name)}</div>`;
+  return `<div class="fq-tile${opts.ctr ? " ctr" : ""}${opts.cls ? " " + opts.cls : ""}"${opts.d != null ? ` style="--cd:${opts.d}s"` : ""}>${ph}${fqNameHtml(name)}</div>`;
 }
 function fqRender() {
   const area = document.getElementById("fqArea");
@@ -158,7 +158,7 @@ function fqRender() {
     const b = q.blanks[bi];
     if (FQ.done) {
       const ok = FQ.filled[bi] === b.answer;
-      return fqTile(ok ? b.answer : (FQ.filled[bi] || b.answer), { ctr: centers.has(b.answer), cls: ok ? "hit" : "miss" });
+      return fqTile(ok ? b.answer : (FQ.filled[bi] || b.answer), { ctr: centers.has(b.answer), cls: ok ? "hit" : "miss", d: ok ? bi * 0.15 : null });
     }
     if (FQ.filled[bi]) return `<div class="fq-tile filled" data-bi="${bi}" role="button" tabindex="0">${fqTileInner(FQ.filled[bi])}</div>`;
     return `<div class="fq-tile blank${FQ.active === bi ? " active" : ""}" data-bi="${bi}" role="button" tabindex="0"><span class="fq-qmark">？</span><span class="fq-name">？？？</span></div>`;
