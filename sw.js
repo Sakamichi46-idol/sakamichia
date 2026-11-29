@@ -1,8 +1,10 @@
 // サカミチア サービスワーカー（PWA）
 // 方針：HTML と data/*.json は network-first（毎日更新されるので古いキャッシュを見せ続けない）。
-// JS/CSS は stale-while-revalidate（キャッシュを即返しつつ裏で新版に更新し、次回表示から最新化）。
+// JS も network-first（2026-11-30変更：stale-while-revalidate だと更新直後の表示で古いプログラムが
+// 動き、「直っていない」ように見える事故が続いたため。オフライン時はキャッシュにフォールバック）。
+// CSS は stale-while-revalidate のまま（style.css は ?v=N の版番号管理で確実に切り替わる）。
 // その他の静的アセット（画像など）は cache-first。対象は同一オリジンの GET のみ。
-const VERSION = "v2";
+const VERSION = "v3";
 const STATIC_CACHE = "sakamichia-static-" + VERSION;
 const RUNTIME_CACHE = "sakamichia-runtime-" + VERSION;
 
@@ -25,8 +27,12 @@ function isStaticAsset(url) {
     || /\.(?:css|js|png|jpe?g|gif|webp|svg|ico|woff2?)$/i.test(url.pathname);
 }
 
-function isScriptOrStyle(url) {
-  return /\.(?:css|js)$/i.test(url.pathname);
+function isScript(url) {
+  return /\.js$/i.test(url.pathname);
+}
+
+function isStyle(url) {
+  return /\.css$/i.test(url.pathname);
 }
 
 function networkFirst(req, cacheName) {
@@ -55,7 +61,7 @@ function cacheFirst(req) {
 }
 
 // キャッシュがあれば即返し、裏でネットワークから新版を取得してキャッシュを更新する。
-// JS/CSS は機能追加のたびに変わるため、cache-first だと古い版が残り続ける問題への対策。
+// CSS 用（style.css は ?v=N の版番号で切り替わるので、この方式でも古い版が残り続けない）。
 function staleWhileRevalidate(req) {
   return caches.open(STATIC_CACHE).then((cache) =>
     cache.match(req).then((hit) => {
@@ -80,7 +86,11 @@ self.addEventListener("fetch", (e) => {
     e.respondWith(networkFirst(req, RUNTIME_CACHE));
     return;
   }
-  if (isScriptOrStyle(url)) {
+  if (isScript(url)) {
+    e.respondWith(networkFirst(req, STATIC_CACHE));
+    return;
+  }
+  if (isStyle(url)) {
     e.respondWith(staleWhileRevalidate(req));
     return;
   }
