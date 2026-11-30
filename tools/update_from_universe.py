@@ -162,9 +162,15 @@ def update_lives(summary):
                 continue
             head = tracks[0]
             date = head['livedate']
-            if date >= TODAY:
+            if not date or date >= TODAY:
                 continue
             if '【中止】' in head['liveseries']:
+                continue
+            # 曲順（kyokume）が空の行は公演ヘッダ行なので、セトリとしては数えない。
+            # セトリ未公表（ヘッダ行のみ）の公演は追加しない（2026-11-30：日付未定の
+            # 公演ヘッダ行で int('') 例外が発生し、全体の取り込みが止まる事故の対策）。
+            songs = [r for r in tracks if (r.get('kyokume') or '').strip()]
+            if not songs:
                 continue
             group = live_group(fam, date)
             dup_key = (group, head['liveseries'], date, head['starttime'], head['stage'])
@@ -184,9 +190,9 @@ def update_lives(summary):
                 tags = list(dict.fromkeys(tags))
             lives.append({'id': sid, 'date': date, 'group': group, 'title': head['liveseries'],
                           'venue': head['stage'], 'region': head['region'], 'tags': tags,
-                          'songCount': len(tracks), 'time': head['starttime']})
+                          'songCount': len(songs), 'time': head['starttime']})
             sl = []
-            for r in sorted(tracks, key=lambda x: int(x['kyokume'])):
+            for r in sorted(songs, key=lambda x: int(x['kyokume'])):
                 n = int(r['kyokume'])
                 sec = 'main' if n < 100 else ('encore' if n < 200 else 'double')
                 item = {'sec': sec, 'title': r['title']}
