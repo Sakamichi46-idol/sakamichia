@@ -739,6 +739,8 @@ document.addEventListener("DOMContentLoaded",()=>{
   // 07 ドロワー：開いているときは右へスワイプして閉じられる（引き出す動きの対）。
   // 縦スクロールと競合しないよう、横移動が勝ったときだけ追従させる。
   let swX=0,swY=0,swActive=false;
+  drawer.style.touchAction="pan-y";
+  drawer.addEventListener("touchcancel",()=>{ swActive=false; drawer.style.transition=""; drawer.style.transform=""; },{passive:true});
   drawer.addEventListener("touchstart",e=>{
     if(!document.body.classList.contains("drawer-open")||e.touches.length!==1) return;
     swX=e.touches[0].clientX; swY=e.touches[0].clientY; swActive=true;
