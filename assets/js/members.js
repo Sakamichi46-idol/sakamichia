@@ -3,6 +3,60 @@ const GROUPS = ["乃木坂46", "櫻坂46", "日向坂46", "欅坂46", "けやき
 const GCOL = { "乃木坂46": "#7e57c2", "櫻坂46": "#e77a9b", "日向坂46": "#5aa9d6", "欅坂46": "#5eba53", "けやき坂46": "#a4c639" };
 let MEMBERS = [], PHOTOS = {}, BLOGS = {}, SONGS = [], FORMS = {}, MEMBERLIVE = {}, GAL = {}, META = {};
 let fGroupSet = new Set(), fShowGrad = false, fQuery = "", fSort = "group";
+// 15 スプリット表示：PC幅（1024px以上）ではカードのタップで右の詳細パネルに出し、遷移しない
+let selectedName = null;
+const splitMQ = window.matchMedia("(min-width: 1024px)");
+function ageOf(b) {
+  if (!b) return null;
+  const now = new Date();
+  let a = now.getFullYear() - b[0];
+  const m = now.getMonth() + 1;
+  if (m < b[1] || (m === b[1] && now.getDate() < b[2])) a--;
+  return a;
+}
+function renderDetail() {
+  const box = document.getElementById("mbDetail");
+  if (!box) return;
+  const m = MEMBERS.find(x => x.name === selectedName);
+  if (!m) { box.innerHTML = `<p class="md-empty">メンバーを選ぶと、ここに詳しい情報が出ます。</p>`; return; }
+  const lg = lastGroup(m);
+  const url = mainPhotoURL(m.name);
+  const meta = META[m.name] || {};
+  const age = ageOf(meta.b);
+  const centers = centerSongsOf(m.name), centersT = centerSongsOf(m.name, true);
+  const shows = (MEMBERLIVE[m.name] || {}).shows || 0;
+  const sl = slugOf(m.name);
+  const genTxt = isExchange(m) ? "交換留学生（SKE48から）" : (m.gen ? m.gen + "期" : "");
+  const rows = [
+    ["所属", [lg, genTxt, m.graduated ? "卒業" : ""].filter(Boolean).join("・")],
+    meta.b ? ["誕生日", `${meta.b[0]}年${meta.b[1]}月${meta.b[2]}日${age !== null ? `（${age}歳）` : ""}`] : null,
+    meta.home ? ["出身地", meta.home] : null,
+    ["ブログ", `${BLOGS[m.name] || 0}件`],
+    ["センター曲", `表題曲${centersT.length}曲・全${centers.length}曲`],
+    ["ライブ参加", `${shows}公演`],
+  ].filter(Boolean);
+  box.innerHTML =
+    (url ? `<img class="md-photo" src="${esc(url)}" alt="">` : "")
+    + `<p class="md-name">${esc(m.name)}</p>`
+    + `<p class="md-sub">${esc(m.reading || "")}</p>`
+    + `<dl class="md-rows">${rows.map(r => `<span class="md-line"><dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd></span>`).join("")}</dl>`
+    + `<div class="md-btns">`
+    + (sl ? `<a class="btn" href="${esc(sl)}/">メンバー詳細へ</a>` : "")
+    + `<a class="btn sub" href="${BASE}blog/?member=${encodeURIComponent(m.name)}">ブログ</a>`
+    + `<a class="btn sub" href="${BASE}songs/?member=${encodeURIComponent(m.name)}">参加曲</a>`
+    + `<button type="button" class="btn sub" id="mdFav">${FAVS.has(m.name) ? "★ 推し登録済み（外す）" : "★ 推しに登録"}</button>`
+    + `</div>`;
+  const favBtn = document.getElementById("mdFav");
+  if (favBtn) favBtn.addEventListener("click", () => {
+    if (FAVS.has(m.name)) FAVS.delete(m.name); else FAVS.add(m.name);
+    saveFavs(); render();
+  });
+}
+function selectMember(name) {
+  selectedName = name;
+  document.querySelectorAll(".mb-card").forEach(c => c.classList.toggle("sel", c.dataset.name === name));
+  renderDetail();
+}
 // グループは複数選択可（選んだグループのいずれかに所属していれば通す＝OR、空＝すべて）
 const groupMatch = mm => !fGroupSet.size || (mm.groups || [mm.group]).some(g => fGroupSet.has(g));
 // 期の複数選択プルダウン（値は期番号の文字列の Set、選択同士は OR、空＝すべての期）
@@ -87,7 +141,16 @@ function render() {
   } else {
     grid.innerHTML = list.map(cardHTML).join("");
   }
-  grid.querySelectorAll(".mb-card").forEach(c => c.addEventListener("click", () => { const sl = slugOf(c.dataset.name); if (sl) location.href = sl + "/"; }));
+  grid.querySelectorAll(".mb-card").forEach(c => c.addEventListener("click", () => {
+    if (splitMQ.matches) { selectMember(c.dataset.name); return; }
+    const sl = slugOf(c.dataset.name); if (sl) location.href = sl + "/";
+  }));
+  // スプリット表示：選択中メンバーが一覧から外れたら先頭を選び直す
+  if (splitMQ.matches) {
+    if (!list.some(m => m.name === selectedName)) selectedName = list.length ? list[0].name : null;
+    grid.querySelectorAll(".mb-card").forEach(c => c.classList.toggle("sel", c.dataset.name === selectedName));
+    renderDetail();
+  }
 }
 function syncGenOptions() {
   // 選択肢は表示中グループに実在する期だけにし、無くなった期の選択は自動で外す（MS 側で剪定される）
@@ -156,6 +219,7 @@ async function init() {
   });
   document.getElementById("mbShowGrad").addEventListener("change", e => { fShowGrad = e.target.checked; render(); });
   document.getElementById("mbSort").addEventListener("input", e => { fSort = e.target.value; render(); });
+  if (splitMQ.addEventListener) splitMQ.addEventListener("change", () => render());
   // 条件をリセット：グループ・期・卒業生表示・検索・並び替えをすべて初期状態に戻す
   document.getElementById("mbReset").addEventListener("click", () => {
     fGroupSet.clear(); fGenSet.clear(); fShowGrad = false; fQuery = ""; fSort = "group";

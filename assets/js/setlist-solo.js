@@ -288,8 +288,8 @@ async function init() {
     selCand = null;
     save(); renderAll();
   });
-  $("ssReset").addEventListener("click", () => {
-    if (!confirm("指名・並び・履歴をすべて消して、最初から始めますか？")) return;
+  $("ssReset").addEventListener("click", async () => {
+    if (!(await showConfirmDialog("指名・並び・履歴をすべて消して、最初から始めますか？", { okText: "最初から始める", danger: true }))) return;
     const keep = state.settings;
     state = defaultState(); state.settings = keep;
     undoStack = []; selCand = null;

@@ -56,7 +56,7 @@ button:hover,.btn:hover{filter:brightness(1.06)}
 body.has-drawer .nav nav{display:none}
 body.has-drawer .menu-btn{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;width:44px;height:44px;padding:0;border-radius:12px;background:#fff;border:1px solid var(--line);color:var(--ink);font-size:22px;line-height:1;box-shadow:none}
 .scrim{position:fixed;inset:0;background:rgba(43,36,48,.45);opacity:0;pointer-events:none;transition:opacity .25s ease;z-index:60}
-.drawer{position:fixed;top:0;right:0;width:min(320px,86vw);height:100dvh;background:#fff;z-index:61;transform:translateX(105%);transition:transform .28s ease;display:flex;flex-direction:column;box-shadow:-8px 0 24px rgba(43,36,48,.12)}
+.drawer{position:fixed;top:0;right:0;width:min(320px,86vw);height:100dvh;background:#fff;z-index:61;transform:translateX(105%);transition:transform .34s cubic-bezier(.32,.72,.24,1);display:flex;flex-direction:column;box-shadow:-8px 0 24px rgba(43,36,48,.12)}
 body.drawer-open .scrim{opacity:1;pointer-events:auto}
 body.drawer-open .drawer{transform:none}
 body.drawer-open{overflow:hidden}
@@ -879,4 +879,72 @@ html[data-theme="dark"] #advPanel.sheet-on{background:var(--card)}
   .ripple{display:none}
   .mz-choice.ok::after,.fq-tile.hit::after{animation:none}
   .advanced.sheet-on,#advPanel.sheet-on{animation:none}
+}
+
+/* ===== 画面遷移（2026-12-01） ===== */
+/* 03 クロスフェード：ページ切り替えの基本遷移（View Transitions対応ブラウザで有効） */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:vtFadeOut .16s ease both}
+::view-transition-new(root){animation:vtFadeIn .22s ease both}
+@keyframes vtFadeOut{to{opacity:0}}
+@keyframes vtFadeIn{from{opacity:0}}
+/* 04 タブ切り替え（下部ナビ経由）：中身を横に送る */
+:active-view-transition-type(bnav-next)::view-transition-old(root){animation:vtOutL .26s cubic-bezier(.32,.72,.24,1) both}
+:active-view-transition-type(bnav-next)::view-transition-new(root){animation:vtInR .26s cubic-bezier(.32,.72,.24,1) both}
+:active-view-transition-type(bnav-prev)::view-transition-old(root){animation:vtOutR .26s cubic-bezier(.32,.72,.24,1) both}
+:active-view-transition-type(bnav-prev)::view-transition-new(root){animation:vtInL .26s cubic-bezier(.32,.72,.24,1) both}
+@keyframes vtOutL{to{transform:translateX(-38px);opacity:0}}
+@keyframes vtInR{from{transform:translateX(38px);opacity:0}}
+@keyframes vtOutR{to{transform:translateX(38px);opacity:0}}
+@keyframes vtInL{from{transform:translateX(-38px);opacity:0}}
+/* View Transitions非対応ブラウザでの代替（JSが main に付ける） */
+.pageslide-f{animation:vtInR .26s cubic-bezier(.32,.72,.24,1) both}
+.pageslide-b{animation:vtInL .26s cubic-bezier(.32,.72,.24,1) both}
+/* 下部ナビのインジケーター：選択中タブの上辺を滑るバー（JSが幅と位置を合わせる） */
+.bottomnav .bnav-ind{position:absolute;top:0;left:0;height:3px;border-radius:0 0 4px 4px;background:var(--accent);pointer-events:none}
+/* ページ内タブ：滑る下線＋切り替え先の中身を横から送る */
+.tabbox{position:relative;padding-bottom:5px}
+.tab-ind{position:absolute;left:0;bottom:0;height:3px;border-radius:99px;background:var(--accent);transition:transform .3s cubic-bezier(.32,.72,.24,1),width .3s cubic-bezier(.32,.72,.24,1);pointer-events:none}
+.tabslide-f{animation:tabInR .28s cubic-bezier(.32,.72,.24,1) both}
+.tabslide-b{animation:tabInL .28s cubic-bezier(.32,.72,.24,1) both}
+@keyframes tabInR{from{transform:translateX(30px);opacity:0}}
+@keyframes tabInL{from{transform:translateX(-30px);opacity:0}}
+/* 16 ヘッダー縮小：下スクロールでヘッダーを小さく畳む（JSが .shrink を付け外し） */
+header.site .nav{transition:padding .25s ease}
+header.site .logo{transition:font-size .25s ease}
+header.site .logo-mark{transition:width .25s ease,height .25s ease}
+header.site.shrink .nav{padding-top:5px;padding-bottom:5px}
+header.site.shrink .logo{font-size:18px}
+header.site.shrink .logo-mark{width:22px;height:22px}
+/* 12 ダイアログ：確認系を中央ダイアログに統一（showConfirmDialog / showChoiceDialog が出す） */
+.confirm-dialog{max-width:430px}
+.confirm-dialog[open]{animation:dlgIn .2s cubic-bezier(.32,.72,.24,1) both}
+@keyframes dlgIn{from{transform:translateY(10px) scale(.97);opacity:0}}
+.confirm-msg{margin:2px 0 0;line-height:1.8;white-space:pre-wrap}
+.confirm-btns{display:flex;gap:10px;justify-content:flex-end;margin-top:20px;flex-wrap:wrap}
+.confirm-btns .btn.danger{background:#d9534f}
+/* 15 スプリット表示：メンバー一覧はPC幅で左＝一覧・右＝詳細 */
+.mb-detail{display:none}
+.mb-detail .md-photo{display:block;width:100%;aspect-ratio:4/3.4;object-fit:cover;object-position:top;border-radius:12px;background:#f4eff9}
+.mb-detail .md-name{font-size:20px;font-weight:900;margin:10px 0 2px}
+.mb-detail .md-sub{color:var(--muted);font-size:13px;margin:0 0 8px}
+.mb-detail .md-rows{margin:8px 0;font-size:14px;line-height:1.9}
+.mb-detail .md-rows dt{display:inline;color:var(--muted)}
+.mb-detail .md-rows dd{display:inline;margin:0 0 0 6px;font-weight:700}
+.mb-detail .md-rows .md-line{display:block}
+.mb-detail .md-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.mb-detail .md-btns .btn,.mb-detail .md-btns button{padding:9px 14px;font-size:13.5px}
+.mb-detail .md-empty{color:var(--muted);font-size:14px;line-height:1.9}
+@media(min-width:1024px){
+  .mb-split{display:grid;grid-template-columns:minmax(0,1fr) 318px;gap:20px;align-items:start}
+  .mb-detail{display:block;position:sticky;top:70px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:0 4px 14px rgba(120,80,40,.05)}
+  .mb-card.sel{border-color:var(--accent);box-shadow:0 0 0 3px #ece5f5}
+  html[data-theme="dark"] .mb-card.sel{box-shadow:0 0 0 3px #3a2d55}
+}
+html[data-lite="1"] ::view-transition-old(root),html[data-lite="1"] ::view-transition-new(root){animation:none}
+@media (prefers-reduced-motion: reduce){
+  ::view-transition-old(root),::view-transition-new(root){animation:none}
+  .pageslide-f,.pageslide-b,.tabslide-f,.tabslide-b,.confirm-dialog[open]{animation:none}
+  .tab-ind{transition:none}
+  header.site .nav,header.site .logo,header.site .logo-mark{transition:none}
 }

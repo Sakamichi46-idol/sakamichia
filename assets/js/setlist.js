@@ -133,10 +133,12 @@ function checkImport() {
   if (dlg && dlg.showModal) {
     $('msImportText').textContent = `「${payload.name}」（${payload.date || ''}）のセットリスト全${payload.rows.length}曲を取り込みます。今のマイセットリスト（${items.filter(i => i.type === 'song').length}曲）はどうしますか？`;
     dlg.showModal();
-  } else if (confirm(`「${payload.name}」のセットリストを取り込みます。今の内容の末尾に追加しますか？（キャンセル＝置き換え）`)) {
-    applyImport('append');
   } else {
-    applyImport('replace');
+    showChoiceDialog(`「${payload.name}」のセットリストを取り込みます。今の内容はどうしますか？`, [
+      { text: 'やめる', value: null, sub: true },
+      { text: '置き換える', value: 'replace', sub: true },
+      { text: '末尾に追加', value: 'append' },
+    ]).then(v => { if (v) applyImport(v); });
   }
 }
 function notify(text, error = false) { const el = $('msMsg'); el.textContent = text; el.style.color = error ? '#c0392b' : 'var(--muted)'; }
@@ -450,8 +452,8 @@ function bind() {
     if (box) box.addEventListener('change', e => { settings[id] = e.target.checked; save(); renderPreview(); });
   }
   $('msAddEvent').addEventListener('click', () => addEvent($('msEventType').value));
-  $('msReset').addEventListener('click', () => {
-    if (confirm('セットリストと進行情報をすべて削除しますか？')) { items = []; save(); renderEditor(); renderPreview(); notify('最初から作り直せます。'); }
+  $('msReset').addEventListener('click', async () => {
+    if (await showConfirmDialog('セットリストと進行情報をすべて削除しますか？', { okText: 'すべて削除', danger: true })) { items = []; save(); renderEditor(); renderPreview(); notify('最初から作り直せます。'); }
   });
   $('msCopy').addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(setlistText()); notify('表示内容をコピーしました。'); }

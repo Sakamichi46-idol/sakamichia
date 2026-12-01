@@ -74,9 +74,9 @@ function exitCustom(){
   updateInfo();
 }
 // カスタム選択中に条件チップを変更しようとしたら確認する。true のときだけ変更を続行する（カスタムは破棄）。
-function confirmConditionChange(){
+async function confirmConditionChange(){
   if(!customMode) return true;
-  if(window.confirm("条件を変更すると、個別に選んだカスタム選択が破棄されます。よろしいですか？")){
+  if(await showConfirmDialog("条件を変更すると、個別に選んだカスタム選択が破棄されます。よろしいですか？", { okText: "変更する" })){
     customMode = false; customSel = null; customOpen = false; customRestored = false;
     saveCustom();
     return true;
@@ -260,8 +260,8 @@ function refreshSelection(){
   gEl.innerHTML =
     `<button type="button" data-g="all" class="${allOn ? "on" : ""}">すべて</button>` +
     LINEAGES.map(l => `<button type="button" data-g="${esc(l)}" class="${scope.groups.has(l) ? "on" : ""}">${esc(l)}</button>`).join("");
-  gEl.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
-    if(!confirmConditionChange()){ refreshSelection(); return; }
+  gEl.querySelectorAll("button").forEach(b => b.addEventListener("click", async () => {
+    if(!(await confirmConditionChange())){ refreshSelection(); return; }
     if(b.dataset.g === "all") scope.groups = allOn ? new Set() : new Set(LINEAGES);
     else if(scope.groups.has(b.dataset.g)) scope.groups.delete(b.dataset.g);
     else scope.groups.add(b.dataset.g);
@@ -272,8 +272,8 @@ function refreshSelection(){
     <p style="margin:8px 0 2px;color:var(--muted);font-size:13px">${esc(lin)}の期（複数選択可・選ばなければ全期）</p>
     <div class="tabs sort-tabs">${gensOf(lin).map(g =>
       `<button type="button" data-lin="${esc(lin)}" data-gen="${g}" class="${scope.gens[lin].has(g) ? "on" : ""}">${esc(genChipLabel(lin, g))}</button>`).join("")}</div>`).join("");
-  genEl.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
-    if(!confirmConditionChange()){ refreshSelection(); return; }
+  genEl.querySelectorAll("button").forEach(b => b.addEventListener("click", async () => {
+    if(!(await confirmConditionChange())){ refreshSelection(); return; }
     const set = scope.gens[b.dataset.lin], g = Number(b.dataset.gen);
     if(set.has(g)) set.delete(g); else set.add(g);
     refreshSelection();
@@ -281,8 +281,8 @@ function refreshSelection(){
   const tEl = document.getElementById("sortGrad");
   tEl.innerHTML = [["0", "現役のみ"], ["1", "卒業生も含む"]]
     .map(([v, l]) => `<button type="button" data-t="${v}" class="${(scope.grad ? "1" : "0") === v ? "on" : ""}">${l}</button>`).join("");
-  tEl.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
-    if(!confirmConditionChange()){ refreshSelection(); return; }
+  tEl.querySelectorAll("button").forEach(b => b.addEventListener("click", async () => {
+    if(!(await confirmConditionChange())){ refreshSelection(); return; }
     scope.grad = b.dataset.t === "1"; refreshSelection();
   }));
   updateInfo();

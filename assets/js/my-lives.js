@@ -113,8 +113,8 @@ function mlRender() {
   document.getElementById("mlShare").addEventListener("click", e => {
     shareContent({ title: "参戦記録 | サカミチア", text: `参戦記録：現地参戦${venueShows.length}公演・配信${streamShows.length}公演で、${songCount.size}曲を聴きました。`, url: location.href }, e.target);
   });
-  document.getElementById("mlClear").addEventListener("click", () => {
-    if (!confirm("参戦記録をすべて消しますか？（歴代ライブの記録も共通なので、そちらの表示も消えます）")) return;
+  document.getElementById("mlClear").addEventListener("click", async () => {
+    if (!(await showConfirmDialog("参戦記録をすべて消しますか？（歴代ライブの記録も共通なので、そちらの表示も消えます）", { okText: "すべて消す", danger: true }))) return;
     ATTENDED.clear(); mlSaveAttended(); mlRender();
   });
 }

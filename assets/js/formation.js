@@ -142,8 +142,8 @@ function commit(mut, msg) { snapshot(); mut(); selected = null; save(); render()
 function resetPositions(rows) {
   state = { title: state.title, showCenter: state.showCenter, showCount: state.showCount, rows, positions: Array(rows.reduce((a, b) => a + b, 0)).fill(null) };
 }
-function changeRows(next) {
-  if (placedCount() && !confirm("列数や人数を変更すると現在の配置は初期化されます。変更しますか？")) { renderSettings(); return; }
+async function changeRows(next) {
+  if (placedCount() && !(await showConfirmDialog("列数や人数を変更すると現在の配置は初期化されます。変更しますか？", { okText: "変更する" }))) { renderSettings(); return; }
   snapshot(); resetPositions(next); selected = null; save(); render();
 }
 function changeRow(i, d) {
@@ -307,12 +307,12 @@ async function init() {
     if (selected === null || !state.positions[selected]) return;
     commit(() => { state.positions[selected] = null; });
   });
-  document.getElementById("fmClear").addEventListener("click", () => {
-    if (!placedCount() || !confirm("配置を全て外しますか？")) return;
+  document.getElementById("fmClear").addEventListener("click", async () => {
+    if (!placedCount() || !(await showConfirmDialog("配置を全て外しますか？", { okText: "全て外す", danger: true }))) return;
     commit(() => { state.positions = state.positions.map(() => null); });
   });
-  document.getElementById("fmReset").addEventListener("click", () => {
-    if (!confirm("列数・タイトルも含めて最初から作り直しますか？")) return;
+  document.getElementById("fmReset").addEventListener("click", async () => {
+    if (!(await showConfirmDialog("列数・タイトルも含めて最初から作り直しますか？", { okText: "作り直す", danger: true }))) return;
     snapshot();
     state = { title: "マイ坂道選抜", rows: [5, 6, 7], showCenter: true, showCount: true, positions: Array(18).fill(null) };
     selected = null; save(); render();

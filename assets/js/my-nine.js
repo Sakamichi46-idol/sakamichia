@@ -159,6 +159,7 @@ async function init() {
   nineSel.s = nineSel.s.filter(id => nineSong(id));
   document.getElementById("nineTabM").addEventListener("click", () => { nineMode = "m"; document.getElementById("nineOut").innerHTML = ""; nineRenderAll(); });
   document.getElementById("nineTabS").addEventListener("click", () => { nineMode = "s"; document.getElementById("nineOut").innerHTML = ""; nineRenderAll(); });
+  wireTabs(document.querySelector(".nine-tabs"), document.getElementById("nineMain"));
   document.getElementById("nineQuery").addEventListener("input", e => { nineQuery = e.target.value; nineRenderPick(); });
   document.getElementById("nineClear").addEventListener("click", () => { nineSel[nineMode] = []; nineSaveState(); nineRenderAll(); });
   document.getElementById("nineMake").addEventListener("click", nineMakeImage);

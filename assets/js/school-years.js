@@ -63,6 +63,7 @@ async function init() {
   document.getElementById("syActiveOnly").addEventListener("change", e => { syActiveOnly = e.target.checked; render(); });
   document.getElementById("syTabCohort").addEventListener("click", () => { syView = "cohort"; render(); });
   document.getElementById("syTabAge").addEventListener("click", () => { syView = "age"; render(); });
+  wireTabs(document.querySelector(".sy-tabs"), document.getElementById("syBody"));
   render();
   // メンバー詳細などから #y<年度> で来たら、その学年までスクロールする
   if (location.hash) { const t = document.querySelector(location.hash); if (t) t.scrollIntoView(); }

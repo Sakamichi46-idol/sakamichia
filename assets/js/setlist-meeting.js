@@ -326,8 +326,8 @@ async function init() {
     delete S.picks[curPid];
     save(); renderGame();
   });
-  const reset = () => {
-    if (!confirm("このドラフトを終了して、設定からやり直しますか？")) return;
+  const reset = async () => {
+    if (!(await showConfirmDialog("このドラフトを終了して、設定からやり直しますか？", { okText: "終了してやり直す", danger: true }))) return;
     S = null; order = {}; enc = {}; titles = {}; save();
     $("smGame").hidden = true; $("smFinish").hidden = true;
     $("smSetupPanel").open = true;

@@ -75,8 +75,8 @@ function renderSettings() {
 function combosAllModes() {
   return R.combinations(MEMBERS, META, { ...state.settings, mode: "random", acquired: state.acquired, used: state.used }).map(x => x.mode);
 }
-function changeRows(rows) {
-  if (state.acquired.length && !confirm("フォーメーションの形を変えると、指名と配置はリセットされます。よろしいですか？")) { renderSettings(); return; }
+async function changeRows(rows) {
+  if (state.acquired.length && !(await showConfirmDialog("フォーメーションの形を変えると、指名と配置はリセットされます。よろしいですか？", { okText: "変更する" }))) { renderSettings(); return; }
   state.settings.rows = rows;
   state.acquired = []; state.used = []; state.pending = null; state.passCount = 0; state.history = [];
   state.positions = Array(rows.reduce((a, b) => a + b, 0)).fill(null);
@@ -382,8 +382,8 @@ async function init() {
       save(); renderAll();
     }
   });
-  document.getElementById("dfReset").addEventListener("click", () => {
-    if (!confirm("指名・配置・履歴をすべて消して、最初から始めますか？")) return;
+  document.getElementById("dfReset").addEventListener("click", async () => {
+    if (!(await showConfirmDialog("指名・配置・履歴をすべて消して、最初から始めますか？", { okText: "最初から始める", danger: true }))) return;
     const keep = state.settings;
     state = defaultState(); state.settings = keep;
     state.positions = Array(total()).fill(null);

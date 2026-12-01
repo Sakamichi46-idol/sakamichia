@@ -429,6 +429,32 @@ document.addEventListener("DOMContentLoaded",()=>{
   ).join("");
   document.body.appendChild(nav);
   document.body.classList.add("has-bnav");
+  // 04 タブ切り替え：選択中タブへ下線（インジケーター）を滑らせる。
+  // 前のページでいたタブ位置から滑ってくるよう、遷移元は sessionStorage に残す。
+  const activeIdx=ITEMS.findIndex(it=>it.key===activeKey);
+  if(activeIdx>=0){
+    const ind=document.createElement("span");
+    ind.className="bnav-ind";ind.setAttribute("aria-hidden","true");
+    nav.appendChild(ind);
+    const links=[...nav.querySelectorAll("a")];
+    const place=(idx,animate)=>{
+      const a=links[idx]; if(!a) return;
+      ind.style.width=a.offsetWidth+"px";
+      ind.style.transition=animate?"transform .32s cubic-bezier(.32,.72,.24,1)":"none";
+      ind.style.transform=`translateX(${a.offsetLeft}px)`;
+    };
+    let from=activeIdx;
+    try{ const v=parseInt(sessionStorage.getItem("sakamichia-bnav-from")||"",10); if(Number.isInteger(v)&&v>=0&&v<ITEMS.length) from=v; }catch(e){}
+    place(from,false);
+    requestAnimationFrame(()=>requestAnimationFrame(()=>place(activeIdx,true)));
+    links.forEach((a,i)=>a.addEventListener("click",()=>{
+      try{
+        sessionStorage.setItem("sakamichia-bnav-from",String(activeIdx));
+        if(i!==activeIdx) sessionStorage.setItem("sakamichia-bnav-dir",JSON.stringify({from:activeIdx,to:i}));
+      }catch(e){}
+    }));
+    window.addEventListener("resize",()=>place(activeIdx,false));
+  }
   // トップへ戻るボタン（長くスクロールしたときだけ出す）
   const toTop = document.createElement("button");
   toTop.type = "button"; toTop.className = "toTop"; toTop.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg>'; toTop.setAttribute("aria-label", "トップへ戻る");
@@ -710,6 +736,28 @@ document.addEventListener("DOMContentLoaded",()=>{
   document.addEventListener("keydown",e=>{
     if(e.key==="Escape"&&document.body.classList.contains("drawer-open"))setOpen(false);
   });
+  // 07 ドロワー：開いているときは右へスワイプして閉じられる（引き出す動きの対）。
+  // 縦スクロールと競合しないよう、横移動が勝ったときだけ追従させる。
+  let swX=0,swY=0,swActive=false;
+  drawer.addEventListener("touchstart",e=>{
+    if(!document.body.classList.contains("drawer-open")||e.touches.length!==1) return;
+    swX=e.touches[0].clientX; swY=e.touches[0].clientY; swActive=true;
+  },{passive:true});
+  drawer.addEventListener("touchmove",e=>{
+    if(!swActive) return;
+    const dx=e.touches[0].clientX-swX, dy=e.touches[0].clientY-swY;
+    if(dx>8&&dx>Math.abs(dy)*1.4){
+      drawer.style.transition="none";
+      drawer.style.transform=`translateX(${dx}px)`;
+    }
+  },{passive:true});
+  drawer.addEventListener("touchend",e=>{
+    if(!swActive) return;
+    swActive=false;
+    const dx=(e.changedTouches[0]?e.changedTouches[0].clientX:swX)-swX;
+    drawer.style.transition=""; drawer.style.transform="";
+    if(dx>70) setOpen(false);
+  },{passive:true});
 });
 
 // ===== 小さな動き（2026-11-29） =====
@@ -744,6 +792,120 @@ function showToast(msg) {
   requestAnimationFrame(() => t.classList.add("show"));
   clearTimeout(t._hideTimer);
   t._hideTimer = setTimeout(() => t.classList.remove("show"), 2200);
+}
+
+// ===== 画面遷移（2026-12-01） =====
+// 03 クロスフェード＋04 タブ切り替え：下部ナビ経由の遷移では、View Transitions の
+// 種別（bnav-next / bnav-prev）を付けて中身を横に送る（CSS側でアニメーションを切替）。
+// 非対応ブラウザでは、遷移先ページの main に横送りクラスを付けて代替する。
+window.addEventListener("pagereveal", (e) => {
+  let raw = null;
+  try { raw = sessionStorage.getItem("sakamichia-bnav-dir"); if (raw) sessionStorage.removeItem("sakamichia-bnav-dir"); } catch (err) {}
+  if (!raw) return;
+  let d = null;
+  try { d = JSON.parse(raw); } catch (err) {}
+  if (!d || d.from === d.to) return;
+  if (e.viewTransition) {
+    try { e.viewTransition.types.add(d.to > d.from ? "bnav-next" : "bnav-prev"); } catch (err) {}
+  } else {
+    const el = document.querySelector("main");
+    if (el) el.classList.add(d.to > d.from ? "pageslide-f" : "pageslide-b");
+  }
+});
+
+// 16 ヘッダー縮小：少し下へスクロールしたらヘッダーを小さく畳み、上の方では戻す。
+document.addEventListener("DOMContentLoaded", () => {
+  const header = document.querySelector("header.site");
+  if (!header) return;
+  let ticking = false;
+  const sync = () => {
+    ticking = false;
+    const y = window.scrollY || 0;
+    if (y > 90) header.classList.add("shrink");
+    else if (y < 40) header.classList.remove("shrink");
+  };
+  window.addEventListener("scroll", () => {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(sync);
+  }, { passive: true });
+  sync();
+});
+
+// 12 ダイアログ：確認系を中央ダイアログに統一する。
+// showConfirmDialog(message, {okText, cancelText, danger}) → Promise<boolean>
+// showChoiceDialog(message, [{text, value, danger, sub}]) → Promise<value|null>（Esc・背景タップ・×は null）
+let __choiceDlg = null, __choiceResolve = null;
+function __settleChoice(v) {
+  if (!__choiceResolve) return;
+  const r = __choiceResolve; __choiceResolve = null;
+  if (__choiceDlg && __choiceDlg.open) __choiceDlg.close();
+  r(v);
+}
+function showChoiceDialog(message, buttons) {
+  return new Promise((resolve) => {
+    if (!__choiceDlg) {
+      __choiceDlg = document.createElement("dialog");
+      __choiceDlg.className = "confirm-dialog";
+      __choiceDlg.setAttribute("aria-label", "確認");
+      __choiceDlg.innerHTML = `<p class="confirm-msg"></p><div class="confirm-btns"></div>`;
+      __choiceDlg.addEventListener("cancel", (e) => { e.preventDefault(); __settleChoice(null); });
+      __choiceDlg.addEventListener("click", (e) => { if (e.target === __choiceDlg) __settleChoice(null); });
+      document.body.appendChild(__choiceDlg);
+    }
+    if (__choiceResolve) __settleChoice(null);
+    __choiceResolve = resolve;
+    __choiceDlg.querySelector(".confirm-msg").textContent = message;
+    const box = __choiceDlg.querySelector(".confirm-btns");
+    box.innerHTML = "";
+    for (const b of buttons) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "btn" + (b.sub ? " sub" : "") + (b.danger ? " danger" : "");
+      btn.textContent = b.text;
+      btn.addEventListener("click", () => __settleChoice(b.value));
+      box.appendChild(btn);
+    }
+    __choiceDlg.showModal();
+    const first = box.querySelector(".btn:not(.sub)");
+    if (first) first.focus({ preventScroll: true });
+  });
+}
+function showConfirmDialog(message, opts = {}) {
+  return showChoiceDialog(message, [
+    { text: opts.cancelText || "やめる", value: false, sub: true },
+    { text: opts.okText || "OK", value: true, danger: !!opts.danger },
+  ]).then(v => v === true);
+}
+
+// 04 タブ切り替え（ページ内タブ）：タブの下線を滑らせ、切り替え先の中身を横から送る。
+// 使い方：wireTabs(tabBox, contentEl)。tabBox 内の button のうち .on が選択中。
+// .on の付け替えは各ページの既存処理に任せ、ここではクリック後に下線と中身の動きだけを合わせる。
+function wireTabs(tabBox, contentEl) {
+  if (!tabBox) return;
+  tabBox.classList.add("tabbox");
+  const ind = document.createElement("span");
+  ind.className = "tab-ind"; ind.setAttribute("aria-hidden", "true");
+  tabBox.appendChild(ind);
+  const btns = [...tabBox.querySelectorAll("button")];
+  const place = () => {
+    const on = tabBox.querySelector("button.on") || btns[0];
+    if (!on) { ind.style.width = "0px"; return; }
+    ind.style.width = on.offsetWidth + "px";
+    ind.style.transform = `translateX(${on.offsetLeft - tabBox.offsetLeft}px)`;
+  };
+  requestAnimationFrame(place);
+  window.addEventListener("resize", place);
+  btns.forEach((b, i) => b.addEventListener("click", () => {
+    const prev = btns.indexOf(tabBox.querySelector("button.on"));
+    requestAnimationFrame(() => {
+      place();
+      if (contentEl && prev >= 0 && prev !== i) {
+        contentEl.classList.remove("tabslide-f", "tabslide-b");
+        void contentEl.offsetWidth;
+        contentEl.classList.add(i > prev ? "tabslide-f" : "tabslide-b");
+      }
+    });
+  }));
 }
 
 // ボトムシート：スマホ幅のときだけ、詳細フィルター（#advanced / #advPanel）を

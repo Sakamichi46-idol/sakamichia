@@ -448,8 +448,8 @@ async function init() {
     session = E.clearPick(session, curPid);
     save(); renderGame();
   });
-  const reset = () => {
-    if (!confirm("このドラフトを終了して、設定からやり直しますか？")) return;
+  const reset = async () => {
+    if (!(await showConfirmDialog("このドラフトを終了して、設定からやり直しますか？", { okText: "終了してやり直す", danger: true }))) return;
     session = null; save();
     $("dmGame").hidden = true; $("dmFinish").hidden = true;
     $("dmSetupPanel").open = true;
