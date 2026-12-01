@@ -106,13 +106,23 @@ def main():
             cands += by_date.get(nd, [])
         prefs = pref_artists(code, r["groups"], date)
         pick = None
-        for pa in prefs:
+        # 所属グループ本人のコレクションを最優先する。発売日が同じ他グループの
+        # 先行配信シングル等を誤って拾う事故（17thSG=Kind of love 等）の防止。
+        for ga in sorted(r["groups"]):
             for c in cands:
-                if c.get("artistName") == pa:
+                if c.get("artistName") == ga:
                     pick = c
                     break
             if pick:
                 break
+        if not pick:
+            for pa in prefs:
+                for c in cands:
+                    if c.get("artistName") == pa:
+                        pick = c
+                        break
+                if pick:
+                    break
         if not pick and len(cands) == 1:
             pick = cands[0]
         if not pick and r["title"]:

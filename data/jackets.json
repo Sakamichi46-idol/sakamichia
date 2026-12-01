@@ -35,9 +35,9 @@
   "name": "今、話したい誰かがいる (Special Edition) - EP"
  },
  "13thSG|2025-01-29": {
-  "artist": "櫻坂46",
+  "artist": "日向坂46",
   "img": "assets/jackets/13thsg-2025-01-29.jpg",
-  "name": "UDAGAWA GENERATION - Single"
+  "name": "卒業写真だけが知ってる (Special Edition)"
  },
  "14thSG|2016-03-23": {
   "artist": "乃木坂46",
@@ -75,9 +75,9 @@
   "name": "インフルエンサー - EP"
  },
  "17thSG|2026-05-20": {
-  "artist": "櫻坂46",
+  "artist": "日向坂46",
   "img": "assets/jackets/17thsg-2026-05-20.jpg",
-  "name": "Lonesome rabbit - Single"
+  "name": "Kind of love(Special Edition)"
  },
  "18thSG|2017-08-09": {
   "artist": "乃木坂46",
@@ -278,6 +278,11 @@
   "artist": "乃木坂46",
   "img": "assets/jackets/42ndsg-2026-07-22.jpg",
   "name": "是非に及ばず (Special Edition)"
+ },
+ "43rdSG|2026-12-02": {
+  "artist": "乃木坂46",
+  "img": "assets/jackets/43rdsg-2026-12-02.jpg",
+  "name": "君ロス"
  },
  "4thAL|2019-04-17": {
   "artist": "乃木坂46",
@@ -538,10 +543,5 @@
   "artist": "乃木坂46",
   "img": "assets/jackets/underal-2018-01-10.jpg",
   "name": "僕だけの君 〜Under Super Best〜"
- },
- "43rdSG|2026-12-02": {
-  "artist": "乃木坂46",
-  "img": "assets/jackets/43rdsg-2026-12-02.jpg",
-  "name": "君ロス"
  }
 }
