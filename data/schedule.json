@@ -1,255 +1,6 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "days": {
-  "2026-11-29": [
-   {
-    "g": "乃木坂46",
-    "kind": "ラジオ",
-    "time": "12:00〜12:54",
-    "title": "J-WAVE「ADEKA KLEINE WUNDER」",
-    "members": [
-     "生田絵梨花"
-    ],
-    "url": "https://erikaikuta.jp/s/m12/media/detail/4125?ima=1419&year=2026&mont=11&day=29",
-    "solo": true
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "ライブ/イベント",
-    "time": "13:00～",
-    "title": "「GIFT〜Girls Idol Festival Tokyo〜」",
-    "members": [],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107319"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "テレビ",
-    "time": "13:40〜14:35",
-    "title": "フジテレビ系「ザ・ノンフィクション」",
-    "members": [
-     "齋藤飛鳥"
-    ],
-    "url": "https://asukasaito.jp/s/m15/media/detail/4727?ima=1422&year=2026&mont=11&day=29",
-    "solo": true
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "ラジオ",
-    "time": "18:00〜18:30",
-    "title": "文化放送「乃木坂46の「の」」",
-    "members": [
-     "海邉朱莉",
-     "弓木奈於"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107753"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "テレビ",
-    "time": "20:00〜20:45",
-    "title": "NHK総合「大河ドラマ『豊臣兄弟！』」",
-    "members": [
-     "井上和"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107643"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "ラジオ",
-    "time": "20:05〜22:55",
-    "title": "NHK AM「らじらー！サンデー」",
-    "members": [
-     "川﨑桜",
-     "奥田いろは",
-     "冨里奈央"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107751"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "テレビ",
-    "time": "23:00〜23:48",
-    "title": "テレビ東京系「有吉ぃぃeeeee！」",
-    "members": [
-     "弓木奈於"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107782"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "テレビ",
-    "time": "25:20〜25:50",
-    "title": "テレビ東京系「乃木坂工事中」",
-    "members": [],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107784"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "ライブ/イベント",
-    "time": "",
-    "title": "「プロスピA プロリーグ」2026シーズン",
-    "members": [
-     "黒見明香"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107720"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "",
-    "time": "",
-    "title": "『Endless SHOCK Memories -CONTINUE-』東京公演",
-    "members": [
-     "中村麗乃"
-    ],
-    "url": "https://nakamurareno.officialfc.jp/schedules/b3078ef9-765b-4c42-81e6-b10b21fc45b5",
-    "solo": true
-   },
-   {
-    "g": "櫻坂46",
-    "kind": "ラジオ",
-    "time": "19:00～",
-    "title": "文化放送「櫻坂46の『さ』」",
-    "members": [
-     "的野美青"
-    ],
-    "url": "https://sakurazaka46.com/s/s46/media/list"
-   },
-   {
-    "g": "櫻坂46",
-    "kind": "ラジオ",
-    "time": "23:00～23:30",
-    "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
-    "members": [
-     "小島凪紗"
-    ],
-    "url": "https://sakurazaka46.com/s/s46/media/list"
-   },
-   {
-    "g": "櫻坂46",
-    "kind": "ラジオ",
-    "time": "24:00～",
-    "title": "TOKYO FM「澤本・権八のすぐに終わりますから。」",
-    "members": [
-     "山﨑天"
-    ],
-    "url": "https://sakurazaka46.com/s/s46/media/list"
-   },
-   {
-    "g": "櫻坂46",
-    "kind": "テレビ",
-    "time": "24:50～",
-    "title": "テレビ東京「そこ曲がったら、櫻坂？」",
-    "members": [],
-    "url": "https://sakurazaka46.com/s/s46/media/list"
-   },
-   {
-    "g": "櫻坂46",
-    "kind": "配信",
-    "time": "25:20～",
-    "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
-    "members": [],
-    "url": "https://sakurazaka46.com/s/s46/media/list"
-   },
-   {
-    "g": "櫻坂46",
-    "kind": "配信",
-    "time": "25:20～",
-    "title": "Lemino「ちょこさく」",
-    "members": [],
-    "url": "https://sakurazaka46.com/s/s46/media/list"
-   },
-   {
-    "g": "櫻坂46",
-    "kind": "ミート＆グリート",
-    "time": "",
-    "title": "16th Single『愛MUST BE』発売記念 オンラインミート＆グリート（個別トーク会）",
-    "members": [
-     "櫻坂46"
-    ],
-    "url": "https://sakurazaka46.com/s/s46/media/list"
-   },
-   {
-    "g": "日向坂46",
-    "kind": "テレビ",
-    "time": "5:20〜5:30",
-    "title": "テレビ東京「推しエンタTV！」",
-    "members": [
-     "丹生明里"
-    ],
-    "url": "https://akarinibu.com/s/an/media/detail/12416?ima=1452&year=2026&mont=11&day=29",
-    "solo": true
-   },
-   {
-    "g": "日向坂46",
-    "kind": "イベント",
-    "time": "10:30～16:00",
-    "title": "京都ヒューマンフェスタ2026",
-    "members": [
-     "松田好花"
-    ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12321?ima=1411&year=2026&mont=11&day=29",
-    "solo": true
-   },
-   {
-    "g": "日向坂46",
-    "kind": "ラジオ",
-    "time": "18:30～19:00",
-    "title": "文化放送『日向坂46の「ひ」』",
-    "members": [],
-    "url": "https://www.hinatazaka46.com/s/official/media/detail/9892"
-   },
-   {
-    "g": "日向坂46",
-    "kind": "配信",
-    "time": "20:00～",
-    "title": "SHOWROOM配信(森本茉莉・石塚瑶季)",
-    "members": [],
-    "url": "https://www.hinatazaka46.com/s/official/media/detail/12435"
-   },
-   {
-    "g": "日向坂46",
-    "kind": "テレビ",
-    "time": "25:20～",
-    "title": "テレビ東京「日向坂で会いましょう」",
-    "members": [],
-    "url": "https://www.hinatazaka46.com/s/official/media/detail/11665"
-   },
-   {
-    "g": "日向坂46",
-    "kind": "配信",
-    "time": "25:50～",
-    "title": "Lemino「日向坂で会いましょう」見逃し配信",
-    "members": [],
-    "url": "https://www.hinatazaka46.com/s/official/media/detail/11666"
-   },
-   {
-    "g": "日向坂46",
-    "kind": "配信",
-    "time": "25:50～",
-    "title": "Lemino「まだまだ！日向坂で会いましょう」",
-    "members": [],
-    "url": "https://www.hinatazaka46.com/s/official/media/detail/11806"
-   },
-   {
-    "g": "日向坂46",
-    "kind": "テレビ",
-    "time": "25:50〜26:20",
-    "title": "テレビ東京「あにレコTV！」",
-    "members": [
-     "丹生明里"
-    ],
-    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=1452&year=2026&mont=11&day=29",
-    "solo": true
-   },
-   {
-    "g": "日向坂46",
-    "kind": "ミート＆グリート",
-    "time": "",
-    "title": "18thシングル『イチャイチャ虫』発売記念 forTUNE meets オンラインミート＆グリート（個別トーク会）※森本茉莉のみ",
-    "members": [],
-    "url": "https://www.hinatazaka46.com/s/official/media/detail/12255"
-   }
-  ],
   "2026-11-30": [
    {
     "g": "乃木坂46",
@@ -275,50 +26,6 @@
    },
    {
     "g": "乃木坂46",
-    "kind": "WEB",
-    "time": "18:15〜",
-    "title": "SHOWROOM「のぎおび」",
-    "members": [
-     "金川紗耶"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107781"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "ライブ/イベント",
-    "time": "18:30～",
-    "title": "「6期生全国ツアー2026前夜祭 福岡会場」",
-    "members": [
-     "海邉朱莉",
-     "川端晃菜",
-     "鈴木佑捺",
-     "長嶋凛桜",
-     "森平麗心"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107635"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "WEB",
-    "time": "19:00〜",
-    "title": "YouTube「週刊乃木坂ニュース」",
-    "members": [
-     "菅原咲月"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107786"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "ラジオ",
-    "time": "22:00〜25:00",
-    "title": "文化放送「レコメン！」",
-    "members": [
-     "矢田萌華"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107516"
-   },
-   {
-    "g": "乃木坂46",
     "kind": "テレビ",
     "time": "22:00〜",
     "title": "カンテレ・フジテレビ系「南田南弁護士は天才肌」",
@@ -327,36 +34,6 @@
     ],
     "url": "https://shiorikubo.com/s/m19/media/detail/4604?ima=1444&year=2026&mont=11&day=30",
     "solo": true
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "テレビ",
-    "time": "25:29〜25:59",
-    "title": "日本テレビ「乃木坂スター誕生！SIX」",
-    "members": [
-     "6期生"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107519"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "書籍",
-    "time": "",
-    "title": "「BUBKA」",
-    "members": [
-     "愛宕心響",
-     "大越ひなの",
-     "小津玲奈",
-     "海邉朱莉",
-     "川端晃菜",
-     "鈴木佑捺",
-     "瀬戸口心月",
-     "長嶋凛桜",
-     "増田三莉音",
-     "森平麗心",
-     "矢田萌華"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107747"
    },
    {
     "g": "乃木坂46",
@@ -382,17 +59,6 @@
    },
    {
     "g": "日向坂46",
-    "kind": "配信",
-    "time": "22:00～",
-    "title": "ABEMA「アナザーゾーン」",
-    "members": [
-     "正源司陽子",
-     "山下葉留花"
-    ],
-    "url": "https://www.hinatazaka46.com/s/official/media/detail/12443"
-   },
-   {
-    "g": "日向坂46",
     "kind": "テレビ",
     "time": "23:06〜23:55",
     "title": "テレビ東京「妻を引退します」",
@@ -401,16 +67,6 @@
     ],
     "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12138?ima=1411&year=2026&mont=11&day=30",
     "solo": true
-   },
-   {
-    "g": "日向坂46",
-    "kind": "ラジオ",
-    "time": "24:00～",
-    "title": "bayfm「清水理央のCheer up！」",
-    "members": [
-     "清水理央"
-    ],
-    "url": "https://www.hinatazaka46.com/s/official/media/detail/10858"
    },
    {
     "g": "日向坂46",
@@ -466,6 +122,16 @@
    },
    {
     "g": "乃木坂46",
+    "kind": "WEB",
+    "time": "19:00〜",
+    "title": "SHOWROOM「のぎおび」",
+    "members": [
+     "中西アルノ"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107791"
+   },
+   {
+    "g": "乃木坂46",
     "kind": "テレビ",
     "time": "19:00〜21:00",
     "title": "フジテレビ｢超調査チューズデイ｣",
@@ -493,7 +159,7 @@
     "members": [
      "生田絵梨花"
     ],
-    "url": "https://erikaikuta.jp/s/m12/media/detail/4734?ima=1420&year=2026&mont=12&day=01",
+    "url": "https://erikaikuta.jp/s/m12/media/detail/4734?ima=1406&year=2026&mont=12&day=01",
     "solo": true
    },
    {
@@ -528,13 +194,24 @@
    },
    {
     "g": "乃木坂46",
+    "kind": "書籍",
+    "time": "",
+    "title": "日刊スポーツ「坂道の火曜日」",
+    "members": [
+     "川﨑桜",
+     "瀬戸口心月"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107792"
+   },
+   {
+    "g": "乃木坂46",
     "kind": "WEB",
     "time": "",
     "title": "「ダ・ヴィンチnote」エッセイ連載 スタート",
     "members": [
      "山下美月"
     ],
-    "url": "https://mizukiyamashita.com/s/m16/media/detail/4738?ima=1425&year=2026&mont=12&day=01",
+    "url": "https://mizukiyamashita.com/s/m16/media/detail/4738?ima=1412&year=2026&mont=12&day=01",
     "solo": true
    },
    {
@@ -584,7 +261,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=1413&year=2026&mont=12&day=01",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=1357&year=2026&mont=12&day=01",
     "solo": true
    },
    {
@@ -595,7 +272,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=1453&year=2026&mont=12&day=01",
+    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=1444&year=2026&mont=12&day=01",
     "solo": true
    }
   ],
@@ -667,7 +344,7 @@
     "members": [
      "桜井玲香"
     ],
-    "url": "https://reikasakurai.com/s/m08/media/detail/4704?ima=1432&year=2026&mont=12&day=02",
+    "url": "https://reikasakurai.com/s/m08/media/detail/4704?ima=1420&year=2026&mont=12&day=02",
     "solo": true
    },
    {
@@ -707,7 +384,7 @@
     "members": [
      "与田祐希"
     ],
-    "url": "https://yuukiyoda.com/s/m18/media/detail/4511?ima=1438&year=2026&mont=12&day=02",
+    "url": "https://yuukiyoda.com/s/m18/media/detail/4511?ima=1425&year=2026&mont=12&day=02",
     "solo": true
    },
    {
@@ -764,7 +441,7 @@
     "members": [
      "山下美月"
     ],
-    "url": "https://mizukiyamashita.com/s/m16/media/detail/4709?ima=1425&year=2026&mont=12&day=02",
+    "url": "https://mizukiyamashita.com/s/m16/media/detail/4709?ima=1412&year=2026&mont=12&day=02",
     "solo": true
    },
    {
@@ -775,7 +452,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12419?ima=1453&year=2026&mont=12&day=02",
+    "url": "https://akarinibu.com/s/an/media/detail/12419?ima=1444&year=2026&mont=12&day=02",
     "solo": true
    },
    {
@@ -786,7 +463,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12444?ima=1453&year=2026&mont=12&day=02",
+    "url": "https://akarinibu.com/s/an/media/detail/12444?ima=1444&year=2026&mont=12&day=02",
     "solo": true
    },
    {
@@ -797,7 +474,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=1453&year=2026&mont=12&day=02",
+    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=1444&year=2026&mont=12&day=02",
     "solo": true
    },
    {
@@ -808,7 +485,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12418?ima=1453&year=2026&mont=12&day=02",
+    "url": "https://akarinibu.com/s/an/media/detail/12418?ima=1444&year=2026&mont=12&day=02",
     "solo": true
    }
   ],
@@ -851,7 +528,7 @@
     "members": [
      "生田絵梨花"
     ],
-    "url": "https://erikaikuta.jp/s/m12/media/detail/4536?ima=1420&year=2026&mont=12&day=03",
+    "url": "https://erikaikuta.jp/s/m12/media/detail/4536?ima=1406&year=2026&mont=12&day=03",
     "solo": true
    },
    {
@@ -938,7 +615,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=1453&year=2026&mont=12&day=03",
+    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=1444&year=2026&mont=12&day=03",
     "solo": true
    }
   ],
@@ -1002,7 +679,7 @@
     "members": [
      "齋藤飛鳥"
     ],
-    "url": "https://asukasaito.jp/s/m15/media/detail/4724?ima=1423&year=2026&mont=12&day=04",
+    "url": "https://asukasaito.jp/s/m15/media/detail/4724?ima=1409&year=2026&mont=12&day=04",
     "solo": true
    },
    {
@@ -1054,7 +731,7 @@
     "members": [
      "久保史緒里"
     ],
-    "url": "https://shiorikubo.com/s/m19/media/detail/4618?ima=1446&year=2026&mont=12&day=04",
+    "url": "https://shiorikubo.com/s/m19/media/detail/4618?ima=1435&year=2026&mont=12&day=04",
     "solo": true
    },
    {
@@ -1112,7 +789,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=1453&year=2026&mont=12&day=04",
+    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=1444&year=2026&mont=12&day=04",
     "solo": true
    },
    {
@@ -1156,7 +833,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=1453&year=2026&mont=12&day=04",
+    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=1444&year=2026&mont=12&day=04",
     "solo": true
    },
    {
@@ -1207,7 +884,7 @@
     "members": [
      "生田絵梨花"
     ],
-    "url": "https://erikaikuta.jp/s/m12/media/detail/4537?ima=1420&year=2026&mont=12&day=05",
+    "url": "https://erikaikuta.jp/s/m12/media/detail/4537?ima=1406&year=2026&mont=12&day=05",
     "solo": true
    },
    {
@@ -1218,7 +895,7 @@
     "members": [
      "齋藤飛鳥"
     ],
-    "url": "https://asukasaito.jp/s/m15/media/detail/4720?ima=1423&year=2026&mont=12&day=05",
+    "url": "https://asukasaito.jp/s/m15/media/detail/4720?ima=1409&year=2026&mont=12&day=05",
     "solo": true
    },
    {
@@ -1277,7 +954,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12445?ima=1453&year=2026&mont=12&day=05",
+    "url": "https://akarinibu.com/s/an/media/detail/12445?ima=1444&year=2026&mont=12&day=05",
     "solo": true
    },
    {
@@ -1298,7 +975,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=1453&year=2026&mont=12&day=05",
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=1444&year=2026&mont=12&day=05",
     "solo": true
    }
   ],
@@ -1321,7 +998,7 @@
     "members": [
      "生田絵梨花"
     ],
-    "url": "https://erikaikuta.jp/s/m12/media/detail/4125?ima=1420&year=2026&mont=12&day=06",
+    "url": "https://erikaikuta.jp/s/m12/media/detail/4125?ima=1406&year=2026&mont=12&day=06",
     "solo": true
    },
    {
@@ -1373,7 +1050,7 @@
     "members": [
      "生田絵梨花"
     ],
-    "url": "https://erikaikuta.jp/s/m12/media/detail/4735?ima=1420&year=2026&mont=12&day=06",
+    "url": "https://erikaikuta.jp/s/m12/media/detail/4735?ima=1406&year=2026&mont=12&day=06",
     "solo": true
    },
    {
@@ -1459,7 +1136,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12420?ima=1453&year=2026&mont=12&day=06",
+    "url": "https://akarinibu.com/s/an/media/detail/12420?ima=1444&year=2026&mont=12&day=06",
     "solo": true
    },
    {
@@ -1504,7 +1181,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=1453&year=2026&mont=12&day=06",
+    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=1444&year=2026&mont=12&day=06",
     "solo": true
    },
    {
@@ -1545,7 +1222,7 @@
     "members": [
      "久保史緒里"
     ],
-    "url": "https://shiorikubo.com/s/m19/media/detail/4605?ima=1446&year=2026&mont=12&day=07",
+    "url": "https://shiorikubo.com/s/m19/media/detail/4605?ima=1435&year=2026&mont=12&day=07",
     "solo": true
    },
    {
@@ -1566,7 +1243,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12421?ima=1453&year=2026&mont=12&day=07",
+    "url": "https://akarinibu.com/s/an/media/detail/12421?ima=1444&year=2026&mont=12&day=07",
     "solo": true
    },
    {
@@ -1577,7 +1254,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12139?ima=1413&year=2026&mont=12&day=07",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12139?ima=1357&year=2026&mont=12&day=07",
     "solo": true
    },
    {
@@ -1598,7 +1275,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=1453&year=2026&mont=12&day=07",
+    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=1444&year=2026&mont=12&day=07",
     "solo": true
    },
    {
@@ -1680,7 +1357,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12422?ima=1453&year=2026&mont=12&day=08",
+    "url": "https://akarinibu.com/s/an/media/detail/12422?ima=1444&year=2026&mont=12&day=08",
     "solo": true
    },
    {
@@ -1691,7 +1368,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=1413&year=2026&mont=12&day=08",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=1357&year=2026&mont=12&day=08",
     "solo": true
    },
    {
@@ -1702,7 +1379,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=1453&year=2026&mont=12&day=08",
+    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=1444&year=2026&mont=12&day=08",
     "solo": true
    }
   ],
@@ -1754,7 +1431,7 @@
     "members": [
      "与田祐希"
     ],
-    "url": "https://yuukiyoda.com/s/m18/media/detail/4511?ima=1438&year=2026&mont=12&day=09",
+    "url": "https://yuukiyoda.com/s/m18/media/detail/4511?ima=1425&year=2026&mont=12&day=09",
     "solo": true
    },
    {
@@ -1802,7 +1479,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=1453&year=2026&mont=12&day=09",
+    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=1444&year=2026&mont=12&day=09",
     "solo": true
    }
   ],
@@ -1890,7 +1567,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12423?ima=1453&year=2026&mont=12&day=10",
+    "url": "https://akarinibu.com/s/an/media/detail/12423?ima=1444&year=2026&mont=12&day=10",
     "solo": true
    },
    {
@@ -1919,7 +1596,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=1453&year=2026&mont=12&day=10",
+    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=1444&year=2026&mont=12&day=10",
     "solo": true
    }
   ],
@@ -2004,7 +1681,7 @@
     "members": [
      "伊藤万理華"
     ],
-    "url": "https://itomarika.com/s/m03/media/detail/4731?ima=1428&year=2026&mont=12&day=11",
+    "url": "https://itomarika.com/s/m03/media/detail/4731?ima=1415&year=2026&mont=12&day=11",
     "solo": true
    },
    {
@@ -2062,7 +1739,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=1453&year=2026&mont=12&day=11",
+    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=1444&year=2026&mont=12&day=11",
     "solo": true
    },
    {
@@ -2070,7 +1747,12 @@
     "kind": "ラジオ",
     "time": "11:30～",
     "title": "TOKYO FM「ローソン presents 日向坂46のほっとひといき！」",
-    "members": [],
+    "members": [
+     "髙橋未来虹",
+     "藤嶌果歩",
+     "山下葉留花",
+     "松尾桜"
+    ],
     "url": "https://www.hinatazaka46.com/s/official/media/detail/11521"
    },
    {
@@ -2081,7 +1763,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12424?ima=1453&year=2026&mont=12&day=11",
+    "url": "https://akarinibu.com/s/an/media/detail/12424?ima=1444&year=2026&mont=12&day=11",
     "solo": true
    },
    {
@@ -2097,7 +1779,9 @@
     "kind": "ラジオ",
     "time": "22:30～",
     "title": "J-WAVE「LOGISTEED RADIONOMICS」",
-    "members": [],
+    "members": [
+     "鶴崎仁香"
+    ],
     "url": "https://www.hinatazaka46.com/s/official/media/detail/11487"
    },
    {
@@ -2105,7 +1789,9 @@
     "kind": "ラジオ",
     "time": "24:00～",
     "title": "J-WAVE「SONY SONPO QUEST FOR THE FUTURE」",
-    "members": [],
+    "members": [
+     "小坂菜緒"
+    ],
     "url": "https://www.hinatazaka46.com/s/official/media/detail/10111"
    },
    {
@@ -2116,7 +1802,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=1453&year=2026&mont=12&day=11",
+    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=1444&year=2026&mont=12&day=11",
     "solo": true
    },
    {
@@ -2183,7 +1869,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12425?ima=1453&year=2026&mont=12&day=12",
+    "url": "https://akarinibu.com/s/an/media/detail/12425?ima=1444&year=2026&mont=12&day=12",
     "solo": true
    },
    {
@@ -2194,7 +1880,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=1453&year=2026&mont=12&day=12",
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=1444&year=2026&mont=12&day=12",
     "solo": true
    }
   ],
@@ -2207,7 +1893,7 @@
     "members": [
      "生田絵梨花"
     ],
-    "url": "https://erikaikuta.jp/s/m12/media/detail/4125?ima=1420&year=2026&mont=12&day=13",
+    "url": "https://erikaikuta.jp/s/m12/media/detail/4125?ima=1406&year=2026&mont=12&day=13",
     "solo": true
    },
    {
@@ -2327,7 +2013,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12426?ima=1453&year=2026&mont=12&day=13",
+    "url": "https://akarinibu.com/s/an/media/detail/12426?ima=1444&year=2026&mont=12&day=13",
     "solo": true
    },
    {
@@ -2370,7 +2056,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=1453&year=2026&mont=12&day=13",
+    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=1444&year=2026&mont=12&day=13",
     "solo": true
    }
   ],
@@ -2403,7 +2089,7 @@
     "members": [
      "久保史緒里"
     ],
-    "url": "https://shiorikubo.com/s/m19/media/detail/4606?ima=1446&year=2026&mont=12&day=14",
+    "url": "https://shiorikubo.com/s/m19/media/detail/4606?ima=1435&year=2026&mont=12&day=14",
     "solo": true
    },
    {
@@ -2424,7 +2110,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12427?ima=1453&year=2026&mont=12&day=14",
+    "url": "https://akarinibu.com/s/an/media/detail/12427?ima=1444&year=2026&mont=12&day=14",
     "solo": true
    },
    {
@@ -2435,7 +2121,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12140?ima=1413&year=2026&mont=12&day=14",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12140?ima=1357&year=2026&mont=12&day=14",
     "solo": true
    },
    {
@@ -2454,7 +2140,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=1453&year=2026&mont=12&day=14",
+    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=1444&year=2026&mont=12&day=14",
     "solo": true
    }
   ],
@@ -2565,7 +2251,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12428?ima=1453&year=2026&mont=12&day=15",
+    "url": "https://akarinibu.com/s/an/media/detail/12428?ima=1444&year=2026&mont=12&day=15",
     "solo": true
    },
    {
@@ -2576,7 +2262,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=1413&year=2026&mont=12&day=15",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=1357&year=2026&mont=12&day=15",
     "solo": true
    },
    {
@@ -2587,7 +2273,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=1453&year=2026&mont=12&day=15",
+    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=1444&year=2026&mont=12&day=15",
     "solo": true
    },
    {
@@ -2637,7 +2323,7 @@
     "members": [
      "与田祐希"
     ],
-    "url": "https://yuukiyoda.com/s/m18/media/detail/4511?ima=1438&year=2026&mont=12&day=16",
+    "url": "https://yuukiyoda.com/s/m18/media/detail/4511?ima=1425&year=2026&mont=12&day=16",
     "solo": true
    },
    {
@@ -2681,7 +2367,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12429?ima=1453&year=2026&mont=12&day=16",
+    "url": "https://akarinibu.com/s/an/media/detail/12429?ima=1444&year=2026&mont=12&day=16",
     "solo": true
    },
    {
@@ -2692,7 +2378,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=1453&year=2026&mont=12&day=16",
+    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=1444&year=2026&mont=12&day=16",
     "solo": true
    }
   ],
@@ -2795,7 +2481,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=1453&year=2026&mont=12&day=17",
+    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=1444&year=2026&mont=12&day=17",
     "solo": true
    }
   ],
@@ -2947,7 +2633,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=1453&year=2026&mont=12&day=18",
+    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=1444&year=2026&mont=12&day=18",
     "solo": true
    },
    {
@@ -2966,7 +2652,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12430?ima=1453&year=2026&mont=12&day=18",
+    "url": "https://akarinibu.com/s/an/media/detail/12430?ima=1444&year=2026&mont=12&day=18",
     "solo": true
    },
    {
@@ -2993,7 +2679,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=1453&year=2026&mont=12&day=18",
+    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=1444&year=2026&mont=12&day=18",
     "solo": true
    },
    {
@@ -3071,7 +2757,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12431?ima=1453&year=2026&mont=12&day=19",
+    "url": "https://akarinibu.com/s/an/media/detail/12431?ima=1444&year=2026&mont=12&day=19",
     "solo": true
    },
    {
@@ -3082,7 +2768,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=1453&year=2026&mont=12&day=19",
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=1444&year=2026&mont=12&day=19",
     "solo": true
    },
    {
@@ -3103,7 +2789,7 @@
     "members": [
      "生田絵梨花"
     ],
-    "url": "https://erikaikuta.jp/s/m12/media/detail/4125?ima=1420&year=2026&mont=12&day=20",
+    "url": "https://erikaikuta.jp/s/m12/media/detail/4125?ima=1406&year=2026&mont=12&day=20",
     "solo": true
    },
    {
@@ -3223,7 +2909,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12432?ima=1453&year=2026&mont=12&day=20",
+    "url": "https://akarinibu.com/s/an/media/detail/12432?ima=1444&year=2026&mont=12&day=20",
     "solo": true
    },
    {
@@ -3266,7 +2952,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=1453&year=2026&mont=12&day=20",
+    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=1444&year=2026&mont=12&day=20",
     "solo": true
    }
   ],
@@ -3289,7 +2975,7 @@
     "members": [
      "久保史緒里"
     ],
-    "url": "https://shiorikubo.com/s/m19/media/detail/4607?ima=1446&year=2026&mont=12&day=21",
+    "url": "https://shiorikubo.com/s/m19/media/detail/4607?ima=1435&year=2026&mont=12&day=21",
     "solo": true
    },
    {
@@ -3320,7 +3006,7 @@
     "members": [
      "山下美月"
     ],
-    "url": "https://mizukiyamashita.com/s/m16/media/detail/4729?ima=1425&year=2026&mont=12&day=21",
+    "url": "https://mizukiyamashita.com/s/m16/media/detail/4729?ima=1412&year=2026&mont=12&day=21",
     "solo": true
    },
    {
@@ -3331,7 +3017,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12433?ima=1453&year=2026&mont=12&day=21",
+    "url": "https://akarinibu.com/s/an/media/detail/12433?ima=1444&year=2026&mont=12&day=21",
     "solo": true
    },
    {
@@ -3342,7 +3028,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12141?ima=1413&year=2026&mont=12&day=21",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12141?ima=1357&year=2026&mont=12&day=21",
     "solo": true
    },
    {
@@ -3361,7 +3047,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=1453&year=2026&mont=12&day=21",
+    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=1444&year=2026&mont=12&day=21",
     "solo": true
    }
   ],
@@ -3473,7 +3159,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12434?ima=1453&year=2026&mont=12&day=22",
+    "url": "https://akarinibu.com/s/an/media/detail/12434?ima=1444&year=2026&mont=12&day=22",
     "solo": true
    },
    {
@@ -3492,7 +3178,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=1413&year=2026&mont=12&day=22",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=1357&year=2026&mont=12&day=22",
     "solo": true
    },
    {
@@ -3503,7 +3189,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=1453&year=2026&mont=12&day=22",
+    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=1444&year=2026&mont=12&day=22",
     "solo": true
    }
   ],
@@ -3565,7 +3251,7 @@
     "members": [
      "与田祐希"
     ],
-    "url": "https://yuukiyoda.com/s/m18/media/detail/4511?ima=1438&year=2026&mont=12&day=23",
+    "url": "https://yuukiyoda.com/s/m18/media/detail/4511?ima=1425&year=2026&mont=12&day=23",
     "solo": true
    },
    {
@@ -3596,7 +3282,7 @@
     "members": [
      "山下美月"
     ],
-    "url": "https://mizukiyamashita.com/s/m16/media/detail/4718?ima=1425&year=2026&mont=12&day=23",
+    "url": "https://mizukiyamashita.com/s/m16/media/detail/4718?ima=1412&year=2026&mont=12&day=23",
     "solo": true
    },
    {
@@ -3625,7 +3311,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=1453&year=2026&mont=12&day=23",
+    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=1444&year=2026&mont=12&day=23",
     "solo": true
    },
    {
@@ -3718,7 +3404,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12298?ima=1413&year=2026&mont=12&day=24",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12298?ima=1357&year=2026&mont=12&day=24",
     "solo": true
    },
    {
@@ -3745,7 +3431,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=1453&year=2026&mont=12&day=24",
+    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=1444&year=2026&mont=12&day=24",
     "solo": true
    }
   ],
@@ -3820,7 +3506,7 @@
     "members": [
      "久保史緒里"
     ],
-    "url": "https://shiorikubo.com/s/m19/media/detail/4609?ima=1446&year=2026&mont=12&day=25",
+    "url": "https://shiorikubo.com/s/m19/media/detail/4609?ima=1435&year=2026&mont=12&day=25",
     "solo": true
    },
    {
@@ -3878,7 +3564,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=1453&year=2026&mont=12&day=25",
+    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=1444&year=2026&mont=12&day=25",
     "solo": true
    },
    {
@@ -3913,7 +3599,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12299?ima=1413&year=2026&mont=12&day=25",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12299?ima=1357&year=2026&mont=12&day=25",
     "solo": true
    },
    {
@@ -3924,7 +3610,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=1453&year=2026&mont=12&day=25",
+    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=1444&year=2026&mont=12&day=25",
     "solo": true
    },
    {
@@ -4015,7 +3701,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=1453&year=2026&mont=12&day=26",
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=1444&year=2026&mont=12&day=26",
     "solo": true
    },
    {
@@ -4044,7 +3730,7 @@
     "members": [
      "生田絵梨花"
     ],
-    "url": "https://erikaikuta.jp/s/m12/media/detail/4125?ima=1420&year=2026&mont=12&day=27",
+    "url": "https://erikaikuta.jp/s/m12/media/detail/4125?ima=1406&year=2026&mont=12&day=27",
     "solo": true
    },
    {
@@ -4185,7 +3871,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=1453&year=2026&mont=12&day=27",
+    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=1444&year=2026&mont=12&day=27",
     "solo": true
    }
   ],
@@ -4208,7 +3894,7 @@
     "members": [
      "久保史緒里"
     ],
-    "url": "https://shiorikubo.com/s/m19/media/detail/4608?ima=1446&year=2026&mont=12&day=28",
+    "url": "https://shiorikubo.com/s/m19/media/detail/4608?ima=1435&year=2026&mont=12&day=28",
     "solo": true
    },
    {
@@ -4249,7 +3935,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=1453&year=2026&mont=12&day=28",
+    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=1444&year=2026&mont=12&day=28",
     "solo": true
    }
   ],
@@ -4311,7 +3997,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=1413&year=2026&mont=12&day=29",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=1357&year=2026&mont=12&day=29",
     "solo": true
    },
    {
@@ -4322,7 +4008,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=1453&year=2026&mont=12&day=29",
+    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=1444&year=2026&mont=12&day=29",
     "solo": true
    }
   ],
@@ -4373,7 +4059,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=1453&year=2026&mont=12&day=30",
+    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=1444&year=2026&mont=12&day=30",
     "solo": true
    }
   ],
@@ -4436,7 +4122,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=1453&year=2026&mont=12&day=31",
+    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=1444&year=2026&mont=12&day=31",
     "solo": true
    },
    {
@@ -4446,6 +4132,1879 @@
     "title": "宮地 すみれの誕生日",
     "members": [],
     "url": "https://www.hinatazaka46.com/s/official/media/detail/7045"
+   }
+  ],
+  "2027-01-01": [
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "10:55〜11:00（「なないろ日和」内）",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=1445&year=2027&mont=01&day=01",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "11:30～",
+    "title": "TOKYO FM「ローソン presents 日向坂46のほっとひといき！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11521"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "WEB連載",
+    "time": "18:00～",
+    "title": "「日向坂46平岡海月のあま〜い漂流記　お菓子い散文連載」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11510"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "22:30～",
+    "title": "J-WAVE「LOGISTEED RADIONOMICS」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11487"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "J-WAVE「SONY SONPO QUEST FOR THE FUTURE」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10111"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:00〜27:15",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=1445&year=2027&mont=01&day=01",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/5192"
+   }
+  ],
+  "2027-01-02": [
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "22:00～",
+    "title": "TBSラジオ「TALK ABOUT」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "守屋 麗奈の誕生日",
+    "members": [
+     "守屋麗奈"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "8:30～",
+    "title": "エフエム山陰「日向坂46 平尾帆夏のひら砲らじお」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10118"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "19:00〜19:30",
+    "title": "TBSラジオ「丹生明里 HAPPY CARAVAN」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=1445&year=2027&mont=01&day=02",
+    "solo": true
+   }
+  ],
+  "2027-01-03": [
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "19:00～",
+    "title": "文化放送「櫻坂46の『さ』」",
+    "members": [
+     "的野美青"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "23:00～23:30",
+    "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+    "members": [
+     "小島凪紗"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "24:50～",
+    "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「ちょこさく」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "18:30～19:00",
+    "title": "文化放送『日向坂46の「ひ」』",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/9892"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "25:20～",
+    "title": "テレビ東京「日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11665"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「日向坂で会いましょう」見逃し配信",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11666"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「まだまだ！日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11806"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "25:50〜26:20",
+    "title": "テレビ東京「あにレコTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=1445&year=2027&mont=01&day=03",
+    "solo": true
+   }
+  ],
+  "2027-01-04": [
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "bayfm「清水理央のCheer up！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10858"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "26:35〜26:50",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=1445&year=2027&mont=01&day=04",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「日経エンタテインメント！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11830"
+   }
+  ],
+  "2027-01-05": [
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "27:00〜28:30",
+    "title": "ニッポン放送「松田好花のオールナイトニッポン0」",
+    "members": [
+     "松田好花"
+    ],
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=1359&year=2027&mont=01&day=05",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:05〜27:20",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=1445&year=2027&mont=01&day=05",
+    "solo": true
+   }
+  ],
+  "2027-01-06": [
+   {
+    "g": "乃木坂46",
+    "kind": "書籍",
+    "time": "",
+    "title": "「anan」",
+    "members": [
+     "岩本蓮加"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107547"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:05〜27:20",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=1445&year=2027&mont=01&day=06",
+    "solo": true
+   }
+  ],
+  "2027-01-07": [
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "5:20～",
+    "title": "TBS「THE TIME,」",
+    "members": [
+     "松田里奈"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "25:56～",
+    "title": "テレビ朝日「サクラミーツ」",
+    "members": [
+     "大沼晶保",
+     "増本綺良",
+     "小島凪紗",
+     "谷口愛季",
+     "中嶋優月"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "ニッポン放送「日向坂46・正源司陽子のオールナイトニッポンX(クロス)」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12122"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:35〜27:50",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=1445&year=2027&mont=01&day=07",
+    "solo": true
+   }
+  ],
+  "2027-01-08": [
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "10:55〜11:00（「なないろ日和」内）",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=1445&year=2027&mont=01&day=08",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "11:30～",
+    "title": "TOKYO FM「ローソン presents 日向坂46のほっとひといき！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11521"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "22:30～",
+    "title": "J-WAVE「LOGISTEED RADIONOMICS」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11487"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "J-WAVE「SONY SONPO QUEST FOR THE FUTURE」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10111"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:00〜27:15",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=1445&year=2027&mont=01&day=08",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/5192"
+   }
+  ],
+  "2027-01-09": [
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "22:00～",
+    "title": "TBSラジオ「TALK ABOUT」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "遠藤 理子の誕生日",
+    "members": [
+     "遠藤理子"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "8:30～",
+    "title": "エフエム山陰「日向坂46 平尾帆夏のひら砲らじお」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10118"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "19:00〜19:30",
+    "title": "TBSラジオ「丹生明里 HAPPY CARAVAN」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=1445&year=2027&mont=01&day=09",
+    "solo": true
+   }
+  ],
+  "2027-01-10": [
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "ミュージカル『FOUR MINUTES -4分間のピアニスト-』",
+    "members": [
+     "林瑠奈"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107495"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "19:00～",
+    "title": "文化放送「櫻坂46の『さ』」",
+    "members": [
+     "的野美青"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "23:00～23:30",
+    "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+    "members": [
+     "小島凪紗"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "24:50～",
+    "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「ちょこさく」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "18:30～19:00",
+    "title": "文化放送『日向坂46の「ひ」』",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/9892"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "25:20～",
+    "title": "テレビ東京「日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11665"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「日向坂で会いましょう」見逃し配信",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11666"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「まだまだ！日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11806"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "25:50〜26:20",
+    "title": "テレビ東京「あにレコTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=1445&year=2027&mont=01&day=10",
+    "solo": true
+   }
+  ],
+  "2027-01-11": [
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "ミュージカル『FOUR MINUTES -4分間のピアニスト-』",
+    "members": [
+     "林瑠奈"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107495"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "bayfm「清水理央のCheer up！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10858"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "26:35〜26:50",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=1445&year=2027&mont=01&day=11",
+    "solo": true
+   }
+  ],
+  "2027-01-12": [
+   {
+    "g": "乃木坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "田村真佑 誕生日",
+    "members": [
+     "田村真佑"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/artist/48015"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "27:00〜28:30",
+    "title": "ニッポン放送「松田好花のオールナイトニッポン0」",
+    "members": [
+     "松田好花"
+    ],
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=1359&year=2027&mont=01&day=12",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:05〜27:20",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=1445&year=2027&mont=01&day=12",
+    "solo": true
+   }
+  ],
+  "2027-01-13": [
+   {
+    "g": "櫻坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "石森 璃花の誕生日",
+    "members": [
+     "石森璃花"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:05〜27:20",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=1445&year=2027&mont=01&day=13",
+    "solo": true
+   }
+  ],
+  "2027-01-14": [
+   {
+    "g": "乃木坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "川端晃菜 誕生日",
+    "members": [
+     "川端晃菜"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/artist/63105"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "",
+    "time": "",
+    "title": "『Endless SHOCK Memories -CONTINUE-』愛知公演",
+    "members": [
+     "中村麗乃"
+    ],
+    "url": "https://nakamurareno.officialfc.jp/schedules/6d34c5d4-7e64-4ca6-9f9a-ba4726a591b5",
+    "solo": true
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "5:20～",
+    "title": "TBS「THE TIME,」",
+    "members": [
+     "松田里奈"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "リリース",
+    "time": "20:00～",
+    "title": "16th Single『愛MUST BE』 CD購入者スペシャル応募抽選企画『ミニライブ メンバー解説付き』",
+    "members": [
+     "櫻坂46"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "25:56～",
+    "title": "テレビ朝日「サクラミーツ」",
+    "members": [
+     "大沼晶保",
+     "増本綺良",
+     "小島凪紗",
+     "谷口愛季",
+     "中嶋優月"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "ニッポン放送「日向坂46・正源司陽子のオールナイトニッポンX(クロス)」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12122"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:35〜27:50",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=1445&year=2027&mont=01&day=14",
+    "solo": true
+   }
+  ],
+  "2027-01-15": [
+   {
+    "g": "乃木坂46",
+    "kind": "映画",
+    "time": "",
+    "title": "映画『あきらめません！』石川県先行公開",
+    "members": [
+     "西野七瀬"
+    ],
+    "url": "https://nishinonanase.com/s/m04/media/detail/4694?ima=1405&year=2027&mont=01&day=15",
+    "solo": true
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "",
+    "time": "",
+    "title": "『Endless SHOCK Memories -CONTINUE-』愛知公演",
+    "members": [
+     "中村麗乃"
+    ],
+    "url": "https://nakamurareno.officialfc.jp/schedules/5e77f90c-d70d-481c-9da8-48dee11388e2",
+    "solo": true
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "10:55〜11:00（「なないろ日和」内）",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=1445&year=2027&mont=01&day=15",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "11:30～",
+    "title": "TOKYO FM「ローソン presents 日向坂46のほっとひといき！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11521"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "22:30～",
+    "title": "J-WAVE「LOGISTEED RADIONOMICS」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11487"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "J-WAVE「SONY SONPO QUEST FOR THE FUTURE」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10111"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:00〜27:15",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=1445&year=2027&mont=01&day=15",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/5192"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "清水 理央の誕生日",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/7039"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「コマーシャル・フォト」連載",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12369"
+   }
+  ],
+  "2027-01-16": [
+   {
+    "g": "乃木坂46",
+    "kind": "",
+    "time": "",
+    "title": "『Endless SHOCK Memories -CONTINUE-』愛知公演",
+    "members": [
+     "中村麗乃"
+    ],
+    "url": "https://nakamurareno.officialfc.jp/schedules/e76d4171-5264-45d7-aad8-53815adef6ea",
+    "solo": true
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "22:00～",
+    "title": "TBSラジオ「TALK ABOUT」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "8:30～",
+    "title": "エフエム山陰「日向坂46 平尾帆夏のひら砲らじお」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10118"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "19:00〜19:30",
+    "title": "TBSラジオ「丹生明里 HAPPY CARAVAN」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=1445&year=2027&mont=01&day=16",
+    "solo": true
+   }
+  ],
+  "2027-01-17": [
+   {
+    "g": "乃木坂46",
+    "kind": "",
+    "time": "",
+    "title": "『Endless SHOCK Memories -CONTINUE-』愛知公演",
+    "members": [
+     "中村麗乃"
+    ],
+    "url": "https://nakamurareno.officialfc.jp/schedules/c8b106bc-e6f5-4132-8694-90d4dcbbe763",
+    "solo": true
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "19:00～",
+    "title": "文化放送「櫻坂46の『さ』」",
+    "members": [
+     "的野美青"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "23:00～23:30",
+    "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+    "members": [
+     "小島凪紗"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "24:50～",
+    "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「ちょこさく」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "18:30～19:00",
+    "title": "文化放送『日向坂46の「ひ」』",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/9892"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "25:20～",
+    "title": "テレビ東京「日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11665"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「日向坂で会いましょう」見逃し配信",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11666"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「まだまだ！日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11806"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "25:50〜26:20",
+    "title": "テレビ東京「あにレコTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=1445&year=2027&mont=01&day=17",
+    "solo": true
+   }
+  ],
+  "2027-01-18": [
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107724"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "bayfm「清水理央のCheer up！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10858"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "26:35〜26:50",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=1445&year=2027&mont=01&day=18",
+    "solo": true
+   }
+  ],
+  "2027-01-19": [
+   {
+    "g": "乃木坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "黒見明香 誕生日",
+    "members": [
+     "黒見明香"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/artist/55383"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "27:00〜28:30",
+    "title": "ニッポン放送「松田好花のオールナイトニッポン0」",
+    "members": [
+     "松田好花"
+    ],
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=1359&year=2027&mont=01&day=19",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:05〜27:20",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=1445&year=2027&mont=01&day=19",
+    "solo": true
+   }
+  ],
+  "2027-01-20": [
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107725"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:05〜27:20",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=1445&year=2027&mont=01&day=20",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「non-no」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11915"
+   }
+  ],
+  "2027-01-21": [
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107725"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "",
+    "time": "",
+    "title": "『Endless SHOCK Memories -CONTINUE-』広島公演",
+    "members": [
+     "中村麗乃"
+    ],
+    "url": "https://nakamurareno.officialfc.jp/schedules/dcdaeec7-f2be-4c6a-b755-359f86f2ffb9",
+    "solo": true
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "5:20～",
+    "title": "TBS「THE TIME,」",
+    "members": [
+     "松田里奈"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "25:56～",
+    "title": "テレビ朝日「サクラミーツ」",
+    "members": [
+     "大沼晶保",
+     "増本綺良",
+     "小島凪紗",
+     "谷口愛季",
+     "中嶋優月"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "ニッポン放送「日向坂46・正源司陽子のオールナイトニッポンX(クロス)」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12122"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:35〜27:50",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=1445&year=2027&mont=01&day=21",
+    "solo": true
+   }
+  ],
+  "2027-01-22": [
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107725"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "映画",
+    "time": "",
+    "title": "映画『あきらめません！』全国公開",
+    "members": [
+     "西野七瀬"
+    ],
+    "url": "https://nishinonanase.com/s/m04/media/detail/4695?ima=1405&year=2027&mont=01&day=22",
+    "solo": true
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "イベント",
+    "time": "",
+    "title": "Erika Ikuta Birthday Event 2027",
+    "members": [
+     "生田絵梨花"
+    ],
+    "url": "https://erikaikuta.jp/s/m12/media/detail/4737?ima=1408&year=2027&mont=01&day=22",
+    "solo": true
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "",
+    "time": "",
+    "title": "『Endless SHOCK Memories -CONTINUE-』広島公演",
+    "members": [
+     "中村麗乃"
+    ],
+    "url": "https://nakamurareno.officialfc.jp/schedules/2f305be5-7133-4f88-bafc-e0354292641b",
+    "solo": true
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "山下 瞳月の誕生日",
+    "members": [
+     "山下瞳月"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "10:55〜11:00（「なないろ日和」内）",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=1445&year=2027&mont=01&day=22",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "11:30～",
+    "title": "TOKYO FM「ローソン presents 日向坂46のほっとひといき！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11521"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "22:30～",
+    "title": "J-WAVE「LOGISTEED RADIONOMICS」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11487"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "J-WAVE「SONY SONPO QUEST FOR THE FUTURE」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10111"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:00〜27:15",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=1445&year=2027&mont=01&day=22",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/5192"
+   }
+  ],
+  "2027-01-23": [
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107725"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "",
+    "time": "",
+    "title": "『Endless SHOCK Memories -CONTINUE-』広島公演",
+    "members": [
+     "中村麗乃"
+    ],
+    "url": "https://nakamurareno.officialfc.jp/schedules/3377f590-e6ba-43f7-8d8d-d66f6d08629a",
+    "solo": true
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "22:00～",
+    "title": "TBSラジオ「TALK ABOUT」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "8:30～",
+    "title": "エフエム山陰「日向坂46 平尾帆夏のひら砲らじお」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10118"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "19:00〜19:30",
+    "title": "TBSラジオ「丹生明里 HAPPY CARAVAN」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=1445&year=2027&mont=01&day=23",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「CanCam」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12003"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "蔵盛 妃那乃の誕生日",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10218"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ミート＆グリート",
+    "time": "",
+    "title": "19thシングル『アーカイブ』発売記念 forTUNE meets オンラインミート＆グリート（個別トーク会）",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12405"
+   }
+  ],
+  "2027-01-24": [
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107725"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "19:00～",
+    "title": "文化放送「櫻坂46の『さ』」",
+    "members": [
+     "的野美青"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "23:00～23:30",
+    "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+    "members": [
+     "小島凪紗"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "24:50～",
+    "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「ちょこさく」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "勝又 春の誕生日",
+    "members": [
+     "勝又春"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "目黒 陽色の誕生日",
+    "members": [
+     "目黒陽色"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "18:30～19:00",
+    "title": "文化放送『日向坂46の「ひ」』",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/9892"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "25:20～",
+    "title": "テレビ東京「日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11665"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「日向坂で会いましょう」見逃し配信",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11666"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「まだまだ！日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11806"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "25:50〜26:20",
+    "title": "テレビ東京「あにレコTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=1445&year=2027&mont=01&day=24",
+    "solo": true
+   }
+  ],
+  "2027-01-25": [
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "bayfm「清水理央のCheer up！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10858"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "26:35〜26:50",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=1445&year=2027&mont=01&day=25",
+    "solo": true
+   }
+  ],
+  "2027-01-26": [
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107726"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "27:00〜28:30",
+    "title": "ニッポン放送「松田好花のオールナイトニッポン0」",
+    "members": [
+     "松田好花"
+    ],
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=1359&year=2027&mont=01&day=26",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:05〜27:20",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=1445&year=2027&mont=01&day=26",
+    "solo": true
+   }
+  ],
+  "2027-01-27": [
+   {
+    "g": "乃木坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "矢田萌華 誕生日",
+    "members": [
+     "矢田萌華"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/artist/63111"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107726"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:05〜27:20",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=1445&year=2027&mont=01&day=27",
+    "solo": true
+   }
+  ],
+  "2027-01-28": [
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107726"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "5:20～",
+    "title": "TBS「THE TIME,」",
+    "members": [
+     "松田里奈"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "25:56～",
+    "title": "テレビ朝日「サクラミーツ」",
+    "members": [
+     "大沼晶保",
+     "増本綺良",
+     "小島凪紗",
+     "谷口愛季",
+     "中嶋優月"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ライブ",
+    "time": "",
+    "title": "「田村保乃 卒業コンサート」",
+    "members": [
+     "櫻坂46"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "ニッポン放送「日向坂46・正源司陽子のオールナイトニッポンX(クロス)」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12122"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:35〜27:50",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=1445&year=2027&mont=01&day=28",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "イベント",
+    "time": "",
+    "title": "放送作家松田好花 THE LIVE",
+    "members": [
+     "松田好花"
+    ],
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12322?ima=1359&year=2027&mont=01&day=28",
+    "solo": true
+   }
+  ],
+  "2027-01-29": [
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107726"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "その他",
+    "time": "",
+    "title": "映画「カイジ 人生リベンジゲーム」公開",
+    "members": [
+     "桜井玲香"
+    ],
+    "url": "https://reikasakurai.com/s/m08/media/detail/4730?ima=1421&year=2027&mont=01&day=29",
+    "solo": true
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ライブ",
+    "time": "",
+    "title": "「田村保乃 卒業コンサート」",
+    "members": [
+     "櫻坂46"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "10:55〜11:00（「なないろ日和」内）",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=1445&year=2027&mont=01&day=29",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "11:30～",
+    "title": "TOKYO FM「ローソン presents 日向坂46のほっとひといき！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11521"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "22:30～",
+    "title": "J-WAVE「LOGISTEED RADIONOMICS」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11487"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "J-WAVE「SONY SONPO QUEST FOR THE FUTURE」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10111"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "27:00〜27:15",
+    "title": "テレビ東京「推しエンタTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=1445&year=2027&mont=01&day=29",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/5192"
+   }
+  ],
+  "2027-01-30": [
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107726"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "",
+    "time": "",
+    "title": "「あけおめ、ことよろ2027 ～中村麗乃FC限定リアミ～」",
+    "members": [
+     "中村麗乃"
+    ],
+    "url": "https://nakamurareno.officialfc.jp/schedules/3896639b-3ee2-4158-8491-01e5d5eedc13",
+    "solo": true
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "22:00～",
+    "title": "TBSラジオ「TALK ABOUT」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "8:30～",
+    "title": "エフエム山陰「日向坂46 平尾帆夏のひら砲らじお」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10118"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "19:00〜19:30",
+    "title": "TBSラジオ「丹生明里 HAPPY CARAVAN」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=1445&year=2027&mont=01&day=30",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ミート＆グリート",
+    "time": "",
+    "title": "19thシングル『アーカイブ』発売記念 forTUNE meets オンラインミート＆グリート（個別トーク会）",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12405"
+   }
+  ],
+  "2027-01-31": [
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107726"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "19:00～",
+    "title": "文化放送「櫻坂46の『さ』」",
+    "members": [
+     "的野美青"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "23:00～23:30",
+    "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+    "members": [
+     "小島凪紗"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "24:50～",
+    "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「ちょこさく」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "イベント",
+    "time": "",
+    "title": "「FUKUOKA MUSIC FES.2027」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "18:30～19:00",
+    "title": "文化放送『日向坂46の「ひ」』",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/9892"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "25:20～",
+    "title": "テレビ東京「日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11665"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「日向坂で会いましょう」見逃し配信",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11666"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「まだまだ！日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11806"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "25:50〜26:20",
+    "title": "テレビ東京「あにレコTV！」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=1445&year=2027&mont=01&day=31",
+    "solo": true
    }
   ]
  }
