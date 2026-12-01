@@ -165,7 +165,7 @@ function saveState(){
 }
 function loadState(){ try{ return JSON.parse(localStorage.getItem(SKEY)||"null"); }catch(e){ return null; } }
 async function init() {
-  document.getElementById("mbCount").textContent = "読み込み中…";
+  document.getElementById("mbCount").textContent = "";
   document.getElementById("mbGrid").innerHTML = `<p style="color:var(--muted)">読み込み中…</p>`;
   MEMBERS = await loadJSON("members.json");
   PHOTOS = await loadJSON("member-photos.json");

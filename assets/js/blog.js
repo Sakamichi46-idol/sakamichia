@@ -138,7 +138,7 @@ function renderYearChips(){
   syncChips();
 }
 async function init(){
-  document.getElementById("count").textContent="読み込み中…";
+  document.getElementById("count").textContent="";
   document.getElementById("list").innerHTML=`<div class="empty">読み込み中…</div>`;
   INDEX=await loadJSON("blogs/index.json");
   const years=Object.keys(INDEX.years).sort().reverse();

@@ -738,28 +738,29 @@ document.addEventListener("DOMContentLoaded",()=>{
   });
   // 07 ドロワー：開いているときは右へスワイプして閉じられる（引き出す動きの対）。
   // 縦スクロールと競合しないよう、横移動が勝ったときだけ追従させる。
-  let swX=0,swY=0,swActive=false;
+  let swX=0,swY=0,swActive=false,swId=null;
   drawer.style.touchAction="pan-y";
-  drawer.addEventListener("touchcancel",()=>{ swActive=false; drawer.style.transition=""; drawer.style.transform=""; },{passive:true});
-  drawer.addEventListener("touchstart",e=>{
-    if(!document.body.classList.contains("drawer-open")||e.touches.length!==1) return;
-    swX=e.touches[0].clientX; swY=e.touches[0].clientY; swActive=true;
-  },{passive:true});
-  drawer.addEventListener("touchmove",e=>{
-    if(!swActive) return;
-    const dx=e.touches[0].clientX-swX, dy=e.touches[0].clientY-swY;
+  drawer.addEventListener("pointerdown",e=>{
+    if(!document.body.classList.contains("drawer-open")||!e.isPrimary) return;
+    swX=e.clientX; swY=e.clientY; swActive=true; swId=e.pointerId;
+  });
+  drawer.addEventListener("pointermove",e=>{
+    if(!swActive||e.pointerId!==swId) return;
+    const dx=e.clientX-swX, dy=e.clientY-swY;
     if(dx>8&&dx>Math.abs(dy)*1.4){
       drawer.style.transition="none";
       drawer.style.transform=`translateX(${dx}px)`;
     }
-  },{passive:true});
-  drawer.addEventListener("touchend",e=>{
-    if(!swActive) return;
+  });
+  const swEnd=e=>{
+    if(!swActive||(e.pointerId!=null&&e.pointerId!==swId)) return;
     swActive=false;
-    const dx=(e.changedTouches[0]?e.changedTouches[0].clientX:swX)-swX;
+    const dx=(e.clientX!=null?e.clientX:swX)-swX;
     drawer.style.transition=""; drawer.style.transform="";
     if(dx>70) setOpen(false);
-  },{passive:true});
+  };
+  drawer.addEventListener("pointerup",swEnd);
+  drawer.addEventListener("pointercancel",swEnd);
 });
 
 // ===== 小さな動き（2026-11-29） =====
