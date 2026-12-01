@@ -891,7 +891,8 @@ function wireTabs(tabBox, contentEl) {
     const on = tabBox.querySelector("button.on") || btns[0];
     if (!on) { ind.style.width = "0px"; return; }
     ind.style.width = on.offsetWidth + "px";
-    ind.style.transform = `translateX(${on.offsetLeft - tabBox.offsetLeft}px)`;
+    // offsetLeft は offsetParent 基準で tabBox 基準とは限らないため、画面上の実座標の差で合わせる
+    ind.style.transform = `translateX(${on.getBoundingClientRect().left - tabBox.getBoundingClientRect().left}px)`;
   };
   requestAnimationFrame(place);
   window.addEventListener("resize", place);
