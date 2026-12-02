@@ -4,7 +4,7 @@
 // 動き、「直っていない」ように見える事故が続いたため。オフライン時はキャッシュにフォールバック）。
 // CSS は stale-while-revalidate のまま（style.css は ?v=N の版番号管理で確実に切り替わる）。
 // その他の静的アセット（画像など）は cache-first。対象は同一オリジンの GET のみ。
-const VERSION = "v3";
+const VERSION = "v4";
 const STATIC_CACHE = "sakamichia-static-" + VERSION;
 const RUNTIME_CACHE = "sakamichia-runtime-" + VERSION;
 
