@@ -1,5 +1,6 @@
 let DATA=[]; let FORMS={}; let MEMB={}; const SEL=new Set(); const YSEL=new Set(); const TSEL=new Set(); const NSEL=new Set();
 let yearMS=null, typeMS=null, countMS=null;   // 年・曲種・人数の複数選択プルダウン（値は文字列で保持）
+let sgShown=60;   // 「もっと見る」の段階表示件数（遷移100選）
 let CBUCKET=[];   // 曲ごとの人数バケット（キー）。参加メンバー不明の曲は ""（人数フィルター時は対象外）
 // 人数の数え方は participantsOf と同じ（rows の配置、無ければ vocal、重複は除く）。
 // バケットは 10人まで人数そのまま、11〜15人／16〜20人は範囲にまとめ、21人以上は1つにする
@@ -161,7 +162,8 @@ function cardMembers(s,i){
   const txt=names.length<=3 ? names.join("、") : `${names.slice(0,3).join("、")} ほか（全${names.length}名）`;
   return `<br>${label}：${esc(txt)}`;
 }
-function render(){
+function render(keep){
+  if(!keep) sgShown=60;
   saveState();
   const q=document.getElementById("q").value, sort=document.getElementById("sort").value;
   let rows=DATA.map((s,i)=>[s,i]).filter(([s],i)=>matchG(s)&&(YSEL.size===0||YSEL.has(String(s.year)))&&(TSEL.size===0||TSEL.has(s.type||""))&&(NSEL.size===0||NSEL.has(CBUCKET[i]))&&(!MFILTER||(PARTS[i]&&PARTS[i].has(MFILTER)))&&includesAll(itemText([s.title,s.yomi,s.center,s.group,s.year,s.special,s.artist,s.group==="その他"?[...PARTS[i]]:[]]),q));
@@ -188,10 +190,15 @@ function render(){
     });
   }
   document.getElementById("count").textContent=`${rows.length}曲`+(MFILTER?`（${MFILTER}の参加曲）`:"");
-  document.getElementById("list").innerHTML=rows.map(([s,i])=>`<div class="card">${groupChip(s.group)}
+  const listEl=document.getElementById("list");
+  listEl.innerHTML=(rows.slice(0,sgShown).map(([s,i])=>`<div class="card">${groupChip(s.group)}
     <h3>${esc(s.title)}</h3><p>${s.year?esc(s.year)+"年 ・ ":""}${esc(s.type||"")}${s.artist?`<br>${esc(s.artist)}`:""}${cardMembers(s,i)}${s.center?`<br>センター：${esc(s.center)}`:""}</p>
     <p><a class="btn" href="${String(s.id).toLowerCase()}/">${s.group==="その他"?"詳細":"フォーメーション・詳細"}</a></p></div>`).join("")
+    + (rows.length>sgShown?`<div class="more-row"><button type="button" class="btn" id="sgMore">もっと見る（残り${rows.length-sgShown}件）</button></div>`:""))
     || `<div class="empty">条件に合う楽曲がありません。</div>`;
+  const sgMoreBtn=document.getElementById("sgMore");
+  if(sgMoreBtn) sgMoreBtn.addEventListener("click",()=>{ sgShown+=60; render(true); });
+  enterOnce(listEl);
 }
 // 参加メンバーの並びはメンバーページ（members.js）と統一する：系統→期→五十音（reading）。
 // 系統は改名をまたぐ「最後の所属」から判定し（欅坂46・櫻坂46は同一系統、日向坂46・けやき坂46も同一系統）、

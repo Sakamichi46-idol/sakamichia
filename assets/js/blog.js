@@ -139,7 +139,7 @@ function renderYearChips(){
 }
 async function init(){
   document.getElementById("count").textContent="";
-  document.getElementById("list").innerHTML=`<div class="empty">読み込み中…</div>`;
+  document.getElementById("list").innerHTML=`<div class="grid">${Array.from({ length: 6 }, () => `<div class="skel-card"><div class="skel skel-line"></div><div class="skel skel-line"></div><div class="skel skel-line short"></div></div>`).join("")}</div>`;
   INDEX=await loadJSON("blogs/index.json");
   const years=Object.keys(INDEX.years).sort().reverse();
   // 期間指定カレンダーの選択範囲は、データの最古年〜今日まで
@@ -805,6 +805,7 @@ function renderArticles(){
   const list=document.getElementById("list");
   list.innerHTML= ROWS.length ? `<div class="grid">${ROWS.slice((apage-1)*PAGE, apage*PAGE).map(cardHTML).join("")}</div>${pagerHTML(pages, apage)}`
     : `<div class="empty">条件に合う記事がありません。</div>`;
+  enterOnce(list.querySelector(".grid"));
   bindOpen(list);
   bindPager(list, apage, pages, p=>{ apage=p; renderArticles(); scrollToList(); saveState(); });
   listOwner="articles"; viewLiveKey.articles=stateKey();

@@ -3,6 +3,8 @@ const GROUPS = ["乃木坂46", "櫻坂46", "日向坂46", "欅坂46", "けやき
 const GCOL = { "乃木坂46": "#7e57c2", "櫻坂46": "#e77a9b", "日向坂46": "#5aa9d6", "欅坂46": "#5eba53", "けやき坂46": "#a4c639" };
 let MEMBERS = [], PHOTOS = {}, BLOGS = {}, SONGS = [], FORMS = {}, MEMBERLIVE = {}, GAL = {}, META = {};
 let fGroupSet = new Set(), fShowGrad = false, fQuery = "", fSort = "group";
+let viewMode = "grid";
+try { if (localStorage.getItem("sakamichia-members-view") === "list") viewMode = "list"; } catch (e) {}
 // 15 スプリット表示：PC幅（1024px以上）ではカードのタップで右の詳細パネルに出し、遷移しない
 let selectedName = null;
 const splitMQ = window.matchMedia("(min-width: 1024px)");
@@ -106,6 +108,13 @@ function cardHTML(m) {
   const genTxt = isExchange(m) ? "・交換留学生" : (m.gen ? "・" + m.gen + "期" : "");
   return `<button type="button" class="mb-card" data-name="${esc(m.name)}">${FAVS.has(m.name) ? `<span class="mb-fav" title="推し登録済み">★</span>` : ""}<span class="mb-photo">${ph}</span><span class="fm-name">${esc(m.name)}</span><span class="fm-sub">${esc(lg)}${genTxt}${m.graduated ? "・卒業" : ""}</span><span class="fm-sub">ブログ ${BLOGS[m.name] || 0}件</span></button>`;
 }
+function rowHTML(m) {
+  const url = mainPhotoURL(m.name);
+  const lg = lastGroup(m);
+  const ph = url ? `<img loading="lazy" src="${esc(url)}" alt="">` : `<span class="fm-initial" style="background:${GCOL[lg] || "#999"}">${esc(m.name.slice(0, 1))}</span>`;
+  const genTxt = isExchange(m) ? "・交換留学生" : (m.gen ? "・" + m.gen + "期" : "");
+  return `<button type="button" class="mb-row" data-name="${esc(m.name)}"><span class="mb-photo">${ph}</span><span class="mr-main"><span class="mr-name">${esc(m.name)}</span><span class="mr-sub">${esc(lg)}${genTxt}${m.graduated ? "・卒業" : ""} ・ ブログ ${BLOGS[m.name] || 0}件</span></span>${FAVS.has(m.name) ? `<span class="mb-fav" title="推し登録済み">★</span>` : ""}</button>`;
+}
 function render() {
   saveState();
   let list = MEMBERS.filter(m =>
@@ -123,6 +132,8 @@ function render() {
     ? `${list.length}人`
     : `現役 ${list.length}人を表示中（全${MEMBERS.length}人）`;
   const grid = document.getElementById("mbGrid");
+  grid.classList.toggle("as-list", viewMode === "list");
+  const itemHTML = viewMode === "list" ? rowHTML : cardHTML;
   if (!list.length) {
     grid.innerHTML = `<p style="color:var(--muted)">条件に合うメンバーがいません。</p>`;
   } else if (fSort === "group") {
@@ -135,22 +146,23 @@ function render() {
         lastFam = fam;
         html += `<div class="mb-sec" style="--page:${GCOL[fam] || "#999"}">${esc(FAMLABEL[fam] || fam)}</div>`;
       }
-      html += cardHTML(m);
+      html += itemHTML(m);
     }
     grid.innerHTML = html;
   } else {
-    grid.innerHTML = list.map(cardHTML).join("");
+    grid.innerHTML = list.map(itemHTML).join("");
   }
-  grid.querySelectorAll(".mb-card").forEach(c => c.addEventListener("click", () => {
+  grid.querySelectorAll(".mb-card,.mb-row").forEach(c => c.addEventListener("click", () => {
     if (splitMQ.matches) { selectMember(c.dataset.name); return; }
     const sl = slugOf(c.dataset.name); if (sl) location.href = sl + "/";
   }));
   // スプリット表示：選択中メンバーが一覧から外れたら先頭を選び直す
   if (splitMQ.matches) {
     if (!list.some(m => m.name === selectedName)) selectedName = list.length ? list[0].name : null;
-    grid.querySelectorAll(".mb-card").forEach(c => c.classList.toggle("sel", c.dataset.name === selectedName));
+    grid.querySelectorAll(".mb-card,.mb-row").forEach(c => c.classList.toggle("sel", c.dataset.name === selectedName));
     renderDetail();
   }
+  enterOnce(grid);
 }
 function syncGenOptions() {
   // 選択肢は表示中グループに実在する期だけにし、無くなった期の選択は自動で外す（MS 側で剪定される）
@@ -166,7 +178,7 @@ function saveState(){
 function loadState(){ try{ return JSON.parse(localStorage.getItem(SKEY)||"null"); }catch(e){ return null; } }
 async function init() {
   document.getElementById("mbCount").textContent = "";
-  document.getElementById("mbGrid").innerHTML = `<p style="color:var(--muted)">読み込み中…</p>`;
+  document.getElementById("mbGrid").innerHTML = Array.from({ length: 12 }, () => `<div class="skel-card"><div class="skel skel-img"></div><div class="skel skel-line"></div><div class="skel skel-line short"></div></div>`).join("");
   MEMBERS = await loadJSON("members.json");
   PHOTOS = await loadJSON("member-photos.json");
   const bidx = await loadJSON("blogs/index.json");
@@ -218,6 +230,15 @@ async function init() {
     input.value = it.label; fQuery = it.label; render(); input.focus();
   });
   document.getElementById("mbShowGrad").addEventListener("change", e => { fShowGrad = e.target.checked; render(); });
+  // 格子⇔一覧の切替（遷移100選「グリッド切り替え」）：選択は端末に保存する
+  const paintViewBtns = () => {
+    document.getElementById("mbViewGrid").classList.toggle("on", viewMode === "grid");
+    document.getElementById("mbViewList").classList.toggle("on", viewMode === "list");
+  };
+  paintViewBtns();
+  const setView = v => { viewMode = v; try { localStorage.setItem("sakamichia-members-view", v); } catch (e) {} paintViewBtns(); render(); };
+  document.getElementById("mbViewGrid").addEventListener("click", () => setView("grid"));
+  document.getElementById("mbViewList").addEventListener("click", () => setView("list"));
   document.getElementById("mbSort").addEventListener("input", e => { fSort = e.target.value; render(); });
   if (splitMQ.addEventListener) splitMQ.addEventListener("change", () => render());
   // 条件をリセット：グループ・期・卒業生表示・検索・並び替えをすべて初期状態に戻す

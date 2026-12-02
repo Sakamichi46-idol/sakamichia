@@ -1,4 +1,5 @@
 let DATA=[]; const DETAILS={};
+let lvShown=60;   // 「もっと見る」の段階表示件数（遷移100選）
 let INDEX=null; const SEXTRA={}; // 曲名・メンバー検索の索引（あとから読み込む）
 // 日付欄はカレンダー選択（input type="date"）で、値は ISO 形式（yyyy-mm-dd）。
 // parseDateText は念のための正規化（yyyy/mm/dd 表記も ISO に直して受ける）。
@@ -120,7 +121,7 @@ function setAttend(id, state){
   saveAttended();
   syncAttendCtl(id);
   renderAttend();
-  render();
+  render(true);
   if (typeof showToast === "function") {
     showToast(state === "venue" ? "「参戦した」で記録しました" : state === "stream" ? "「配信で見た」で記録しました" : "参戦記録を取り消しました");
   }
@@ -331,7 +332,8 @@ async function init(){
     else setTimeout(warm, 2500);
   }
 }
-function render(){
+function render(keep){
+  if(!keep) lvShown=60;
   saveState();
   const q=document.getElementById("q").value;
   document.body.dataset.group = GSEL.size===1 ? [...GSEL][0] : "";
@@ -355,11 +357,16 @@ function render(){
       return 0;
     });
   document.getElementById("count").textContent=`${rows.length}件の公演`;
-  document.getElementById("list").innerHTML= rows.map(l=>`<div class="card">${groupChip(l.group)}<h3>${esc(l.title)}${ATTENDED.get(l.id)==="venue"?`<span class="badge attend-badge">参戦済み</span>`:ATTENDED.get(l.id)==="stream"?`<span class="badge stream-badge">配信で見た</span>`:""}</h3>
+  const listEl=document.getElementById("list");
+  listEl.innerHTML= (rows.slice(0,lvShown).map(l=>`<div class="card">${groupChip(l.group)}<h3>${esc(l.title)}${ATTENDED.get(l.id)==="venue"?`<span class="badge attend-badge">参戦済み</span>`:ATTENDED.get(l.id)==="stream"?`<span class="badge stream-badge">配信で見た</span>`:""}</h3>
     <p>${esc(l.date)}${l.time?` ${esc(l.time)}開演`:""}<br>${esc(l.venue)}${l.region?`（${esc(l.region)}）`:""}</p>${tags(l.tags)}
     <p><button data-open="${esc(l.id)}">セットリストを見る（${esc(l.songCount)}曲）</button></p></div>`).join("")
+    + (rows.length>lvShown?`<div class="more-row"><button type="button" class="btn" id="lvMore">もっと見る（残り${rows.length-lvShown}件）</button></div>`:""))
     || `<div class="empty">条件に合う公演がありません。</div>`;
-  document.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",()=>openLive(b.dataset.open)));
+  listEl.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",()=>openLive(b.dataset.open)));
+  const lvMoreBtn=document.getElementById("lvMore");
+  if(lvMoreBtn) lvMoreBtn.addEventListener("click",()=>{ lvShown+=60; render(true); });
+  enterOnce(listEl);
 }
 const SECNAME={main:"本編",encore:"アンコール",double:"ダブルアンコール"};
 const blobCache=new Map(); // 生成済みのセトリ画像は公演ごとに保持し、開き直しを即時表示にする

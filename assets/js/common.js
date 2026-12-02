@@ -797,6 +797,79 @@ function showToast(msg) {
   t._hideTimer = setTimeout(() => t.classList.remove("show"), 2200);
 }
 
+// ===== 第3弾（2026-12-02）：空状態から一覧へ／拡大プレビュー／レールの慣性スクロール =====
+// 空状態（読み込み中など）から一覧へ：その一覧の初回表示だけ、子要素を少しずつ遅らせてふわっと出す。
+const _enteredOnce = new WeakSet();
+function enterOnce(el) {
+  if (!el || _enteredOnce.has(el)) return;
+  _enteredOnce.add(el);
+  el.classList.add("enter-once");
+  setTimeout(() => el.classList.remove("enter-once"), 1000);
+}
+
+// 写真の拡大プレビュー：画面いっぱいに大きく見せ、タップ／×／Escで閉じる。
+function openPhotoPreview(src, cap) {
+  let ov = document.querySelector(".photo-preview");
+  if (!ov) {
+    ov = document.createElement("div");
+    ov.className = "photo-preview";
+    ov.innerHTML = `<button type="button" class="pp-close" aria-label="閉じる">×</button><img alt=""><div class="pp-cap"></div>`;
+    ov.addEventListener("click", () => { ov.hidden = true; });
+    ov.querySelector(".pp-close").addEventListener("click", (e) => { e.stopPropagation(); ov.hidden = true; });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") ov.hidden = true; });
+    document.body.appendChild(ov);
+  }
+  ov.querySelector("img").src = src;
+  ov.querySelector(".pp-cap").textContent = cap || "";
+  ov.hidden = false;
+}
+
+// 慣性スクロール：横レールをマウスでつかんで弾くと、勢いで滑ってから止まる。
+// タッチ操作は標準の勢い＋スクロールスナップに任せ、ここでは扱わない。
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".rail").forEach((rail) => {
+    let down = false, dragging = false, startX = 0, startL = 0, lastX = 0, lastT = 0, vel = 0, raf = 0, movedAt = 0;
+    const stopInertia = () => { if (raf) cancelAnimationFrame(raf); raf = 0; };
+    rail.addEventListener("pointerdown", (e) => {
+      if (e.pointerType !== "mouse" || e.button !== 0) return;
+      stopInertia();
+      down = true; dragging = false;
+      startX = lastX = e.clientX; startL = rail.scrollLeft; vel = 0; lastT = performance.now();
+    });
+    rail.addEventListener("pointermove", (e) => {
+      if (!down) return;
+      const dx = e.clientX - startX;
+      if (!dragging && Math.abs(dx) > 6) {
+        dragging = true; rail.classList.add("dragging");
+        try { rail.setPointerCapture(e.pointerId); } catch (err) {}
+      }
+      if (!dragging) return;
+      rail.scrollLeft = startL - dx;
+      const now = performance.now(), dt = now - lastT;
+      if (dt > 0) { vel = (e.clientX - lastX) / dt; lastX = e.clientX; lastT = now; }
+    });
+    const end = () => {
+      if (!down) return;
+      down = false;
+      if (!dragging) return;
+      dragging = false; movedAt = performance.now();
+      rail.classList.remove("dragging");
+      let v = -vel * 16;
+      const step = () => {
+        if (Math.abs(v) < 0.4) { raf = 0; return; }
+        rail.scrollLeft += v; v *= 0.94;
+        raf = requestAnimationFrame(step);
+      };
+      if (Math.abs(v) >= 0.4) raf = requestAnimationFrame(step);
+    };
+    rail.addEventListener("pointerup", end);
+    rail.addEventListener("pointercancel", end);
+    rail.addEventListener("click", (e) => {
+      if (performance.now() - movedAt < 250) { e.preventDefault(); e.stopPropagation(); }
+    }, true);
+  });
+});
+
 // ===== 画面遷移（2026-12-01） =====
 // 03 クロスフェード＋04 タブ切り替え：下部ナビ経由の遷移では、View Transitions の
 // 種別（bnav-next / bnav-prev）を付けて中身を横に送る（CSS側でアニメーションを切替）。

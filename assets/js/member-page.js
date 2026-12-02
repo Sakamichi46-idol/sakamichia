@@ -85,11 +85,9 @@
       renderFavPhotoCtl();
     }));
     mainImg.addEventListener("click", () => {
-      mainImg.src = MD.latestSrc;
-      curF = latestF;
-      if (mainCap) mainCap.textContent = MD.latestCap;
-      gal.forEach(x => x.el.classList.toggle("on", x.el.dataset.src === MD.latestSrc));
-      renderFavPhotoCtl();
+      // 拡大プレビュー（遷移100選）：メイン写真をタップで画面いっぱいに大きく見る。
+      // 最新の写真に戻す操作は、ギャラリーで最新のサムネイルをタップすればよい。
+      if (typeof openPhotoPreview === "function") openPhotoPreview(mainImg.src, mainCap ? mainCap.textContent : "");
     });
   }
   renderFavPhotoCtl();
