@@ -56,7 +56,7 @@ function renderDetail() {
 }
 function selectMember(name) {
   selectedName = name;
-  document.querySelectorAll(".mb-card").forEach(c => c.classList.toggle("sel", c.dataset.name === name));
+  document.querySelectorAll(".mb-card,.mb-row").forEach(c => c.classList.toggle("sel", c.dataset.name === name));
   renderDetail();
 }
 // グループは複数選択可（選んだグループのいずれかに所属していれば通す＝OR、空＝すべて）

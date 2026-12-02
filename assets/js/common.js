@@ -819,7 +819,16 @@ function openPhotoPreview(src, cap) {
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") ov.hidden = true; });
     document.body.appendChild(ov);
   }
-  ov.querySelector("img").src = src;
+  const pimg = ov.querySelector("img");
+  pimg.style.width = ""; pimg.style.height = "";
+  pimg.onload = () => {
+    // 元画像が小さい場合は最大2倍まで引き伸ばして「拡大」らしく見せる（それ以上は粗くなるため上限つき）
+    const nw = pimg.naturalWidth, nh = pimg.naturalHeight;
+    if (!nw || !nh) return;
+    const scale = Math.min((window.innerWidth * 0.94) / nw, (window.innerHeight * 0.84) / nh, 2);
+    if (scale > 1) { pimg.style.width = Math.round(nw * scale) + "px"; pimg.style.height = Math.round(nh * scale) + "px"; }
+  };
+  pimg.src = src;
   ov.querySelector(".pp-cap").textContent = cap || "";
   ov.hidden = false;
 }
