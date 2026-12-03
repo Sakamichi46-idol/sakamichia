@@ -485,21 +485,48 @@ function pickQuestions(mode) {
   const seenArr = quizSeenGet("anagram"), seenSet = new Set(seenArr);
   const ordered = [...agShuffle(combos.filter(c => !seenSet.has(cKey(c)))),
     ...combos.filter(c => seenSet.has(cKey(c))).sort((a, b) => seenArr.indexOf(cKey(a)) - seenArr.indexOf(cKey(b)))];
-  const usedKatas = new Set(), picked = [], rest = [];
+  const usedKatas = new Set(), picked = [];
   // 楽曲の組み合わせは最初の3問だけ在庫から出し、残りはその場生成にする（2026-11-09ユーザー決定）
   const stockLimit = mode === "song" ? 3 : AG_TOTAL;
-  for (const c of ordered) {
-    const itemKatas = c.items.map(it => it.kata);
-    if (itemKatas.some(k => usedKatas.has(k))) { rest.push(c); continue; }
-    itemKatas.forEach(k => usedKatas.add(k));
-    picked.push(c);
-    if (picked.length >= stockLimit) break;
+  // 1ゲーム内で同じ素材を2問に出さない（ユーザー指定のルール）。
+  // 貪欲に詰め込むだけだと、プールが小さい条件（例：メンバー3人分・卒業生なしでは
+  // 在庫が21件しかない）で途中で詰まってしまい、重なりを許す補充で同じメンバーが
+  // 再登場してしまう。未出題ブロックの並びを変えて最大100回まで試し、
+  // 最も多く詰め込めた結果を採用する。
+  const tryDisjoint = cands => {
+    const used = new Set(), got = [];
+    for (const c of cands) {
+      const ks = c.items.map(it => it.kata);
+      if (ks.some(k => used.has(k))) continue;
+      ks.forEach(k => used.add(k));
+      got.push(c);
+      if (got.length >= stockLimit) break;
+    }
+    return got;
+  };
+  // まず出題済み回避の並びで試し、詰まったら全体をシャッフルし直して試す。
+  // （出題済み回避の並びは、同じ条件で繰り返し遊ぶと古い順に固定されてしまい、
+  // シャッフルしないと毎回同じ詰まり方をするため、再試行では全体を混ぜる）
+  let bestPick = tryDisjoint(ordered);
+  for (let t = 0; t < 99 && bestPick.length < stockLimit; t++) {
+    const got = tryDisjoint(agShuffle([...ordered]));
+    if (got.length > bestPick.length) bestPick = got;
   }
+  for (const c of bestPick) { picked.push(c); c.items.forEach(it => usedKatas.add(it.kata)); }
   if (mode !== "song") {
-    // 同じ素材の再利用を避けると目標数に届かない場合は、残りから補充する
-    for (const c of rest) {
-      if (picked.length >= Math.min(AG_TOTAL, combos.length)) break;
-      if (!picked.includes(c)) picked.push(c);
+    // 重なりなしでは目標数に届かない場合（プール自体が小さい条件）だけ、
+    // まだ使っていない組み合わせの中から「すでに使った素材との重なりが最も少ないもの」を
+    // 1つずつ選んで補充し、重複を最小限に抑える
+    while (picked.length < Math.min(AG_TOTAL, combos.length)) {
+      let bestC = null, bestOv = Infinity;
+      for (const c of combos) {
+        if (picked.includes(c)) continue;
+        const ov = c.items.filter(it => usedKatas.has(it.kata)).length;
+        if (ov < bestOv) { bestOv = ov; bestC = c; }
+      }
+      if (!bestC) break;
+      picked.push(bestC);
+      bestC.items.forEach(it => usedKatas.add(it.kata));
     }
     // それでも10問に届かない（プール自体が10件未満）場合は、組み合わせを繰り返し使って10問出す。
     // 繰り返しのたびにシャッフルは選び直されるので、並びは毎回変わりうる
