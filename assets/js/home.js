@@ -113,14 +113,7 @@ function renderKv(){
     return lst.filter(x => x && x.img).map(x => ({href: x.url, ext: true, img: x.img, chip: g}));
   });
   for (let i = 0; i < 3; i++) for (const lst of kvByGroup) if (lst[i]) slides.push(lst[i]);
-  if (slides.length){
-    const mv2 = (DB.songs || []).filter(x => x.mv).sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")))[0];
-    if (mv2){
-      const mm = String(mv2.mv).match(/(?:v=|youtu\.be\/)([\w-]{6,})/);
-      if (mm) slides.push({href: `songs/${String(mv2.id).toLowerCase()}/`, img: `https://i.ytimg.com/vi/${mm[1]}/maxresdefault.jpg`,
-        kicker: "MOVIE", title: `『${mv2.title}』`, sub: `${mv2.group} ・ 公式MV`});
-    }
-  }
+  // KVスライダーは公式KVのみ（各グループ3枚ずつ・計9枚）。MVスライドは足さない（最初の決まり）。
   const up = titles.filter(x => x.date > today).sort(byDate)[0];
   if (!slides.length && up) slides.push({href: `songs/${String(up.id).toLowerCase()}/`, bg: GCOL[up.group] || "#2b2430",
     kicker: "NEW RELEASE", title: `『${up.title}』`, sub: `${up.group} ${relName(up.release)} ・ ${p9fmt(up.date)} 発売予定`});
@@ -142,7 +135,7 @@ function renderKv(){
     slides.push({href: live.it.url, ext: true, bg: "#2b2430", kicker: "UPCOMING LIVE",
       title: live.it.title, sub: `${dt.getMonth() + 1}月${dt.getDate()}日（${WD2[dt.getDay()]}） ・ ${live.it.g}`});
   }
-  const mv = slides.some(x => x.kicker === "MOVIE") ? null
+  const mv = slides.length ? null
     : (DB.songs || []).filter(x => x.mv).sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")))[0];
   if (mv){
     const m = String(mv.mv).match(/(?:v=|youtu\.be\/)([\w-]{6,})/);
