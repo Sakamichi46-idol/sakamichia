@@ -564,6 +564,16 @@ function pickQuestions(mode) {
   return qs;
 }
 
+// 表示文字列に、答え（素材の読み）の連続3文字がそのまま含まれているか。
+// 読みが3文字未満の素材は、読み全体が含まれていないかで判定する
+function agHasAnswerChunk(text, items) {
+  for (const it of items) {
+    const k = it.kata, L = Math.min(3, k.length);
+    for (let i = 0; i + L <= k.length; i++) if (text.includes(k.slice(i, i + L))) return true;
+  }
+  return false;
+}
+
 function startQuestion() {
   const q = questions[qIdx];
   if (q.rt && !q.ready) { rtWaitFor(q); return; }
@@ -578,7 +588,13 @@ function startQuestion() {
   // 保持し、タイルを戻したとき・リセットしたときの復元先になる。
   // ただし「読める文章」の問題（q.d あり）では、キャプションの文がタイルでも
   // そのまま読めるよう、文の並び順どおりに置く。
-  if (!q.d) agShuffle(pool);
+  // ランダムに並べ替えた結果、答えの読みの連続3文字（例：タカハシミクニの
+  // 「ミクニ」）がそのまま読める塊として現れた場合は引き直す。答えの一部が
+  // 順序どおりに見えてしまうと、シャッフルする意味がなくなる（2026-12-14ユーザー指摘）
+  if (!q.d) {
+    let guard = 0;
+    do { agShuffle(pool); } while (guard++ < 200 && agHasAnswerChunk(pool.map(id => tiles.get(id)).join(""), q.items));
+  }
   cur = {
     q, kata: q.kata, base: 100 * q.items.length, tiles, pool,
     initialPool: [...pool],
