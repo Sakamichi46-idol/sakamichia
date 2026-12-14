@@ -28,7 +28,7 @@ let AG_DICT = new Map(); // 読み（カタカナ）-> [{kind, label}]（別解�
 let AG_KATAS = []; // 全素材の読み一覧（組み合わせ判定の分割用）
 let AG_GRAD = new Map(); // メンバー名 -> 卒業生かどうか（members.json 由来）
 let selMode = "member";
-let gameTotal = AG_TOTAL; // そのゲームの出題数（プールが1件以上なら常に10問。不足分は同じ対象を繰り返し出題する）
+let gameTotal = AG_TOTAL; // そのゲームの出題数（最大10問。同じ対象を繰り返さないため、条件によっては10問未満になる）
 // 絞り込み設定：グループは複数選択（空 = すべて、OR条件）。status はメンバー素材にのみ効く
 // （"all" = 卒業生あり / "active" = 卒業生なし（現役のみ）、既定は "all"。
 // 卒業生のみの選択肢は2026-11-07に廃止。旧設定の "grad" は "all" として読み替える）。
@@ -91,6 +91,32 @@ function agFilteredCombos(mode, count) {
 function agPoolCount(mode) {
   if (agSettings.count === 1) return new Set(agFilteredSources(mode).map(it => it.e.kata)).size;
   return agFilteredCombos(mode, agSettings.count).length;
+}
+// 現在の設定で「同じ素材を繰り返さずに」出せる問題数の見込み（開始画面の表示用）。
+// pickQuestions と同じ貪欲な重なり回避を、出題済み記録に触れずに試す
+function agDisjointEstimate(mode) {
+  if (agSettings.count === 1) {
+    return Math.min(AG_TOTAL, new Set(agFilteredSources(mode).map(it => it.e.kata)).size);
+  }
+  const combos = agFilteredCombos(mode, agSettings.count);
+  if (!combos.length) return 0;
+  const tryD = cands => {
+    const used = new Set(), got = [];
+    for (const c of cands) {
+      const ks = c.items.map(it => it.kata);
+      if (ks.some(k => used.has(k))) continue;
+      ks.forEach(k => used.add(k));
+      got.push(c);
+      if (got.length >= AG_TOTAL) break;
+    }
+    return got.length;
+  };
+  let best = tryD(combos);
+  for (let t = 0; t < 99 && best < AG_TOTAL; t++) {
+    const g = tryD(agShuffle([...combos]));
+    if (g > best) best = g;
+  }
+  return best;
 }
 let questions = [], qIdx = 0, score = 0, results = [];
 let cur = null; // {q, kata, base, tiles:Map(id->ch), rows:[[id]...](素材ごとの行), pool:[id], initialPool:[id], locked:Set(tileId), hints, judged, built, clueStages, clueUsed, activeRow}
@@ -462,16 +488,9 @@ function pickQuestions(mode) {
     const byKata = new Map();
     for (const it of agShuffle(agFilteredSources(mode))) if (!byKata.has(it.e.kata)) byKata.set(it.e.kata, it);
     const picks = quizPick("anagram", [...byKata.values()], Math.min(AG_TOTAL, byKata.size), it => "1:" + it.e.kata);
-    // プールが10件未満でも10問出す（2026-11-07ユーザー要望：グループ縛りでも10問）。
-    // 不足分はプールをシャッフルし直しながら繰り返し引く（同じ素材が連続しないようにする）
-    const uniq = [...byKata.values()];
-    while (picks.length < AG_TOTAL && uniq.length) {
-      for (const it of agShuffle([...uniq])) {
-        if (picks.length >= AG_TOTAL) break;
-        if (uniq.length > 1 && picks[picks.length - 1] === it) continue;
-        picks.push(it);
-      }
-    }
+    // プールが10件未満のときは、その件数だけ出題する（繰り返し出題はしない）。
+    // 2026-11-07の「グループ縛りでも10問出す」要望より、2026-12-03の
+    // 「1ゲーム内で同じ素材を2問に出さない」ルールを優先する（2026-12-14変更）
     return picks.map(it => {
       const q = buildAnagramQuestion(it.e);
       return { items: [agSingleItem(it.e, it.kind)], kind: it.kind, kata: it.e.kata, text: q.text, parts: q.parts, d: q.d };
@@ -513,31 +532,9 @@ function pickQuestions(mode) {
     if (got.length > bestPick.length) bestPick = got;
   }
   for (const c of bestPick) { picked.push(c); c.items.forEach(it => usedKatas.add(it.kata)); }
-  if (mode !== "song") {
-    // 重なりなしでは目標数に届かない場合（プール自体が小さい条件）だけ、
-    // まだ使っていない組み合わせの中から「すでに使った素材との重なりが最も少ないもの」を
-    // 1つずつ選んで補充し、重複を最小限に抑える
-    while (picked.length < Math.min(AG_TOTAL, combos.length)) {
-      let bestC = null, bestOv = Infinity;
-      for (const c of combos) {
-        if (picked.includes(c)) continue;
-        const ov = c.items.filter(it => usedKatas.has(it.kata)).length;
-        if (ov < bestOv) { bestOv = ov; bestC = c; }
-      }
-      if (!bestC) break;
-      picked.push(bestC);
-      bestC.items.forEach(it => usedKatas.add(it.kata));
-    }
-    // それでも10問に届かない（プール自体が10件未満）場合は、組み合わせを繰り返し使って10問出す。
-    // 繰り返しのたびにシャッフルは選び直されるので、並びは毎回変わりうる
-    while (picked.length < AG_TOTAL && combos.length) {
-      for (const c of agShuffle([...combos])) {
-        if (picked.length >= AG_TOTAL) break;
-        if (combos.length > 1 && picked[picked.length - 1] === c) continue;
-        picked.push(c);
-      }
-    }
-  }
+  // 重なりなしで10問に届かない条件では、届いた分だけを出題する（2026-12-14変更）。
+  // 以前は重なりの少ない組み合わせや繰り返しで10問に補充していたが、それでは
+  // 「1ゲーム内で同じ素材を2問に出さない」（2026-12-03）ルールが守れないため廃止した
   quizSeenTouch("anagram", picked.map(cKey));
   const qs = picked.map(agStockComboQuestion);
   if (mode === "song") {
@@ -549,15 +546,18 @@ function pickQuestions(mode) {
       prevKatas = new Set(slot.items.map(i => i.kata));
       qs.push(slot);
     }
-    // 素材の曲が足りず枠が埋まらない場合は、在庫の繰り返しで補う
+    // 素材の曲が足りず枠が埋まらない場合は、まだ使っていない素材だけでできた
+    // 在庫の組み合わせだけで補う（重複する組み合わせでは補わない。2026-12-14変更）
     while (qs.length < AG_TOTAL && combos.length) {
+      let added = false;
       for (const c of agShuffle([...combos])) {
         if (qs.length >= AG_TOTAL) break;
-        const q = agStockComboQuestion(c);
-        if (combos.length > 1 && qs.length && qs[qs.length - 1].kata === q.kata) continue;
-        qs.push(q);
+        if (c.items.some(it => usedKatas.has(it.kata))) continue;
+        qs.push(agStockComboQuestion(c));
+        c.items.forEach(it => usedKatas.add(it.kata));
+        added = true;
       }
-      if (!combos.length) break;
+      if (!added) break;
     }
     rtBegin(qs);
   }
@@ -942,7 +942,7 @@ function finish() {
 function startGame() {
   questions = pickQuestions(selMode);
   if (!questions.length) { document.getElementById("agMain").innerHTML = `<p style="color:var(--muted)">選んだ条件では出題できる対象がありません。条件を変えてください。</p>`; return; }
-  gameTotal = questions.length; // プールが1件以上なら10問（不足分は繰り返し出題）
+  gameTotal = questions.length; // 重複なしで出せる分だけ（最大10問）
   qIdx = 0; score = 0; results = [];
   startQuestion();
 }
@@ -989,7 +989,9 @@ function startPanel() {
     const rtMode = selMode === "song" && agSettings.count > 1;
     const songKinds = rtMode ? new Set(agFilteredSources("song").map(it => it.e.kata)).size : 0;
     const pool = rtMode ? songKinds : agPoolCount(selMode);
-    const n = (rtMode ? songKinds >= agSettings.count : pool > 0) ? AG_TOTAL : 0;
+    const n = rtMode
+      ? (songKinds >= agSettings.count ? AG_TOTAL : 0)
+      : (pool > 0 ? agDisjointEstimate(selMode) : 0);
     document.getElementById("agHowN").textContent = String(n);
     document.getElementById("agPoolNote").textContent = rtMode
       ? songKinds < agSettings.count
@@ -997,8 +999,8 @@ function startPanel() {
         : `対象は楽曲${songKinds}曲です。組み合わせは遊ぶたびに新しく作られます。全${n}問が出題されます。`
       : pool === 0
         ? "選んだ条件では出題できる対象が0件です。条件を変えてください。"
-        : pool < AG_TOTAL
-          ? `対象は${pool}件です。10問に届かない分は、同じ対象が繰り返し出題されます。全${n}問が出題されます。`
+        : n < AG_TOTAL
+          ? `対象は${pool}件です。同じ対象を1ゲームで繰り返さないため、この条件では全${n}問になります。`
           : `対象は${pool}件です。全${n}問が出題されます。`;
     document.getElementById("agStart").disabled = rtMode ? songKinds < agSettings.count : pool === 0;
     const b = quizBest(agBestKey());
