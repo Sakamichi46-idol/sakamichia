@@ -324,13 +324,6 @@ async function init(){
     }
     render();
   }).catch(()=>{});
-  // 登録済みロゴはアイドル時間に先読みし、詳細を開いたときの画像生成を待たせない
-  if(window.SakamichiSetlistImageExport){
-    const warm=()=>window.SakamichiSetlistImageExport.preloadLogos("../assets/live-logos.json",
-      DATA.map(l=>({id:l.id, group:l.id.split("-")[0], title:l.title})));
-    if(window.requestIdleCallback) requestIdleCallback(warm, {timeout:4000});
-    else setTimeout(warm, 2500);
-  }
 }
 function render(keep){
   if(!keep) lvShown=60;
@@ -393,10 +386,6 @@ async function openLive(id){
       d.showModal();
     };
   }
-  // ロゴ画像は詳細データの取得と並行して読み始める(待ちを重ねない)
-  const logoPromise=window.SakamichiSetlistImageExport
-    ? window.SakamichiSetlistImageExport.getLogo("../assets/live-logos.json", {id:l.id, group:l.id.split("-")[0], title:l.title})
-    : Promise.resolve(null);
   const body=document.getElementById("dlgBody");
   body.innerHTML=`${groupChip(l.group)}<h3>${esc(l.title)}</h3><p>${esc(l.date)}${l.time?` ${esc(l.time)}開演`:""} ・ ${esc(l.venue)}</p><p>セットリストを読み込んでいます…</p>`;
   const eb0=document.getElementById("editInSetlist"); if(eb0) eb0.hidden=true;
@@ -451,8 +440,9 @@ async function openLive(id){
   {
     if(segs&&segs.length){
       if(pvWrap&&pvPh){ pvWrap.hidden=false; pvPh.hidden=false; }
-      // 出力画像は旧サイト式：番号は M01/EN1/WEN1、区切りはアンコールのみ帯表示、
-      // 全員で歌う曲は名前を並べず「（全員参加）」と表記する
+      // 出力画像はバンド様式（サカミチア独自デザイン、2026-12-17〜）：番号は
+      // M01/EN1/WEN1、右列はセンター／備考、区切りはアンコールのみ帯表示、
+      // 全員で歌う曲は名前を並べず「全員」と表記する
       const rows=[];
       const cnt={main:0,encore:0,double:0};
       let prevSec=null;
@@ -478,14 +468,13 @@ async function openLive(id){
             members:{full:memberText}, meta:meta.length?[meta.join("、")]:[]});
         }
       }
-      const header={title:l.title, date:`${l.date}${l.time?` ${l.time}開演`:""}`, venue:l.venue};
-      // 公演ロゴが登録されている公演では、画像のヘッダーに実物のロゴを使う
-      // （assets/live-logos.json）。登録側の mode が 'bg' のものはタイトル代わり
-      // ではなく背景に薄く敷く。ロゴが無い・読めない場合はタイトル文字になる。
+      const dp=String(l.date||"").split("-");
+      const dw="日月火水木金土"[new Date(`${l.date}T00:00:00`).getDay()]||"";
+      const dateStr=dp.length===3 ? `${dp[0]}年${+dp[1]}月${+dp[2]}日（${dw}）${l.time?` ${l.time}開演`:""}` : `${l.date}${l.time?` ${l.time}開演`:""}`;
+      const header={title:l.title, date:dateStr, venue:l.venue, group:l.group};
       const cachedBlob=blobCache.get(l.id);
       const blobPromise=cachedBlob ? Promise.resolve(cachedBlob)
-        : logoPromise
-          .then(logo=>window.SakamichiSetlistImageExport.create(rows, header, {mode:"full", logoImage:logo?logo.image:null, logoMode:logo?logo.mode:undefined, bgImage:logo?logo.bgImage:null}))
+        : window.SakamichiSetlistImageExport.create(rows, header, {mode:"full", style:"band"})
           .then(r=>{ const b=r&&r.blob; if(b) blobCache.set(l.id, b); return b; })
           .catch(()=>null);
       // 画像が完全に読み込めて、さらにデコードまで済んでからフェードインで

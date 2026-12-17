@@ -10,6 +10,12 @@
  const W=960,H=1280,MARGIN=54,COLUMN_GAP=32;
  const JP="'Hiragino Kaku Gothic ProN','Yu Gothic','Noto Sans CJK JP',sans-serif";
  const COLORS={ink:'#203246',secondary:'#5f7388',line:'#dce5ef',accent:'#6e78a9',section:'#f0eff8',paper:'#ffffff'};
+ // バンド様式（2026-12-17追加）: サカミチア独自デザインのセトリ画像。
+ // 白基調＋インク色、グループカラーは淡色面とアクセントにだけ使う。
+ const GROUP_ACCENTS={'乃木坂46':'#7e57c2','櫻坂46':'#e77a9b','日向坂46':'#5aa9d6','欅坂46':'#5eba53','けやき坂46':'#a4c639'};
+ const rgbOf=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+ const hexOf=rgb=>'#'+rgb.map(v=>Math.round(Math.max(0,Math.min(255,v))).toString(16).padStart(2,'0')).join('');
+ const blend=(h1,h2,t)=>{const a=rgbOf(h1),b=rgbOf(h2);return hexOf(a.map((v,i)=>v+(b[i]-v)*t));};
  const clean=s=>String(s||'').normalize('NFKC').replace(/[\s\u3000・「」『』ー―-]/g,'').toLocaleLowerCase('ja');
  const tidy=s=>String(s||'').trim();
  const squeeze=(ctx,text,width,font)=>{
@@ -197,7 +203,122 @@
   ctx.globalAlpha=wash;ctx.fillStyle=COLORS.paper;ctx.fillRect(MARGIN,data.top,areaW,areaH);
   ctx.restore();
  }
+ // ---- バンド様式 ----
+ // 右列は「センター／備考」: センター名を主にし、備考（remark）は括弧書き。
+ // センターが無い曲は参加メンバー（全員はそのまま）、それも無ければ備考を出す。
+ function bandRight(row){
+  const extras=row.extras||[];
+  const remarks=extras.filter(e=>!/^参加：/.test(e));
+  const perfLine=extras.find(e=>/^参加：/.test(e));
+  const perf=perfLine?perfLine.replace(/^参加：/,''):'';
+  if(row.center)return {text:row.center+(remarks.length?`（${remarks.join('、')}）`:''),isCenter:true};
+  if(perf&&perf!=='全員')return {text:perf.replace(/、/g,'・'),isCenter:false};
+  if(remarks.length)return {text:remarks.join('、'),isCenter:false};
+  if(perf)return {text:perf,isCenter:false};
+  return {text:'',isCenter:false};
+ }
+ function rr(ctx,x,y,w,h,r){
+  const q=Math.min(r,w/2,h/2);
+  ctx.beginPath();
+  ctx.moveTo(x+q,y);ctx.lineTo(x+w-q,y);ctx.arcTo(x+w,y,x+w,y+q,q);ctx.lineTo(x+w,y+h-q);
+  ctx.arcTo(x+w,y+h,x+w-q,y+h,q);ctx.lineTo(x+q,y+h);ctx.arcTo(x,y+h,x,y+h-q,q);
+  ctx.lineTo(x,y+q);ctx.arcTo(x,y,x+q,y,q);ctx.closePath();
+ }
+ function measureBand(ctx,row,width,fs){
+  if(row.type==='event')return {...row,height:fs+15,fs};
+  const numberWidth=Math.round(fs*2.7);
+  const rightW=Math.round(width*.40);
+  const divX=width-rightW-16;
+  const titleW=Math.max(60,divX-14-numberWidth);
+  const titleLines=squeeze(ctx,row.title,titleW,`700 ${fs}px ${JP}`);
+  const right=bandRight(row);
+  let rfs=Math.round(fs*.79);
+  let rightLines=right.text?squeeze(ctx,right.text,rightW-14,`${rfs}px ${JP}`):[];
+  if(rightLines.length>2){rfs=Math.round(fs*.67);rightLines=squeeze(ctx,right.text,rightW-14,`${rfs}px ${JP}`);}
+  const n=Math.max(titleLines.length,rightLines.length);
+  const step=Math.round(fs*.92);
+  const height=n<=1?fs+7:n*step+12;
+  return {...row,height,fs,numberWidth,rightW,divX,titleLines,rightLines,rightFs:rfs,isCenter:right.isCenter};
+ }
+ function paintBandRow(ctx,row,x,y,width,pal){
+  if(row.type==='event'){
+   ctx.fillStyle=pal.chip;rr(ctx,x,y,width,row.height,9);ctx.fill();
+   ctx.fillStyle=pal.dark;ctx.font=`700 ${Math.round(row.fs*.85)}px ${JP}`;
+   ctx.fillText(row.text,x+14,y+6);
+   return;
+  }
+  if(row.band){ctx.fillStyle=pal.band;rr(ctx,x,y,width,row.height,7);ctx.fill();}
+  if(row.number){ctx.fillStyle=pal.accent;ctx.font=`700 ${Math.round(row.fs*.79)}px ${JP}`;ctx.fillText(row.number,x+12,y+Math.max(2,Math.round((row.height-row.fs*.79)/2)-2));}
+  const tx=x+row.numberWidth+12;
+  ctx.fillStyle=COLORS.ink;ctx.font=`700 ${row.fs}px ${JP}`;
+  let v=y+Math.max(1,Math.round((row.height-row.titleLines.length*row.fs*1.18)/2));
+  for(const line of row.titleLines){ctx.fillText(line,tx,v);v+=row.fs*1.18;}
+  if(row.rightLines.length){
+   ctx.fillStyle=pal.line;ctx.fillRect(x+row.divX,y+5,1,row.height-10);
+   ctx.fillStyle=row.isCenter?COLORS.ink:COLORS.secondary;ctx.font=`${row.rightFs}px ${JP}`;
+   let rv=y+Math.max(1,Math.round((row.height-row.rightLines.length*row.rightFs*1.24)/2));
+   for(const line of row.rightLines){ctx.fillText(line,x+row.divX+14,rv);rv+=row.rightFs*1.24;}
+  }
+ }
+ function renderBand(ctx,rawRows,header={},options={}){
+  const rows=normalizeRows(rawRows,options.mode||'compact');
+  if(!rows.length)throw Error('保存する内容がありません。');
+  const accent=GROUP_ACCENTS[header.group]||COLORS.accent;
+  const pal={accent,chip:blend(accent,'#ffffff',.86),band:blend(accent,'#ffffff',.93),line:blend(accent,'#ffffff',.78),dark:blend(accent,'#000000',.32)};
+  const M=57,Wd=W-2*M;
+  ctx.save();ctx.fillStyle=COLORS.paper;ctx.fillRect(0,0,W,H);ctx.textBaseline='top';
+  // ヘッダー: グループチップ＋アクセントバー＋タイトル＋日時・会場（左寄せ）
+  let hy=44;
+  if(header.group){
+   ctx.font=`700 20px ${JP}`;
+   const cw=ctx.measureText(header.group).width+32;
+   ctx.fillStyle=pal.chip;rr(ctx,M,hy,cw,34,17);ctx.fill();
+   ctx.fillStyle=pal.dark;ctx.fillText(header.group,M+16,hy+6);
+   hy+=34+12;
+   ctx.fillStyle=accent;rr(ctx,M,hy,50,5,2);ctx.fill();
+   hy+=16;
+  }
+  const title=tidy(header.title)||'マイセットリスト';
+  let tSize=36,tLines=squeeze(ctx,title,Wd,`700 ${tSize}px ${JP}`);
+  while(tLines.length>2&&tSize>24){tSize-=2;tLines=squeeze(ctx,title,Wd,`700 ${tSize}px ${JP}`);}
+  ctx.fillStyle=COLORS.ink;ctx.font=`700 ${tSize}px ${JP}`;
+  for(const line of tLines.slice(0,2)){ctx.fillText(line,M,hy);hy+=Math.round(tSize*1.3);}
+  const sub=[tidy(header.date),tidy(header.venue)].filter(Boolean).join(' ・ ');
+  if(sub){ctx.fillStyle=COLORS.secondary;ctx.font=`20px ${JP}`;ctx.fillText(sub,M,hy+2);hy+=30;}
+  hy+=10;
+  ctx.fillStyle=pal.line;ctx.fillRect(M,hy,Wd,2);hy+=12;
+  // 列見出し
+  ctx.fillStyle=COLORS.secondary;ctx.font=`700 16px ${JP}`;
+  ctx.fillText('曲名',M+Math.round(25*2.7)+12,hy);
+  const lab='センター／備考';
+  ctx.fillText(lab,W-M-ctx.measureText(lab).width,hy);
+  const top=hy+30,bottom=H-88,avail=bottom-top;
+  // 収まる最大の文字サイズを選ぶ（1列固定。入りきらない場合は縮小して全曲出す）
+  let chosen=null;
+  for(let fs=25;fs>=15;fs--){
+   const measured=rows.map(r=>measureBand(ctx,r,Wd,fs));
+   let band=false;for(const r of measured){if(r.type==='event')band=false;else{r.band=band;band=!band;}}
+   const total=measured.reduce((s,r)=>s+r.height,0)+3*(measured.length-1);
+   if(total<=avail){chosen={measured,fs,scale:1};break;}
+   if(fs===15)chosen={measured,fs,scale:avail/total};
+  }
+  ctx.save();ctx.translate(M,top);if(chosen.scale!==1)ctx.scale(1,chosen.scale);
+  let y=0;for(const row of chosen.measured){paintBandRow(ctx,row,0,y,Wd,pal);y+=row.height+3;}
+  ctx.restore();
+  // フッター: サイトの署名
+  ctx.fillStyle=pal.line;ctx.fillRect(M,H-72,Wd,1);
+  ctx.font=`700 22px ${JP}`;ctx.fillStyle=COLORS.ink;
+  ctx.fillText('サカミチ',M,H-58);
+  const sw=ctx.measureText('サカミチ').width;
+  ctx.fillStyle=accent;ctx.fillText('ア',M+sw,H-58);
+  ctx.font=`16px ${JP}`;ctx.fillStyle=COLORS.secondary;
+  const note='非公式ファンサイト';
+  ctx.fillText(note,W-M-ctx.measureText(note).width,H-54);
+  ctx.restore();
+  return {style:'band',fontSize:chosen.fs,cols:1,rowCount:rows.length,overflow:chosen.scale!==1};
+ }
  function render(ctx,rawRows,header={},options={}){
+  if(options.style==='band')return renderBand(ctx,rawRows,header,options);
   const data=plan(ctx,rawRows,header,options);ctx.save();ctx.fillStyle=COLORS.paper;ctx.fillRect(0,0,W,H);ctx.textBaseline='top';
   ctx.fillStyle='#f7f8fc';ctx.fillRect(0,0,W,13);
   const logo=options.logoImage||null;
@@ -328,5 +449,5 @@
   const blob=await new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(new Error('画像を生成できませんでした。')),'image/png'));
   return {blob,layout};
  }
- return Object.freeze({version:'2.3.0',W,H,normalizeRows,resolveLogo,resolveLogoEntry,plan,render,getLogo,preloadLogos,create,download});
+ return Object.freeze({version:'2.4.0',W,H,normalizeRows,resolveLogo,resolveLogoEntry,plan,render,getLogo,preloadLogos,create,download});
 });
