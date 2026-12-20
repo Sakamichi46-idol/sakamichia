@@ -1,262 +1,6 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "days": {
-  "2026-12-18": [
-   {
-    "g": "乃木坂46",
-    "kind": "舞台/ミュージカル",
-    "time": "13:30～",
-    "title": "ミュージカル『FOUR MINUTES -4分間のピアニスト-』",
-    "members": [
-     "林瑠奈"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107493"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "WEB",
-    "time": "16:30〜17:00",
-    "title": "SHOWROOM「のぎおび」",
-    "members": [
-     "川﨑桜"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107873"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "ラジオ",
-    "time": "17:45〜22:00",
-    "title": "AIR-G' FM北海道「IMAREAL（乃木坂46 金川紗耶のイマレコ！）」",
-    "members": [
-     "金川紗耶"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107518"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "ライブ/イベント",
-    "time": "18:30～",
-    "title": "「43rdSGアンダーライブ」",
-    "members": [],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107665"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "ラジオ",
-    "time": "20:00〜20:56",
-    "title": "FM FUJI「～DJ KOO PRESENTS～ BEAT GOES ON」",
-    "members": [
-     "鈴木佑捺"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/106410"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "ラジオ",
-    "time": "20:00〜22:00",
-    "title": "J-WAVE「SYNCREATE（THE REVERSE）」",
-    "members": [
-     "池田瑛紗"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/106841"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "ラジオ",
-    "time": "20:30〜20:55",
-    "title": "TOKYO FM「ベルク presents 乃木坂46の乃木坂に相談だ！」",
-    "members": [
-     "田村真佑",
-     "一ノ瀬美空"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/106963"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "ラジオ",
-    "time": "21:00〜23:00",
-    "title": "FM FUJI「沈黙の金曜日」",
-    "members": [
-     "弓木奈於"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107331"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "テレビ",
-    "time": "24:12〜24:52",
-    "title": "テレビ東京 ドラマ24「まめとむぎ」",
-    "members": [
-     "齋藤飛鳥"
-    ],
-    "url": "https://asukasaito.jp/s/m15/media/detail/4726?ima=0329&year=2026&mont=12&day=18",
-    "solo": true
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "テレビ",
-    "time": "25:59〜26:44",
-    "title": "日本テレビ「夜バゲット」",
-    "members": [
-     "増田三莉音"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107862"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "WEB",
-    "time": "",
-    "title": "YouTube「『エヴァンゲリオン』インフォメーション 2026-2027 YouTube」",
-    "members": [
-     "池田瑛紗",
-     "賀喜遥香"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107845"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "",
-    "time": "",
-    "title": "『Endless SHOCK Memories -CONTINUE-』仙台公演",
-    "members": [
-     "中村麗乃"
-    ],
-    "url": "https://nakamurareno.officialfc.jp/schedules/6fa15125-1ea2-409d-94ef-22c99a5412e2",
-    "solo": true
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "WEB",
-    "time": "",
-    "title": "YouTube｢ゆるふわたいむ｣",
-    "members": [
-     "秋元真夏"
-    ],
-    "url": "https://www.akimotomanatsu-fc.jp/schedules/7a15ab3e-af89-41fb-85e3-8b2eb0eff4a4",
-    "solo": true
-   },
-   {
-    "g": "櫻坂46",
-    "kind": "ラジオ",
-    "time": "22:00～",
-    "title": "TOKYO FM「SCHOOL OF LOCK!」",
-    "members": [
-     "勝又春"
-    ],
-    "url": "https://sakurazaka46.com/s/s46/media/list"
-   },
-   {
-    "g": "櫻坂46",
-    "kind": "ファンクラブ",
-    "time": "",
-    "title": "櫻坂46ファンクラブ「さくみみ」",
-    "members": [],
-    "url": "https://sakurazaka46.com/s/s46/media/list"
-   },
-   {
-    "g": "櫻坂46",
-    "kind": "雑誌",
-    "time": "",
-    "title": "「FRIDAY」",
-    "members": [],
-    "url": "https://sakurazaka46.com/s/s46/media/list"
-   },
-   {
-    "g": "櫻坂46",
-    "kind": "雑誌",
-    "time": "",
-    "title": "「blt graph.」vol.117",
-    "members": [
-     "小田倉麗奈",
-     "佐藤愛桜"
-    ],
-    "url": "https://sakurazaka46.com/s/s46/media/list"
-   },
-   {
-    "g": "日向坂46",
-    "kind": "テレビ",
-    "time": "10:55〜11:00（「なないろ日和」内）",
-    "title": "テレビ東京「推しエンタTV！」",
-    "members": [
-     "丹生明里"
-    ],
-    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=0410&year=2026&mont=12&day=18",
-    "solo": true
-   },
-   {
-    "g": "日向坂46",
-    "kind": "ラジオ",
-    "time": "11:30～",
-    "title": "TOKYO FM「ローソン presents 日向坂46のほっとひといき！」",
-    "members": [],
-    "url": "https://www.hinatazaka46.com/s/official/media/detail/11521"
-   },
-   {
-    "g": "日向坂46",
-    "kind": "その他",
-    "time": "12:00開演",
-    "title": "舞台「赤ひげ」明治座",
-    "members": [
-     "丹生明里"
-    ],
-    "url": "https://akarinibu.com/s/an/media/detail/12430?ima=0410&year=2026&mont=12&day=18",
-    "solo": true
-   },
-   {
-    "g": "日向坂46",
-    "kind": "舞台/ミュージカル",
-    "time": "14:00〜",
-    "title": "朗読劇「ほっぺちゃん ～Dream Reading～」＠東京・銀座博品館劇場",
-    "members": [
-     "河田陽菜"
-    ],
-    "url": "https://hinakawata-official.com/s/sf3/media/detail/12466?ima=0416&year=2026&mont=12&day=18",
-    "solo": true
-   },
-   {
-    "g": "日向坂46",
-    "kind": "配信",
-    "time": "21:00～",
-    "title": "ABEMA「カンニング竹山のイチバン研究所」",
-    "members": [],
-    "url": "https://www.hinatazaka46.com/s/official/media/detail/12509"
-   },
-   {
-    "g": "日向坂46",
-    "kind": "ラジオ",
-    "time": "22:30～",
-    "title": "J-WAVE「LOGISTEED RADIONOMICS」",
-    "members": [],
-    "url": "https://www.hinatazaka46.com/s/official/media/detail/11487"
-   },
-   {
-    "g": "日向坂46",
-    "kind": "ラジオ",
-    "time": "24:00～",
-    "title": "J-WAVE「SONY SONPO QUEST FOR THE FUTURE」",
-    "members": [],
-    "url": "https://www.hinatazaka46.com/s/official/media/detail/10111"
-   },
-   {
-    "g": "日向坂46",
-    "kind": "テレビ",
-    "time": "27:00〜27:15",
-    "title": "テレビ東京「推しエンタTV！」",
-    "members": [
-     "丹生明里"
-    ],
-    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=0410&year=2026&mont=12&day=18",
-    "solo": true
-   },
-   {
-    "g": "日向坂46",
-    "kind": "雑誌",
-    "time": "",
-    "title": "「FRIDAY」",
-    "members": [],
-    "url": "https://www.hinatazaka46.com/s/official/media/detail/5192"
-   }
-  ],
   "2026-12-19": [
    {
     "g": "乃木坂46",
@@ -266,7 +10,7 @@
     "members": [
      "齋藤飛鳥"
     ],
-    "url": "https://asukasaito.jp/s/m15/media/detail/4764?ima=0329&year=2026&mont=12&day=19",
+    "url": "https://asukasaito.jp/s/m15/media/detail/4764?ima=0312&year=2026&mont=12&day=19",
     "solo": true
    },
    {
@@ -297,7 +41,7 @@
     "members": [
      "齋藤飛鳥"
     ],
-    "url": "https://asukasaito.jp/s/m15/media/detail/4722?ima=0329&year=2026&mont=12&day=19",
+    "url": "https://asukasaito.jp/s/m15/media/detail/4722?ima=0312&year=2026&mont=12&day=19",
     "solo": true
    },
    {
@@ -357,9 +101,7 @@
     "kind": "ラジオ",
     "time": "8:30～",
     "title": "エフエム山陰「日向坂46 平尾帆夏のひら砲らじお」",
-    "members": [
-     "平尾帆夏"
-    ],
+    "members": [],
     "url": "https://www.hinatazaka46.com/s/official/media/detail/10118"
    },
    {
@@ -370,7 +112,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12431?ima=0410&year=2026&mont=12&day=19",
+    "url": "https://akarinibu.com/s/an/media/detail/12431?ima=0341&year=2026&mont=12&day=19",
     "solo": true
    },
    {
@@ -381,7 +123,7 @@
     "members": [
      "河田陽菜"
     ],
-    "url": "https://hinakawata-official.com/s/sf3/media/detail/12467?ima=0416&year=2026&mont=12&day=19",
+    "url": "https://hinakawata-official.com/s/sf3/media/detail/12467?ima=0344&year=2026&mont=12&day=19",
     "solo": true
    },
    {
@@ -392,7 +134,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0410&year=2026&mont=12&day=19",
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0341&year=2026&mont=12&day=19",
     "solo": true
    },
    {
@@ -413,7 +155,7 @@
     "members": [
      "生田絵梨花"
     ],
-    "url": "https://erikaikuta.jp/s/m12/media/detail/4125?ima=0326&year=2026&mont=12&day=20",
+    "url": "https://erikaikuta.jp/s/m12/media/detail/4125?ima=0309&year=2026&mont=12&day=20",
     "solo": true
    },
    {
@@ -434,7 +176,7 @@
     "members": [
      "梅澤美波"
     ],
-    "url": "https://minamiumezawa.jp/s/m20/media/detail/4770?ima=0404&year=2026&mont=12&day=20",
+    "url": "https://minamiumezawa.jp/s/m20/media/detail/4770?ima=0337&year=2026&mont=12&day=20",
     "solo": true
    },
    {
@@ -469,7 +211,7 @@
     "members": [
      "生田絵梨花"
     ],
-    "url": "https://erikaikuta.jp/s/m12/media/detail/4766?ima=0326&year=2026&mont=12&day=20",
+    "url": "https://erikaikuta.jp/s/m12/media/detail/4766?ima=0309&year=2026&mont=12&day=20",
     "solo": true
    },
    {
@@ -584,7 +326,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12432?ima=0410&year=2026&mont=12&day=20",
+    "url": "https://akarinibu.com/s/an/media/detail/12432?ima=0341&year=2026&mont=12&day=20",
     "solo": true
    },
    {
@@ -595,7 +337,7 @@
     "members": [
      "河田陽菜"
     ],
-    "url": "https://hinakawata-official.com/s/sf3/media/detail/12468?ima=0416&year=2026&mont=12&day=20",
+    "url": "https://hinakawata-official.com/s/sf3/media/detail/12468?ima=0344&year=2026&mont=12&day=20",
     "solo": true
    },
    {
@@ -606,7 +348,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12507?ima=0315&year=2026&mont=12&day=20",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12507?ima=0301&year=2026&mont=12&day=20",
     "solo": true
    },
    {
@@ -627,7 +369,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12499?ima=0410&year=2026&mont=12&day=20",
+    "url": "https://akarinibu.com/s/an/media/detail/12499?ima=0341&year=2026&mont=12&day=20",
     "solo": true
    },
    {
@@ -672,7 +414,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=0410&year=2026&mont=12&day=20",
+    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=0341&year=2026&mont=12&day=20",
     "solo": true
    }
   ],
@@ -703,7 +445,7 @@
     "members": [
      "久保史緒里"
     ],
-    "url": "https://shiorikubo.com/s/m19/media/detail/4607?ima=0400&year=2026&mont=12&day=21",
+    "url": "https://shiorikubo.com/s/m19/media/detail/4607?ima=0335&year=2026&mont=12&day=21",
     "solo": true
    },
    {
@@ -744,7 +486,7 @@
     "members": [
      "山下美月"
     ],
-    "url": "https://mizukiyamashita.com/s/m16/media/detail/4729?ima=0333&year=2026&mont=12&day=21",
+    "url": "https://mizukiyamashita.com/s/m16/media/detail/4729?ima=0315&year=2026&mont=12&day=21",
     "solo": true
    },
    {
@@ -755,7 +497,7 @@
     "members": [
      "梅澤美波"
     ],
-    "url": "https://minamiumezawa.jp/s/m20/media/detail/4769?ima=0404&year=2026&mont=12&day=21",
+    "url": "https://minamiumezawa.jp/s/m20/media/detail/4769?ima=0337&year=2026&mont=12&day=21",
     "solo": true
    },
    {
@@ -776,7 +518,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12433?ima=0410&year=2026&mont=12&day=21",
+    "url": "https://akarinibu.com/s/an/media/detail/12433?ima=0341&year=2026&mont=12&day=21",
     "solo": true
    },
    {
@@ -787,7 +529,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12141?ima=0315&year=2026&mont=12&day=21",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12141?ima=0301&year=2026&mont=12&day=21",
     "solo": true
    },
    {
@@ -808,7 +550,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=0410&year=2026&mont=12&day=21",
+    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=0341&year=2026&mont=12&day=21",
     "solo": true
    }
   ],
@@ -912,7 +654,7 @@
     "members": [
      "梅澤美波"
     ],
-    "url": "https://minamiumezawa.jp/s/m20/media/detail/4769?ima=0404&year=2026&mont=12&day=22",
+    "url": "https://minamiumezawa.jp/s/m20/media/detail/4769?ima=0337&year=2026&mont=12&day=22",
     "solo": true
    },
    {
@@ -962,7 +704,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12434?ima=0410&year=2026&mont=12&day=22",
+    "url": "https://akarinibu.com/s/an/media/detail/12434?ima=0341&year=2026&mont=12&day=22",
     "solo": true
    },
    {
@@ -981,7 +723,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0315&year=2026&mont=12&day=22",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0301&year=2026&mont=12&day=22",
     "solo": true
    },
    {
@@ -992,7 +734,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=0410&year=2026&mont=12&day=22",
+    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=0341&year=2026&mont=12&day=22",
     "solo": true
    },
    {
@@ -1106,7 +848,7 @@
     "members": [
      "与田祐希"
     ],
-    "url": "https://yuukiyoda.com/s/m18/media/detail/4511?ima=0350&year=2026&mont=12&day=23",
+    "url": "https://yuukiyoda.com/s/m18/media/detail/4511?ima=0327&year=2026&mont=12&day=23",
     "solo": true
    },
    {
@@ -1148,7 +890,7 @@
     "members": [
      "生田絵梨花"
     ],
-    "url": "https://erikaikuta.jp/s/m12/media/detail/4736?ima=0326&year=2026&mont=12&day=23",
+    "url": "https://erikaikuta.jp/s/m12/media/detail/4736?ima=0309&year=2026&mont=12&day=23",
     "solo": true
    },
    {
@@ -1159,7 +901,7 @@
     "members": [
      "山下美月"
     ],
-    "url": "https://mizukiyamashita.com/s/m16/media/detail/4718?ima=0333&year=2026&mont=12&day=23",
+    "url": "https://mizukiyamashita.com/s/m16/media/detail/4718?ima=0315&year=2026&mont=12&day=23",
     "solo": true
    },
    {
@@ -1170,7 +912,7 @@
     "members": [
      "梅澤美波"
     ],
-    "url": "https://minamiumezawa.jp/s/m20/media/detail/4769?ima=0404&year=2026&mont=12&day=23",
+    "url": "https://minamiumezawa.jp/s/m20/media/detail/4769?ima=0337&year=2026&mont=12&day=23",
     "solo": true
    },
    {
@@ -1209,7 +951,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12490?ima=0315&year=2026&mont=12&day=23",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12490?ima=0301&year=2026&mont=12&day=23",
     "solo": true
    },
    {
@@ -1220,7 +962,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=0410&year=2026&mont=12&day=23",
+    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=0341&year=2026&mont=12&day=23",
     "solo": true
    },
    {
@@ -1291,7 +1033,7 @@
     "members": [
      "西野七瀬"
     ],
-    "url": "https://nishinonanase.com/s/m04/media/detail/4746?ima=0323&year=2026&mont=12&day=24",
+    "url": "https://nishinonanase.com/s/m04/media/detail/4746?ima=0306&year=2026&mont=12&day=24",
     "solo": true
    },
    {
@@ -1302,7 +1044,7 @@
     "members": [
      "梅澤美波"
     ],
-    "url": "https://minamiumezawa.jp/s/m20/media/detail/4769?ima=0404&year=2026&mont=12&day=24",
+    "url": "https://minamiumezawa.jp/s/m20/media/detail/4769?ima=0337&year=2026&mont=12&day=24",
     "solo": true
    },
    {
@@ -1337,7 +1079,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12298?ima=0315&year=2026&mont=12&day=24",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12298?ima=0301&year=2026&mont=12&day=24",
     "solo": true
    },
    {
@@ -1366,7 +1108,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=0410&year=2026&mont=12&day=24",
+    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=0341&year=2026&mont=12&day=24",
     "solo": true
    }
   ],
@@ -1457,7 +1199,7 @@
     "members": [
      "樋口日奈"
     ],
-    "url": "https://higuchihina.jp/s/m14/media/detail/4754?ima=0357&year=2026&mont=12&day=25",
+    "url": "https://higuchihina.jp/s/m14/media/detail/4754?ima=0332&year=2026&mont=12&day=25",
     "solo": true
    },
    {
@@ -1468,7 +1210,7 @@
     "members": [
      "樋口日奈"
     ],
-    "url": "https://higuchihina.jp/s/m14/media/detail/4755?ima=0357&year=2026&mont=12&day=25",
+    "url": "https://higuchihina.jp/s/m14/media/detail/4755?ima=0332&year=2026&mont=12&day=25",
     "solo": true
    },
    {
@@ -1510,7 +1252,7 @@
     "members": [
      "齋藤飛鳥"
     ],
-    "url": "https://asukasaito.jp/s/m15/media/detail/4741?ima=0329&year=2026&mont=12&day=25",
+    "url": "https://asukasaito.jp/s/m15/media/detail/4741?ima=0312&year=2026&mont=12&day=25",
     "solo": true
    },
    {
@@ -1521,7 +1263,7 @@
     "members": [
      "久保史緒里"
     ],
-    "url": "https://shiorikubo.com/s/m19/media/detail/4609?ima=0400&year=2026&mont=12&day=25",
+    "url": "https://shiorikubo.com/s/m19/media/detail/4609?ima=0335&year=2026&mont=12&day=25",
     "solo": true
    },
    {
@@ -1589,7 +1331,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=0410&year=2026&mont=12&day=25",
+    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=0341&year=2026&mont=12&day=25",
     "solo": true
    },
    {
@@ -1633,7 +1375,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12299?ima=0315&year=2026&mont=12&day=25",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12299?ima=0301&year=2026&mont=12&day=25",
     "solo": true
    },
    {
@@ -1644,7 +1386,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=0410&year=2026&mont=12&day=25",
+    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=0341&year=2026&mont=12&day=25",
     "solo": true
    },
    {
@@ -1695,7 +1437,7 @@
     "members": [
      "梅澤美波"
     ],
-    "url": "https://minamiumezawa.jp/s/m20/media/detail/4771?ima=0404&year=2026&mont=12&day=26",
+    "url": "https://minamiumezawa.jp/s/m20/media/detail/4771?ima=0337&year=2026&mont=12&day=26",
     "solo": true
    },
    {
@@ -1706,7 +1448,7 @@
     "members": [
      "齋藤飛鳥"
     ],
-    "url": "https://asukasaito.jp/s/m15/media/detail/4723?ima=0329&year=2026&mont=12&day=26",
+    "url": "https://asukasaito.jp/s/m15/media/detail/4723?ima=0312&year=2026&mont=12&day=26",
     "solo": true
    },
    {
@@ -1745,7 +1487,7 @@
     "members": [
      "梅澤美波"
     ],
-    "url": "https://minamiumezawa.jp/s/m20/media/detail/4739?ima=0404&year=2026&mont=12&day=26",
+    "url": "https://minamiumezawa.jp/s/m20/media/detail/4739?ima=0337&year=2026&mont=12&day=26",
     "solo": true
    },
    {
@@ -1790,7 +1532,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0410&year=2026&mont=12&day=26",
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0341&year=2026&mont=12&day=26",
     "solo": true
    },
    {
@@ -1823,7 +1565,7 @@
     "members": [
      "生田絵梨花"
     ],
-    "url": "https://erikaikuta.jp/s/m12/media/detail/4125?ima=0326&year=2026&mont=12&day=27",
+    "url": "https://erikaikuta.jp/s/m12/media/detail/4125?ima=0309&year=2026&mont=12&day=27",
     "solo": true
    },
    {
@@ -1986,7 +1728,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=0410&year=2026&mont=12&day=27",
+    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=0341&year=2026&mont=12&day=27",
     "solo": true
    }
   ],
@@ -2009,7 +1751,7 @@
     "members": [
      "久保史緒里"
     ],
-    "url": "https://shiorikubo.com/s/m19/media/detail/4608?ima=0400&year=2026&mont=12&day=28",
+    "url": "https://shiorikubo.com/s/m19/media/detail/4608?ima=0335&year=2026&mont=12&day=28",
     "solo": true
    },
    {
@@ -2052,7 +1794,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=0410&year=2026&mont=12&day=28",
+    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=0341&year=2026&mont=12&day=28",
     "solo": true
    }
   ],
@@ -2114,7 +1856,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0315&year=2026&mont=12&day=29",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0301&year=2026&mont=12&day=29",
     "solo": true
    },
    {
@@ -2125,7 +1867,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=0410&year=2026&mont=12&day=29",
+    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=0341&year=2026&mont=12&day=29",
     "solo": true
    }
   ],
@@ -2176,7 +1918,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=0410&year=2026&mont=12&day=30",
+    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=0341&year=2026&mont=12&day=30",
     "solo": true
    }
   ],
@@ -2239,7 +1981,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=0410&year=2026&mont=12&day=31",
+    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=0341&year=2026&mont=12&day=31",
     "solo": true
    },
    {
@@ -2260,7 +2002,7 @@
     "members": [
      "西野七瀬"
     ],
-    "url": "https://nishinonanase.com/s/m04/media/detail/4747?ima=0324&year=2027&mont=01&day=01",
+    "url": "https://nishinonanase.com/s/m04/media/detail/4747?ima=0308&year=2027&mont=01&day=01",
     "solo": true
    },
    {
@@ -2287,7 +2029,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=0413&year=2027&mont=01&day=01",
+    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=0342&year=2027&mont=01&day=01",
     "solo": true
    },
    {
@@ -2330,7 +2072,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=0413&year=2027&mont=01&day=01",
+    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=0342&year=2027&mont=01&day=01",
     "solo": true
    },
    {
@@ -2351,7 +2093,7 @@
     "members": [
      "西野七瀬"
     ],
-    "url": "https://nishinonanase.com/s/m04/media/detail/4748?ima=0324&year=2027&mont=01&day=02",
+    "url": "https://nishinonanase.com/s/m04/media/detail/4748?ima=0308&year=2027&mont=01&day=02",
     "solo": true
    },
    {
@@ -2398,7 +2140,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0413&year=2027&mont=01&day=02",
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0342&year=2027&mont=01&day=02",
     "solo": true
    }
   ],
@@ -2411,7 +2153,7 @@
     "members": [
      "西野七瀬"
     ],
-    "url": "https://nishinonanase.com/s/m04/media/detail/4749?ima=0324&year=2027&mont=01&day=03",
+    "url": "https://nishinonanase.com/s/m04/media/detail/4749?ima=0308&year=2027&mont=01&day=03",
     "solo": true
    },
    {
@@ -2498,7 +2240,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=0413&year=2027&mont=01&day=03",
+    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=0342&year=2027&mont=01&day=03",
     "solo": true
    }
   ],
@@ -2544,7 +2286,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=0413&year=2027&mont=01&day=04",
+    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=0342&year=2027&mont=01&day=04",
     "solo": true
    },
    {
@@ -2573,7 +2315,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0317&year=2027&mont=01&day=05",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0303&year=2027&mont=01&day=05",
     "solo": true
    },
    {
@@ -2584,7 +2326,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=0413&year=2027&mont=01&day=05",
+    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=0342&year=2027&mont=01&day=05",
     "solo": true
    }
   ],
@@ -2607,7 +2349,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=0413&year=2027&mont=01&day=06",
+    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=0342&year=2027&mont=01&day=06",
     "solo": true
    }
   ],
@@ -2652,7 +2394,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=0413&year=2027&mont=01&day=07",
+    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=0342&year=2027&mont=01&day=07",
     "solo": true
    }
   ],
@@ -2681,7 +2423,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=0413&year=2027&mont=01&day=08",
+    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=0342&year=2027&mont=01&day=08",
     "solo": true
    },
    {
@@ -2716,7 +2458,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=0413&year=2027&mont=01&day=08",
+    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=0342&year=2027&mont=01&day=08",
     "solo": true
    },
    {
@@ -2784,7 +2526,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0413&year=2027&mont=01&day=09",
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0342&year=2027&mont=01&day=09",
     "solo": true
    }
   ],
@@ -2883,7 +2625,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=0413&year=2027&mont=01&day=10",
+    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=0342&year=2027&mont=01&day=10",
     "solo": true
    }
   ],
@@ -2914,7 +2656,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=0413&year=2027&mont=01&day=11",
+    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=0342&year=2027&mont=01&day=11",
     "solo": true
    }
   ],
@@ -2945,7 +2687,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0317&year=2027&mont=01&day=12",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0303&year=2027&mont=01&day=12",
     "solo": true
    },
    {
@@ -2956,7 +2698,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=0413&year=2027&mont=01&day=12",
+    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=0342&year=2027&mont=01&day=12",
     "solo": true
    }
   ],
@@ -2979,7 +2721,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=0413&year=2027&mont=01&day=13",
+    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=0342&year=2027&mont=01&day=13",
     "solo": true
    }
   ],
@@ -3055,7 +2797,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=0413&year=2027&mont=01&day=14",
+    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=0342&year=2027&mont=01&day=14",
     "solo": true
    }
   ],
@@ -3078,7 +2820,7 @@
     "members": [
      "西野七瀬"
     ],
-    "url": "https://nishinonanase.com/s/m04/media/detail/4694?ima=0324&year=2027&mont=01&day=15",
+    "url": "https://nishinonanase.com/s/m04/media/detail/4694?ima=0308&year=2027&mont=01&day=15",
     "solo": true
    },
    {
@@ -3116,7 +2858,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=0413&year=2027&mont=01&day=15",
+    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=0342&year=2027&mont=01&day=15",
     "solo": true
    },
    {
@@ -3151,7 +2893,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=0413&year=2027&mont=01&day=15",
+    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=0342&year=2027&mont=01&day=15",
     "solo": true
    },
    {
@@ -3223,7 +2965,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0413&year=2027&mont=01&day=16",
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0342&year=2027&mont=01&day=16",
     "solo": true
    }
   ],
@@ -3339,7 +3081,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=0413&year=2027&mont=01&day=17",
+    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=0342&year=2027&mont=01&day=17",
     "solo": true
    }
   ],
@@ -3368,7 +3110,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=0413&year=2027&mont=01&day=18",
+    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=0342&year=2027&mont=01&day=18",
     "solo": true
    }
   ],
@@ -3399,7 +3141,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0317&year=2027&mont=01&day=19",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0303&year=2027&mont=01&day=19",
     "solo": true
    },
    {
@@ -3410,7 +3152,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=0413&year=2027&mont=01&day=19",
+    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=0342&year=2027&mont=01&day=19",
     "solo": true
    }
   ],
@@ -3431,7 +3173,7 @@
     "members": [
      "西野七瀬"
     ],
-    "url": "https://nishinonanase.com/s/m04/media/detail/4750?ima=0324&year=2027&mont=01&day=20",
+    "url": "https://nishinonanase.com/s/m04/media/detail/4750?ima=0308&year=2027&mont=01&day=20",
     "solo": true
    },
    {
@@ -3442,7 +3184,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=0413&year=2027&mont=01&day=20",
+    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=0342&year=2027&mont=01&day=20",
     "solo": true
    },
    {
@@ -3514,7 +3256,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=0413&year=2027&mont=01&day=21",
+    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=0342&year=2027&mont=01&day=21",
     "solo": true
    }
   ],
@@ -3535,7 +3277,7 @@
     "members": [
      "西野七瀬"
     ],
-    "url": "https://nishinonanase.com/s/m04/media/detail/4695?ima=0324&year=2027&mont=01&day=22",
+    "url": "https://nishinonanase.com/s/m04/media/detail/4695?ima=0308&year=2027&mont=01&day=22",
     "solo": true
    },
    {
@@ -3546,7 +3288,7 @@
     "members": [
      "生田絵梨花"
     ],
-    "url": "https://erikaikuta.jp/s/m12/media/detail/4737?ima=0327&year=2027&mont=01&day=22",
+    "url": "https://erikaikuta.jp/s/m12/media/detail/4737?ima=0310&year=2027&mont=01&day=22",
     "solo": true
    },
    {
@@ -3604,7 +3346,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=0413&year=2027&mont=01&day=22",
+    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=0342&year=2027&mont=01&day=22",
     "solo": true
    },
    {
@@ -3639,7 +3381,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=0413&year=2027&mont=01&day=22",
+    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=0342&year=2027&mont=01&day=22",
     "solo": true
    },
    {
@@ -3695,7 +3437,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0413&year=2027&mont=01&day=23",
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0342&year=2027&mont=01&day=23",
     "solo": true
    },
    {
@@ -3836,7 +3578,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=0413&year=2027&mont=01&day=24",
+    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=0342&year=2027&mont=01&day=24",
     "solo": true
    }
   ],
@@ -3857,7 +3599,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=0413&year=2027&mont=01&day=25",
+    "url": "https://akarinibu.com/s/an/media/detail/12245?ima=0342&year=2027&mont=01&day=25",
     "solo": true
    }
   ],
@@ -3886,7 +3628,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0317&year=2027&mont=01&day=26",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0303&year=2027&mont=01&day=26",
     "solo": true
    },
    {
@@ -3897,7 +3639,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=0413&year=2027&mont=01&day=26",
+    "url": "https://akarinibu.com/s/an/media/detail/12354?ima=0342&year=2027&mont=01&day=26",
     "solo": true
    }
   ],
@@ -3928,7 +3670,7 @@
     "members": [
      "河田陽菜"
     ],
-    "url": "https://hinakawata-official.com/s/sf3/media/detail/12473?ima=0417&year=2027&mont=01&day=27",
+    "url": "https://hinakawata-official.com/s/sf3/media/detail/12473?ima=0345&year=2027&mont=01&day=27",
     "solo": true
    },
    {
@@ -3939,7 +3681,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=0413&year=2027&mont=01&day=27",
+    "url": "https://akarinibu.com/s/an/media/detail/12355?ima=0342&year=2027&mont=01&day=27",
     "solo": true
    }
   ],
@@ -3994,7 +3736,7 @@
     "members": [
      "河田陽菜"
     ],
-    "url": "https://hinakawata-official.com/s/sf3/media/detail/12474?ima=0417&year=2027&mont=01&day=28",
+    "url": "https://hinakawata-official.com/s/sf3/media/detail/12474?ima=0345&year=2027&mont=01&day=28",
     "solo": true
    },
    {
@@ -4013,7 +3755,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=0413&year=2027&mont=01&day=28",
+    "url": "https://akarinibu.com/s/an/media/detail/12356?ima=0342&year=2027&mont=01&day=28",
     "solo": true
    },
    {
@@ -4024,7 +3766,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12322?ima=0317&year=2027&mont=01&day=28",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12322?ima=0303&year=2027&mont=01&day=28",
     "solo": true
    }
   ],
@@ -4045,7 +3787,7 @@
     "members": [
      "桜井玲香"
     ],
-    "url": "https://reikasakurai.com/s/m08/media/detail/4730?ima=0345&year=2027&mont=01&day=29",
+    "url": "https://reikasakurai.com/s/m08/media/detail/4730?ima=0323&year=2027&mont=01&day=29",
     "solo": true
    },
    {
@@ -4082,7 +3824,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=0413&year=2027&mont=01&day=29",
+    "url": "https://akarinibu.com/s/an/media/detail/12357?ima=0342&year=2027&mont=01&day=29",
     "solo": true
    },
    {
@@ -4101,7 +3843,7 @@
     "members": [
      "河田陽菜"
     ],
-    "url": "https://hinakawata-official.com/s/sf3/media/detail/12475?ima=0417&year=2027&mont=01&day=29",
+    "url": "https://hinakawata-official.com/s/sf3/media/detail/12475?ima=0345&year=2027&mont=01&day=29",
     "solo": true
    },
    {
@@ -4128,7 +3870,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=0413&year=2027&mont=01&day=29",
+    "url": "https://akarinibu.com/s/an/media/detail/12358?ima=0342&year=2027&mont=01&day=29",
     "solo": true
    },
    {
@@ -4184,7 +3926,7 @@
     "members": [
      "河田陽菜"
     ],
-    "url": "https://hinakawata-official.com/s/sf3/media/detail/12476?ima=0417&year=2027&mont=01&day=30",
+    "url": "https://hinakawata-official.com/s/sf3/media/detail/12476?ima=0345&year=2027&mont=01&day=30",
     "solo": true
    },
    {
@@ -4195,7 +3937,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0413&year=2027&mont=01&day=30",
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0342&year=2027&mont=01&day=30",
     "solo": true
    },
    {
@@ -4276,7 +4018,7 @@
     "members": [
      "河田陽菜"
     ],
-    "url": "https://hinakawata-official.com/s/sf3/media/detail/12477?ima=0417&year=2027&mont=01&day=31",
+    "url": "https://hinakawata-official.com/s/sf3/media/detail/12477?ima=0345&year=2027&mont=01&day=31",
     "solo": true
    },
    {
@@ -4319,7 +4061,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=0413&year=2027&mont=01&day=31",
+    "url": "https://akarinibu.com/s/an/media/detail/12175?ima=0342&year=2027&mont=01&day=31",
     "solo": true
    }
   ]
