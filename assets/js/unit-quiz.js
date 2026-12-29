@@ -102,7 +102,7 @@ function uqResult() {
   <h4 style="margin:18px 0 6px">出題されたユニット曲</h4>
   ${list}
   <p>${UQ.score >= max * 0.8 ? "すごい！ユニットの組み合わせまで完璧ですね。" : UQ.score >= max * 0.5 ? "なかなかのユニット通です。" : UQ.score >= max * 0.3 ? "定番ユニットは押さえていても、意外な組み合わせもありますよね。" : "ユニット曲は隠れた名曲の宝庫です。楽曲図鑑で探してみてください。"}</p>
-  <p><button type="button" class="primary" onclick="location.reload()">モード選択に戻る</button> <button type="button" id="uqShare">結果を共有</button></p></div>`;
+  <p><button type="button" class="primary" onclick="location.reload()">モード選択に戻る</button> <button type="button" class="sub" id="uqShare">結果を共有する</button></p></div>`;
   const sh = document.getElementById("uqShare");
   if (sh) sh.addEventListener("click", () => shareContent({ text: `サカミチア「ユニットクイズ」で ${UQ.score}／${max}点でした（モード：${UQ.mode === "all" ? "すべて" : UQ.mode}）。`, url: location.href }, sh));
 }

@@ -326,7 +326,7 @@ function finish() {
     ${gameMode === "challenge" ? `<p>ヒント使用：${hintCount}回</p>` : ""}
     ${best > 0 ? `<p style="color:var(--muted)">${isNew ? "ベストタイム更新！" : `ベストタイム：${fmtTime(best)}`}</p>` : ""}
     <p style="color:var(--muted)">${puzzle.words.map(w => esc(w.name)).join("・")}</p>
-    <p><button type="button" class="btn" id="wsRetry">もう一度遊ぶ</button> <button type="button" class="btn" id="wsSettings">条件を変える</button> <button type="button" class="btn" id="wsShare">結果を共有</button></p></div>`;
+    <p><button type="button" class="btn" id="wsRetry">もう一度遊ぶ</button> <button type="button" class="btn" id="wsSettings">条件を変える</button> <button type="button" class="btn sub" id="wsShare">結果を共有する</button></p></div>`;
   document.getElementById("wsRetry").addEventListener("click", start);
   document.getElementById("wsSettings").addEventListener("click", startPanel);
   document.getElementById("wsShare").addEventListener("click", e => {
