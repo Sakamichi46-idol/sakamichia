@@ -219,7 +219,7 @@ function renderResult(){
     <h3 style="margin-top:0">あなたの楽曲ランキング</h3>
     <p style="color:var(--muted);margin:4px 0">${esc(scopeLabel())} ・ ${sorter.battles()}対戦で決定</p>
     <p style="margin:10px 0 0">
-      <button type="button" id="songSortShareGen">上位10曲の画像を作る</button>
+      <button type="button" id="songSortShareGen">上位10曲の画像を作成する</button>
       <button type="button" class="sub" id="songSortAgain">もう一度（同じ範囲）</button>
       <button type="button" class="sub" id="songSortBack">範囲を変える</button>
     </p>

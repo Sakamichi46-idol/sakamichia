@@ -375,7 +375,7 @@ function renderResult(){
     <h3 style="margin-top:0">あなたのメンバーランキング</h3>
     <p style="color:var(--muted);margin:4px 0">${esc(scopeLabel())} ・ ${sorter.battles()}対戦で決定</p>
     <p style="margin:10px 0 0">
-      <button type="button" id="sortShareGen">上位10人の画像を作る</button>
+      <button type="button" id="sortShareGen">上位10人の画像を作成する</button>
       <button type="button" class="sub" id="sortAgain">もう一度（同じ範囲）</button>
       <button type="button" class="sub" id="sortBack">範囲を変える</button>
     </p>

@@ -39,7 +39,7 @@ function nineRenderSlots() {
     const i = +c.dataset.slot;
     if (nineSel[nineMode][i]) { nineSel[nineMode].splice(i, 1); nineSaveState(); nineRenderAll(); }
   }));
-  document.getElementById("nineStatus").textContent = `${sel.length}／9 選択中${sel.length === 9 ? "（完成！「画像を作る」を押してください）" : ""}`;
+  document.getElementById("nineStatus").textContent = `${sel.length}／9 選択中${sel.length === 9 ? "（完成！「画像を作成する」を押してください）" : ""}`;
   document.getElementById("nineTabM").classList.toggle("on", nineMode === "m");
   document.getElementById("nineTabS").classList.toggle("on", nineMode === "s");
 }
