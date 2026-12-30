@@ -653,7 +653,7 @@ document.addEventListener("DOMContentLoaded",()=>{
   const list=document.createElement("nav");list.className="drawer-links";
   // 4カテゴリ型の階層でドロワーを構成する：ホーム／調べる／遊ぶ／作る／お知らせ（2026-11-05決定）
   const NAV_GROUPS=[
-    {label:"調べる", keys:["songs/","live/","blog/","members/"], extras:[["tenure/","在籍日数ランキング"],["formation-history/","フォーメーションの変遷"],["penlight/","サイリウムカラー"]]},
+    {label:"調べる", keys:["songs/","live/","blog/","members/"], extras:[["tenure/","在籍日数ランキング"],["formation-history/","フォーメーションの変遷"],["penlight/","サイリウムカラー"],["links/","公式リンク集"]]},
     {label:"遊ぶ", keys:["games/"], extras:[["games/penlight-quiz/","サイリウムクイズ"]]},
     {label:"作る", keys:["formation/","setlist/"], extras:[["my-lives/","参戦記録"],["my-nine/","私を構成する9人・9曲"]]},
   ];
