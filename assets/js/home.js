@@ -32,7 +32,7 @@ const PICKUPS_EVERGREEN = [
     items.push({ ...PICKUPS_EVERGREEN[(week + k) % PICKUPS_EVERGREEN.length], isNew: false });
   }
   grid.innerHTML = items.map((p, i) =>
-    `<a class="pick pick-${p.tint}" href="${p.href}"><span class="pick-no">${String(i + 1).padStart(2, "0")}</span><div><h3>${p.isNew ? `${esc(p.label)}「${esc(p.title)}」` : esc(p.title)}</h3><p data-lite-text="${esc(p.lite)}">${esc(p.desc)}</p></div></a>`
+    `<a class="pick rv pick-${p.tint}" href="${p.href}"><span class="pick-no">${String(i + 1).padStart(2, "0")}</span><div><h3>${p.isNew ? `${esc(p.label)}「${esc(p.title)}」` : esc(p.title)}</h3><p data-lite-text="${esc(p.lite)}">${esc(p.desc)}</p></div></a>`
   ).join("");
 })();
 // トップ：横断検索

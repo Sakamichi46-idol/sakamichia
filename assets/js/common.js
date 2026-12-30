@@ -1026,3 +1026,30 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   sync();
 });
+
+// 入場アニメーション：.rv を画面内で1回だけ出す。簡易版と「動きを減らす」設定では無効（CSS側でも常時表示に戻す）
+(function () {
+  if (document.documentElement.dataset.lite === "1") return;
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (!("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("rv-on");
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: 0.1, rootMargin: "0px 0px -4% 0px" });
+  const seen = new WeakSet();
+  const watch = el => {
+    if (seen.has(el)) return;
+    seen.add(el);
+    if (el.parentElement) {
+      const sibs = [...el.parentElement.children].filter(x => x.classList && x.classList.contains("rv"));
+      const i = sibs.indexOf(el);
+      if (i > 0) el.style.setProperty("--d", Math.min(i * 0.06, 0.36) + "s");
+    }
+    io.observe(el);
+  };
+  const scan = root => {
+    if (!root || root.nodeType !== 1) return;
+    if (root.classList && root.classList.contains("rv")) watch(root);
+    if (root.querySelectorAll) root.querySelectorAll(".rv").forEach(watch);
+  };
+  scan(document.body);
+  new MutationObserver(ms => { for (const m of ms) m.addedNodes.forEach(scan); }).observe(document.body, { childList: true, subtree: true });
+})();
