@@ -510,3 +510,23 @@ document.querySelectorAll(".q-chip").forEach(b => b.addEventListener("click", ()
   const sh = document.getElementById("p8ShareSheet");
   if (sh) sh.addEventListener("click", () => shareContent({}, null));
 })();
+
+// グループテーマ試作：チップで body[data-gtint] を切り替え、選択を端末に保存する
+(function () {
+  const box = document.getElementById("gtint");
+  if (!box) return;
+  const KEY = "sakamichia-gtint";
+  const btns = [...box.querySelectorAll("button[data-g]")];
+  const apply = v => {
+    if (v) document.body.dataset.gtint = v; else delete document.body.dataset.gtint;
+    btns.forEach(b => b.classList.toggle("on", b.dataset.g === v));
+  };
+  let v = "";
+  try { v = localStorage.getItem(KEY) || ""; } catch (e) { }
+  apply(v);
+  btns.forEach(b => b.addEventListener("click", () => {
+    v = b.dataset.g;
+    try { if (v) localStorage.setItem(KEY, v); else localStorage.removeItem(KEY); } catch (e) { }
+    apply(v);
+  }));
+})();
