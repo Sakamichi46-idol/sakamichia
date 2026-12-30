@@ -145,26 +145,31 @@ function renderKv(){
   if(!slides.length) return;
   if (document.documentElement.dataset.lite === "1" && slides.length > 1) slides.splice(1); // 簡易版：KVは1枚だけ（通信量削減）
   track.innerHTML = slides.map(sl => sl.img
-    ? `<a class="kv-slide" href="${esc(sl.href)}"${sl.ext ? ' target="_blank" rel="noopener"' : ""}><img class="kv-bg" src="${esc(sl.img)}" alt="" loading="lazy">${sl.chip ? `<span class="kv-chip">${esc(sl.chip)}</span>` : `<span class="kv-cap"><span class="kv-kicker">${esc(sl.kicker)}</span><span class="kv-title">${esc(sl.title)}</span><span class="kv-sub">${esc(sl.sub)}</span></span>`}</a>`
-    : `<a class="kv-slide" href="${esc(sl.href)}"${sl.ext ? ' target="_blank" rel="noopener"' : ""} style="background:${esc(sl.bg)}"><span class="kv-type"><span class="kv-kicker">${esc(sl.kicker)}</span><span class="kv-title">${esc(sl.title)}</span><span class="kv-sub">${esc(sl.sub)}</span></span></a>`).join("");
+    ? `<a class="kv-slide" data-g="${esc(sl.chip || "")}" href="${esc(sl.href)}"${sl.ext ? ' target="_blank" rel="noopener"' : ""}><img class="kv-bg" src="${esc(sl.img)}" alt="" loading="lazy">${sl.chip ? `<span class="kv-chip">${esc(sl.chip)}</span>` : `<span class="kv-cap"><span class="kv-kicker">${esc(sl.kicker)}</span><span class="kv-title">${esc(sl.title)}</span><span class="kv-sub">${esc(sl.sub)}</span></span>`}</a>`
+    : `<a class="kv-slide" data-g="${esc(sl.chip || "")}" href="${esc(sl.href)}"${sl.ext ? ' target="_blank" rel="noopener"' : ""} style="background:${esc(sl.bg)}"><span class="kv-type"><span class="kv-kicker">${esc(sl.kicker)}</span><span class="kv-title">${esc(sl.title)}</span><span class="kv-sub">${esc(sl.sub)}</span></span></a>`).join("");
   const dots = document.getElementById("kvDots"), count = document.getElementById("kvCount");
   dots.innerHTML = slides.map((_, i) => `<button type="button" class="kv-dot" data-i="${i}" aria-label="スライド${i + 1}"></button>`).join("");
   const els = [...track.children], dotEls = [...dots.children];
   let idx = 0, timer = null, resume = null;
   const lite = document.documentElement.dataset.lite === "1";
   const calm = lite || (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
+  const visIdx = () => els.map((e, i) => i).filter(i => !els[i].classList.contains("kv-hide"));
   function show(i){
-    idx = (i + els.length) % els.length;
-    els.forEach((e, j) => e.classList.toggle("on", j === idx));
-    dotEls.forEach((e, j) => e.classList.toggle("on", j === idx));
-    count.textContent = `${String(idx + 1).padStart(2, "0")} / ${String(els.length).padStart(2, "0")}`;
+    const v = visIdx();
+    if (!v.length) return;
+    idx = (i + v.length) % v.length;
+    els.forEach(e => e.classList.remove("on"));
+    dotEls.forEach(e => e.classList.remove("on"));
+    els[v[idx]].classList.add("on");
+    dotEls[v[idx]].classList.add("on");
+    count.textContent = `${String(idx + 1).padStart(2, "0")} / ${String(v.length).padStart(2, "0")}`;
   }
-  function start(){ if (!calm && els.length > 1 && !timer) timer = setInterval(() => show(idx + 1), 6000); }
+  function start(){ if (!calm && visIdx().length > 1 && !timer) timer = setInterval(() => show(idx + 1), 6000); }
   function stop(){ if (timer){ clearInterval(timer); timer = null; } }
   function hold(){ stop(); if (resume) clearTimeout(resume); resume = setTimeout(start, 12000); }
   document.getElementById("kvPrev").addEventListener("click", () => { show(idx - 1); hold(); });
   document.getElementById("kvNext").addEventListener("click", () => { show(idx + 1); hold(); });
-  dotEls.forEach(d => d.addEventListener("click", () => { show(+d.dataset.i); hold(); }));
+  dotEls.forEach(d => d.addEventListener("click", () => { const p = visIdx().indexOf(+d.dataset.i); if (p >= 0) { show(p); hold(); } }));
   let sx = null;
   box.addEventListener("touchstart", e => { sx = e.touches[0].clientX; hold(); }, {passive: true});
   box.addEventListener("touchend", e => {
@@ -173,10 +178,18 @@ function renderKv(){
     if (Math.abs(dx) > 42) show(idx + (dx < 0 ? 1 : -1));
     sx = null;
   }, {passive: true});
-  show(0);
+  kvApplyFilter = gname => {
+    els.forEach((e, i) => { const hide = !!gname && e.dataset.g !== gname; e.classList.toggle("kv-hide", hide); dotEls[i].classList.toggle("kv-hide", hide); });
+    stop(); show(0); start();
+  };
+  let savedTint = "";
+  try { savedTint = localStorage.getItem("sakamichia-gtint") || ""; } catch (e) { }
+  const tintGroup = { nogi: "乃木坂46", sakura: "櫻坂46", hinata: "日向坂46" }[savedTint] || "";
+  if (tintGroup) kvApplyFilter(tintGroup); else show(0);
   box.hidden = false;
   start();
 }
+let kvApplyFilter = null;
 function todaySchedule(){
   const now = new Date();
   const tstr = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
@@ -524,9 +537,11 @@ document.querySelectorAll(".q-chip").forEach(b => b.addEventListener("click", ()
   let v = "";
   try { v = localStorage.getItem(KEY) || ""; } catch (e) { }
   apply(v);
+  const GNAME = { nogi: "乃木坂46", sakura: "櫻坂46", hinata: "日向坂46" };
   btns.forEach(b => b.addEventListener("click", () => {
     v = b.dataset.g;
     try { if (v) localStorage.setItem(KEY, v); else localStorage.removeItem(KEY); } catch (e) { }
     apply(v);
+    if (kvApplyFilter) kvApplyFilter(GNAME[v] || "");
   }));
 })();

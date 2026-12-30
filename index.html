@@ -152,7 +152,7 @@ html[data-theme="dark"]
 .share-circle.copied{background:#2e9e5b;border-color:#2e9e5b;color:#fff}
 
 /* === プレビュー9：公式サイト寄せ（英字見出し・レール・今日バー） === */
-.sec-head{display:flex;align-items:baseline;gap:12px;margin:32px 0 12px;padding-bottom:7px;border-bottom:2px solid var(--ink)}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin:46px 0 14px;padding-bottom:7px;border-bottom:2px solid var(--ink)}
 .sec-head .sec-en{font-size:23px;font-weight:800;letter-spacing:.13em;line-height:1}
 .sec-head .sec-ja{font-size:13.5px;color:var(--muted);font-weight:700}
 .sec-head h2{margin:0}
@@ -251,6 +251,11 @@ html[data-theme="dark"] body[data-gtint="nogi"] header.site{background:rgba(30,2
 html[data-theme="dark"] body[data-gtint="sakura"] header.site{background:rgba(42,26,34,.92)}
 html[data-theme="dark"] body[data-gtint="hinata"] header.site{background:rgba(21,34,44,.92)}
 html[data-lite="1"] body[data-gtint]{--accent:#7e57c2;--line:#e9e6ee}
+.kv-slide.kv-hide,.kv-dot.kv-hide{display:none}
+.first-step{margin-top:20px}
+.first-step h3{margin:0 0 4px}
+.first-step p{margin:0}
+.fs-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 </style><link rel="canonical" href="https://sakamichia.pages.dev/"><meta name="google-site-verification" content="2GkWrRyH00XfUwiNhExFax3VdRItGX5SRUQjeHQvIP4"><meta property="og:type" content="website"><meta property="og:site_name" content="サカミチア"><meta property="og:title" content="サカミチア | ミニゲーム・歴代ライブ・ブログを横断検索"><meta property="og:description" content="調べる・作る・遊ぶ、坂道ファンのための場所。乃木坂46・櫻坂46・日向坂46の楽曲、歴代ライブ、ブログ、メンバーを横断検索できて、フォーメーションやセットリスト作りでも遊べる非公式ファンサイト。"><meta property="og:url" content="https://sakamichia.pages.dev/"><meta property="og:image" content="https://sakamichia.pages.dev/og.png"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"サカミチア","url":"https://sakamichia.pages.dev/"}</script></head>
 <body data-base="./">
 <header class="site"><div class="wrap nav"><a class="logo" href="./"><img class="logo-mark" src="favicon.svg" alt="">サカミチ<span class="grad">ア</span></a><nav><a href="./" class="on">ホーム</a><a href="songs/">楽曲図鑑</a><a href="live/">歴代ライブ</a><a href="blog/">ブログ</a><a href="members/">メンバー</a><a href="games/">ミニゲーム</a><a href="formation/">マイフォーメーション</a><a href="setlist/">マイセットリスト</a><a href="news/">お知らせ</a></nav></div></header>
@@ -259,6 +264,7 @@ html[data-lite="1"] body[data-gtint]{--accent:#7e57c2;--line:#e9e6ee}
 <div class="ticker" id="ticker" hidden><span class="ticker-label">TOPICS</span><div class="ticker-view"><div class="ticker-track" id="tickerTrack"></div></div></div>
 <div class="kv" id="kv" hidden><div id="kvTrack"></div><button type="button" class="kv-arrow kv-prev" id="kvPrev" aria-label="前のスライド">‹</button><button type="button" class="kv-arrow kv-next" id="kvNext" aria-label="次のスライド">›</button><div class="kv-ui"><div class="kv-dots" id="kvDots"></div><div class="kv-count" id="kvCount"></div></div></div>
 <div class="gtint" id="gtint"><span class="gtint-label">グループカラー</span><div class="ychips"><button type="button" class="ychip on" data-g="">すべて</button><button type="button" class="ychip" data-g="nogi">乃木坂46</button><button type="button" class="ychip" data-g="sakura">櫻坂46</button><button type="button" class="ychip" data-g="hinata">日向坂46</button></div></div>
+<div class="card first-step"><h3>初めての方へ</h3><p>何から見るか迷ったら、まずはこの3つから。</p><div class="fs-btns"><a class="btn" href="games/">クイズで遊ぶ</a><a class="btn sub" href="members/">メンバーを見る</a><a class="btn sub" href="blog/">ブログを読む</a></div></div>
 <div class="hero"><p class="hero-kicker">NOGIZAKA46 · SAKURAZAKA46 · HINATAZAKA46</p><h1>あの日の<span class="grad">坂道</span>を、<br>もう一度探そう。</h1>
 <p class="tagline">調べる・作る・遊ぶ、坂道ファンのための場所。</p>
 <p>歴代ライブ・ブログ・楽曲を、メンバー名や曲名から一度に検索できて、ミニゲームでも遊べる非公式ファンサイトです。</p>
