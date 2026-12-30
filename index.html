@@ -253,6 +253,18 @@ html[data-theme="dark"] body[data-gtint="hinata"] header.site{background:rgba(21
 html[data-lite="1"] body[data-gtint]{--accent:#7e57c2;--line:#e9e6ee}
 .kv-slide.kv-hide,.kv-dot.kv-hide{display:none}
 .first-step{margin-top:20px}
+/* 環境アニメーション（通常版のみ）：ヒーローの裏で3グループ色の光がゆっくり漂う。グループカラー選択時はその色の光に寄せる */
+.hero{position:relative;overflow:hidden}
+.hero>*{position:relative;z-index:1}
+.hero::before{content:"";position:absolute;inset:-40%;pointer-events:none;background:radial-gradient(circle at 30% 40%,rgba(126,87,194,.20),transparent 55%),radial-gradient(circle at 75% 60%,rgba(231,122,155,.16),transparent 55%),radial-gradient(circle at 55% 25%,rgba(90,169,214,.16),transparent 50%);animation:heroDrift 16s ease-in-out infinite alternate}
+@keyframes heroDrift{from{transform:translate(-2.5%,-1.5%) scale(1)}to{transform:translate(2.5%,2%) scale(1.06)}}
+body[data-gtint="nogi"] .hero::before{background:radial-gradient(circle at 30% 40%,rgba(126,87,194,.26),transparent 55%),radial-gradient(circle at 75% 65%,rgba(126,87,194,.12),transparent 55%)}
+body[data-gtint="sakura"] .hero::before{background:radial-gradient(circle at 30% 40%,rgba(231,122,155,.26),transparent 55%),radial-gradient(circle at 75% 65%,rgba(231,122,155,.12),transparent 55%)}
+body[data-gtint="hinata"] .hero::before{background:radial-gradient(circle at 30% 40%,rgba(90,169,214,.26),transparent 55%),radial-gradient(circle at 75% 65%,rgba(90,169,214,.12),transparent 55%)}
+body{transition:background-color .6s ease}
+@media (prefers-reduced-motion: reduce){.hero::before{animation:none}body{transition:none}}
+html[data-lite="1"] .hero::before{display:none}
+html[data-lite="1"] body{transition:none}
 .first-step h3{margin:0 0 4px}
 .first-step p{margin:0}
 .fs-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
