@@ -752,7 +752,7 @@ function thumbHTML(b){
 function cardHTML(b){
   const nphoto=photoN(b);
   const badges=[nphoto?`<span class="badge">写真${nphoto}枚</span>`:"", b.body?`<span class="badge">本文あり</span>`:""].join("");
-  return `<div class="card blog-card">${thumbHTML(b)}${groupChip(b.group)}
+  return `<div class="card rv blog-card">${thumbHTML(b)}${groupChip(b.group)}
     <h3 class="${fontCls(b)}" data-open="${b.id}">${esc(b.title)}${badges}</h3><p>${esc(dateTime(b))} ・ ${esc(b.member)}${b.series&&b.series!==b.member?`（${esc(b.series)}）`:""}</p>
     <p class="card-actions"><button data-open="${b.id}">記事を見る</button>${b.url&&!b.urldead?`<a class="btn sub" href="${esc(b.url)}" target="_blank" rel="noopener">公式サイトへ</a>`:""}</p></div>`;
 }

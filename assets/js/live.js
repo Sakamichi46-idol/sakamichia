@@ -351,7 +351,7 @@ function render(keep){
     });
   document.getElementById("count").textContent=`${rows.length}件の公演`;
   const listEl=document.getElementById("list");
-  listEl.innerHTML= (rows.slice(0,lvShown).map(l=>`<div class="card">${groupChip(l.group)}<h3>${esc(l.title)}${ATTENDED.get(l.id)==="venue"?`<span class="badge attend-badge">参戦済み</span>`:ATTENDED.get(l.id)==="stream"?`<span class="badge stream-badge">配信で見た</span>`:""}</h3>
+  listEl.innerHTML= (rows.slice(0,lvShown).map(l=>`<div class="card rv">${groupChip(l.group)}<h3>${esc(l.title)}${ATTENDED.get(l.id)==="venue"?`<span class="badge attend-badge">参戦済み</span>`:ATTENDED.get(l.id)==="stream"?`<span class="badge stream-badge">配信で見た</span>`:""}</h3>
     <p>${esc(l.date)}${l.time?` ${esc(l.time)}開演`:""}<br>${esc(l.venue)}${l.region?`（${esc(l.region)}）`:""}</p>${tags(l.tags)}
     <p><button data-open="${esc(l.id)}">セットリストを見る（${esc(l.songCount)}曲）</button></p></div>`).join("")
     + (rows.length>lvShown?`<div class="more-row"><button type="button" class="btn" id="lvMore">もっと見る（残り${rows.length-lvShown}件）</button></div>`:""))

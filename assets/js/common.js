@@ -1027,6 +1027,13 @@ document.addEventListener("DOMContentLoaded", () => {
   sync();
 });
 
+// グループテーマ：保存済みの選択を全ページで適用する（切替チップはトップにある）
+(function () {
+  try {
+    const v = localStorage.getItem("sakamichia-gtint") || "";
+    if (v) document.body.dataset.gtint = v;
+  } catch (e) { }
+})();
 // 入場アニメーション：.rv を画面内で1回だけ出す。簡易版と「動きを減らす」設定では無効（CSS側でも常時表示に戻す）
 (function () {
   if (document.documentElement.dataset.lite === "1") return;

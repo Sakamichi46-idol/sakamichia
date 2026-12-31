@@ -191,7 +191,7 @@ function render(keep){
   }
   document.getElementById("count").textContent=`${rows.length}曲`+(MFILTER?`（${MFILTER}の参加曲）`:"");
   const listEl=document.getElementById("list");
-  listEl.innerHTML=(rows.slice(0,sgShown).map(([s,i])=>`<div class="card">${groupChip(s.group)}
+  listEl.innerHTML=(rows.slice(0,sgShown).map(([s,i])=>`<div class="card rv">${groupChip(s.group)}
     <h3>${esc(s.title)}</h3><p>${s.year?esc(s.year)+"年 ・ ":""}${esc(s.type||"")}${s.artist?`<br>${esc(s.artist)}`:""}${cardMembers(s,i)}${s.center?`<br>センター：${esc(s.center)}`:""}</p>
     <p><a class="btn" href="${String(s.id).toLowerCase()}/">${s.group==="その他"?"詳細":"フォーメーション・詳細"}</a></p></div>`).join("")
     + (rows.length>sgShown?`<div class="more-row"><button type="button" class="btn" id="sgMore">もっと見る（残り${rows.length-sgShown}件）</button></div>`:""))

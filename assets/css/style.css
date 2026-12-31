@@ -995,3 +995,18 @@ html.rv-on .rv{opacity:0;transform:translateY(14px)}
 html.rv-on .rv.in{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.2,.8,.3,1),transform .7s cubic-bezier(.2,.8,.3,1);transition-delay:var(--d,0s)}
 @media (prefers-reduced-motion: reduce){html.rv-on .rv{opacity:1;transform:none}html.rv-on .rv.in{transition:none}}
 html[data-lite="1"] .rv{opacity:1;transform:none}
+
+/* グループテーマ（全ページ共通）：保存済みのグループカラーで背景の淡色・罫線・アクセントを寄せる */
+body[data-gtint="nogi"]{--bg:#f6f1fb;--line:#e0d2f1;--accent:#7e57c2}
+body[data-gtint="sakura"]{--bg:#fdf2f5;--line:#f4d0dc;--accent:#d95f87}
+body[data-gtint="hinata"]{--bg:#f0f7fb;--line:#cde6f3;--accent:#3f8fbf}
+body[data-gtint="nogi"] header.site{background:rgba(246,241,251,.92)}
+body[data-gtint="sakura"] header.site{background:rgba(253,242,245,.92)}
+body[data-gtint="hinata"] header.site{background:rgba(240,247,251,.92)}
+html[data-theme="dark"] body[data-gtint="nogi"]{--bg:#1e1930;--line:#463a66}
+html[data-theme="dark"] body[data-gtint="sakura"]{--bg:#2a1a22;--line:#57333f}
+html[data-theme="dark"] body[data-gtint="hinata"]{--bg:#15222c;--line:#2e4a5c}
+html[data-theme="dark"] body[data-gtint="nogi"] header.site{background:rgba(30,25,48,.92)}
+html[data-theme="dark"] body[data-gtint="sakura"] header.site{background:rgba(42,26,34,.92)}
+html[data-theme="dark"] body[data-gtint="hinata"] header.site{background:rgba(21,34,44,.92)}
+html[data-lite="1"] body[data-gtint]{--accent:#7e57c2;--line:#e9e6ee}

@@ -106,14 +106,14 @@ function cardHTML(m) {
   const lg = lastGroup(m);
   const ph = url ? `<img loading="lazy" src="${esc(url)}" alt="">` : `<span class="fm-initial" style="background:${GCOL[lg] || "#999"}">${esc(m.name.slice(0, 1))}</span>`;
   const genTxt = isExchange(m) ? "・交換留学生" : (m.gen ? "・" + m.gen + "期" : "");
-  return `<button type="button" class="mb-card" data-name="${esc(m.name)}">${FAVS.has(m.name) ? `<span class="mb-fav" title="推し登録済み">★</span>` : ""}<span class="mb-photo">${ph}</span><span class="fm-name">${esc(m.name)}</span><span class="fm-sub">${esc(lg)}${genTxt}${m.graduated ? "・卒業" : ""}</span><span class="fm-sub">ブログ ${BLOGS[m.name] || 0}件</span></button>`;
+  return `<button type="button" class="mb-card rv" data-name="${esc(m.name)}">${FAVS.has(m.name) ? `<span class="mb-fav" title="推し登録済み">★</span>` : ""}<span class="mb-photo">${ph}</span><span class="fm-name">${esc(m.name)}</span><span class="fm-sub">${esc(lg)}${genTxt}${m.graduated ? "・卒業" : ""}</span><span class="fm-sub">ブログ ${BLOGS[m.name] || 0}件</span></button>`;
 }
 function rowHTML(m) {
   const url = mainPhotoURL(m.name);
   const lg = lastGroup(m);
   const ph = url ? `<img loading="lazy" src="${esc(url)}" alt="">` : `<span class="fm-initial" style="background:${GCOL[lg] || "#999"}">${esc(m.name.slice(0, 1))}</span>`;
   const genTxt = isExchange(m) ? "・交換留学生" : (m.gen ? "・" + m.gen + "期" : "");
-  return `<button type="button" class="mb-row" data-name="${esc(m.name)}"><span class="mb-photo">${ph}</span><span class="mr-main"><span class="mr-name">${esc(m.name)}</span><span class="mr-sub">${esc(lg)}${genTxt}${m.graduated ? "・卒業" : ""} ・ ブログ ${BLOGS[m.name] || 0}件</span></span>${FAVS.has(m.name) ? `<span class="mb-fav" title="推し登録済み">★</span>` : ""}</button>`;
+  return `<button type="button" class="mb-row rv" data-name="${esc(m.name)}"><span class="mb-photo">${ph}</span><span class="mr-main"><span class="mr-name">${esc(m.name)}</span><span class="mr-sub">${esc(lg)}${genTxt}${m.graduated ? "・卒業" : ""} ・ ブログ ${BLOGS[m.name] || 0}件</span></span>${FAVS.has(m.name) ? `<span class="mb-fav" title="推し登録済み">★</span>` : ""}</button>`;
 }
 function render() {
   saveState();
