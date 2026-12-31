@@ -1010,3 +1010,15 @@ html[data-theme="dark"] body[data-gtint="nogi"] header.site{background:rgba(30,2
 html[data-theme="dark"] body[data-gtint="sakura"] header.site{background:rgba(42,26,34,.92)}
 html[data-theme="dark"] body[data-gtint="hinata"] header.site{background:rgba(21,34,44,.92)}
 html[data-lite="1"] body[data-gtint]{--accent:#7e57c2;--line:#e9e6ee}
+
+/* クイズの手応え（通常版のみ）：正解は弾み、不正解は震える。得点表示は出るたびに軽く弾む */
+@keyframes qzPop{0%{transform:scale(1)}40%{transform:scale(1.045)}100%{transform:scale(1)}}
+@keyframes qzShake{0%,100%{transform:translateX(0)}20%{transform:translateX(-5px)}40%{transform:translateX(5px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+@keyframes qzScoreIn{0%{opacity:0;transform:scale(.82)}100%{opacity:1;transform:scale(1)}}
+.quiz-opt.correct{animation:qzPop .45s cubic-bezier(.2,.8,.3,1.2)}
+.quiz-opt.wrong{animation:qzShake .4s ease}
+.mz-choice.ok{animation:qzPop .45s cubic-bezier(.2,.8,.3,1.2)}
+.mz-choice.ng{animation:qzShake .4s ease}
+.score{animation:qzScoreIn .5s cubic-bezier(.2,.8,.3,1.2) both}
+@media (prefers-reduced-motion: reduce){.quiz-opt.correct,.quiz-opt.wrong,.mz-choice.ok,.mz-choice.ng,.score{animation:none}}
+html[data-lite="1"] .quiz-opt.correct,html[data-lite="1"] .quiz-opt.wrong,html[data-lite="1"] .mz-choice.ok,html[data-lite="1"] .mz-choice.ng,html[data-lite="1"] .score{animation:none}
