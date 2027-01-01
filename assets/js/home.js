@@ -208,18 +208,51 @@ function todaySchedule(){
   });
   return items;
 }
+function schedCalURL(it, tstr){
+  const base = "https://calendar.google.com/calendar/render?action=TEMPLATE";
+  const text = encodeURIComponent(it.title);
+  const det = encodeURIComponent(((it.members && it.members.length) ? it.members.join("・") + "\n" : "") + (it.url || ""));
+  const ymd = tstr.replace(/-/g, "");
+  const m = /(\d{1,2}):(\d{2})\s*[〜～~]\s*(\d{1,2}):(\d{2})/.exec(it.time || "");
+  const m1 = /(\d{1,2}):(\d{2})/.exec(it.time || "");
+  const p2 = n => String(n).padStart(2, "0");
+  let dates;
+  if (m1) {
+    const sh = +m1[1], sm = +m1[2];
+    let eh = m ? +m[3] : sh + 1, em = m ? +m[4] : sm;
+    if (eh >= 24) { eh = 23; em = 59; }
+    dates = `${ymd}T${p2(sh)}${p2(sm)}00/${ymd}T${p2(eh)}${p2(em)}00`;
+    return `${base}&text=${text}&dates=${dates}&ctz=Asia/Tokyo&details=${det}`;
+  }
+  const nx = new Date(tstr + "T00:00:00");
+  nx.setDate(nx.getDate() + 1);
+  const nymd = `${nx.getFullYear()}${p2(nx.getMonth() + 1)}${p2(nx.getDate())}`;
+  return `${base}&text=${text}&dates=${ymd}/${nymd}&details=${det}`;
+}
 function renderSchedule(){
   const sec = document.getElementById("scheduleSection");
   const list = document.getElementById("schedList");
   if(!sec || !list) return;
   const items = todaySchedule();
   if(!items.length) return;
+  const now = new Date();
+  const tstr = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
   list.innerHTML = items.map(it =>
-    `<a class="sch-row" href="${esc(it.url)}" target="_blank" rel="noopener" style="border-left-color:${GCOL[it.g] || "#8a8296"}">`
+    `<div class="sch-row" style="border-left-color:${GCOL[it.g] || "#8a8296"}">`
     + `<span class="sch-time">${esc(it.time || "終日")}</span>`
-    + `<span class="sch-main"><span class="sch-title">${esc(it.title)}</span>`
+    + `<span class="sch-main"><a href="${esc(it.url)}" target="_blank" rel="noopener"><span class="sch-title">${esc(it.title)}</span></a>`
     + (it.members && it.members.length ? `<span class="sch-mem">　${it.members.map(esc).join("・")}</span>` : "")
-    + `</span><span class="sch-kind">${esc(it.kind || "")}</span></a>`).join("");
+    + `</span><span class="sch-kind">${esc(it.kind || "")}</span>`
+    + `<a class="sch-cal" href="${schedCalURL(it, tstr)}" target="_blank" rel="noopener">カレンダーに追加</a></div>`).join("");
+  const chk = document.getElementById("schedChecked");
+  const ca = (DB.sched || {}).checked_at || (DB.sched || {}).updated || "";
+  if (chk && ca) {
+    const mm = /(\d{4})-(\d{2})-(\d{2})(?:\s+(\d{2}:\d{2}))?/.exec(ca);
+    if (mm) {
+      chk.textContent = `公式スケジュールで確認：${+mm[2]}月${+mm[3]}日${mm[4] ? " " + mm[4] : ""}`;
+      chk.hidden = false;
+    }
+  }
   sec.hidden = false;
 }
 function renderTicker(meta){

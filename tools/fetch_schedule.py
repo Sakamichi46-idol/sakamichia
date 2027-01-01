@@ -9,7 +9,7 @@ import json
 import re
 import subprocess
 import sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from html import unescape
 from pathlib import Path
 
@@ -957,7 +957,7 @@ def main() -> int:
                     it["time"] = t
                     break
     days = {d: sorted(v, key=start_key) for d, v in days.items()}
-    OUT.write_text(json.dumps({"updated": today.isoformat(), "days": days},
+    OUT.write_text(json.dumps({"updated": today.isoformat(), "checked_at": datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d %H:%M"), "days": days},
                               ensure_ascii=False, indent=1), encoding="utf-8")
     total = sum(len(v) for v in days.values())
     solo_counts = {n: {ym: len(v) for ym, v in sorted(pm.items())}

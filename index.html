@@ -200,6 +200,11 @@ a.tk-item:active{opacity:.6}
 .sch-title{font-weight:700;font-size:14px;line-height:1.45}
 .sch-mem{color:var(--muted);font-size:12.5px;margin-top:1px;line-height:1.5}
 .sch-kind{flex:none;font-size:11px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:2px 8px;color:var(--muted);order:2;margin-left:auto}
+.sch-row .sch-main a{color:inherit;text-decoration:none}
+.sch-row .sch-main a:hover{text-decoration:underline}
+.sch-cal{flex:none;order:4;font-size:11.5px;font-weight:700;color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 9px;background:var(--card)}
+.sch-cal:hover{border-color:var(--accent)}
+.sch-checked{font-size:12px;color:var(--muted);margin:-4px 0 10px}
 
 /* プレビュー9：キービジュアル・スライダー（時間で切り替わる大きな見出し） */
 .kv{position:relative;border-radius:20px;overflow:hidden;margin-top:18px;aspect-ratio:2/1;background:#241f2e;box-shadow:0 10px 26px rgba(30,20,50,.16)}
@@ -272,7 +277,7 @@ html[data-lite="1"] body{transition:none}
 <p class="count" id="counts"></p></div>
 <div id="results"></div>
 <div id="omikujiAnchor"></div>
-<div id="scheduleSection" hidden><div class="sec-head rv"><span class="sec-en">SCHEDULE</span><h2 class="sec-ja">今日の予定</h2></div><p class="sec-lead">3グループと卒業生の、今日の出演予定です。</p><div class="sched-list" id="schedList"></div></div>
+<div id="scheduleSection" hidden><div class="sec-head rv"><span class="sec-en">SCHEDULE</span><h2 class="sec-ja">今日の予定</h2></div><p class="sec-lead">3グループと卒業生の、今日の出演予定です。</p><p class="sch-checked" id="schedChecked" hidden></p><div class="sched-list" id="schedList"></div></div>
 <div id="discoSection"><div class="sec-head rv"><span class="sec-en">NEW RELEASE</span><h2 class="sec-ja">最新リリース</h2></div><p class="sec-lead">いちばん新しいリリースから、順に並べています。</p><div class="rail" id="discoRail"></div><p class="more-row"><a class="more-link" href="songs/">MORE</a></p></div>
 <div class="sec-head rv"><span class="sec-en">PICK UP</span><h2 class="sec-ja">ピックアップ</h2></div>
 <p class="sec-lead">新しく増えたものと、今のおすすめです。</p>
