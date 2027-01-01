@@ -65,6 +65,7 @@ async function init(){
   renderOmikuji(photos);
   renderTicker(meta);
   renderSchedule();
+  renderCountdown();
   renderKv();
   renderDisco();
   renderBlogRail();
@@ -233,6 +234,33 @@ function schedCalURL(it, tstr){
   nx.setDate(nx.getDate() + 1);
   const nymd = `${nx.getFullYear()}${p2(nx.getMonth() + 1)}${p2(nx.getDate())}`;
   return `${base}&text=${text}&dates=${ymd}/${nymd}&details=${det}`;
+}
+function renderCountdown(){
+  const box = document.getElementById("cdStrip");
+  if(!box) return;
+  const now = new Date();
+  const tstr = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+  const dayDiff = ds => Math.round((new Date(ds + "T00:00:00") - new Date(tstr + "T00:00:00")) / 86400000);
+  const chips = [];
+  const days = Object.keys((DB.sched || {}).days || {}).filter(d => d >= tstr).sort();
+  for (const d of days){
+    const cand = (DB.sched.days[d] || []).filter(it => (it.kind || "").includes("ライブ"));
+    if (cand.length){
+      const it = cand.find(x => !x.title.includes("前夜祭")) || cand[0];
+      const n = dayDiff(d);
+      chips.push({ href: it.url, ext: true, label: `次のライブ『${it.title}』`, when: n === 0 ? "今日開催" : `あと${n}日` });
+      break;
+    }
+  }
+  const rel = (DB.songs || []).filter(x => x.type === "表題曲" && x.date && x.date >= tstr)
+    .sort((a, b) => String(a.date).localeCompare(String(b.date)))[0];
+  if (rel){
+    const n = dayDiff(rel.date);
+    chips.push({ href: `songs/${String(rel.id).toLowerCase()}/`, label: `『${rel.title}』発売`, when: n === 0 ? "本日発売" : `あと${n}日` });
+  }
+  if(!chips.length) return;
+  box.innerHTML = chips.map(c => `<a class="cd-chip" href="${esc(c.href)}"${c.ext ? ' target="_blank" rel="noopener"' : ""}><span class="cd-when">${esc(c.when)}</span>${esc(c.label)}</a>`).join("");
+  box.hidden = false;
 }
 function renderSchedule(){
   const sec = document.getElementById("scheduleSection");

@@ -205,6 +205,10 @@ a.tk-item:active{opacity:.6}
 .sch-cal{flex:none;order:4;font-size:11.5px;font-weight:700;color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 9px;background:var(--card)}
 .sch-cal:hover{border-color:var(--accent)}
 .sch-checked{font-size:12px;color:var(--muted);margin:-4px 0 10px}
+.cd-strip{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0}
+.cd-chip{display:inline-flex;gap:8px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:none}
+.cd-chip:hover{border-color:var(--accent)}
+.cd-when{color:var(--accent);font-weight:900;white-space:nowrap}
 .sch-row.oshi{background:#f4effc}
 html[data-theme="dark"] .sch-row.oshi{background:#2c2344}
 .oshi-badge{display:inline-block;font-size:10.5px;font-weight:800;color:#fff;background:var(--accent);border-radius:999px;padding:1px 7px;vertical-align:1px;white-space:nowrap}
@@ -271,6 +275,7 @@ html[data-lite="1"] body{transition:none}
 <div class="ticker" id="ticker" hidden><span class="ticker-label">TOPICS</span><div class="ticker-view"><div class="ticker-track" id="tickerTrack"></div></div></div>
 <div class="kv" id="kv" hidden><div id="kvTrack"></div><button type="button" class="kv-arrow kv-prev" id="kvPrev" aria-label="前のスライド">‹</button><button type="button" class="kv-arrow kv-next" id="kvNext" aria-label="次のスライド">›</button><div class="kv-ui"><div class="kv-dots" id="kvDots"></div><div class="kv-count" id="kvCount"></div></div></div>
 <div class="gtint" id="gtint"><span class="gtint-label">グループカラー</span><div class="ychips"><button type="button" class="ychip on" data-g="">すべて</button><button type="button" class="ychip" data-g="nogi">乃木坂46</button><button type="button" class="ychip" data-g="sakura">櫻坂46</button><button type="button" class="ychip" data-g="hinata">日向坂46</button></div></div>
+<div class="cd-strip" id="cdStrip" hidden></div>
 <div class="card first-step rv"><h3>初めての方へ</h3><p>何から見るか迷ったら、まずはこの3つから。</p><div class="fs-btns"><a class="btn" href="games/">クイズで遊ぶ</a><a class="btn sub" href="members/">メンバーを見る</a><a class="btn sub" href="blog/">ブログを読む</a></div></div>
 <div class="hero"><p class="hero-kicker">NOGIZAKA46 · SAKURAZAKA46 · HINATAZAKA46</p><h1>あの日の<span class="grad">坂道</span>を、<br>もう一度探そう。</h1>
 <p class="tagline">調べる・作る・遊ぶ、坂道ファンのための場所。</p>
@@ -321,8 +326,9 @@ html[data-lite="1"] body{transition:none}
 <div id="todaySection"></div>
 <div class="site-updates-mini">
 <div class="sec-head rv"><span class="sec-en">UPDATES</span><h2 class="sec-ja">サイトの更新</h2></div>
-<p class="sec-lead">サカミチアの更新履歴です。</p>
+<p class="sec-lead">サカミチアの更新履歴です。ブログ・お知らせ・スケジュールは、15分ごとに公式サイトを確認して取り込んでいます（深夜2時〜9時は1時間ごと）。</p>
 <div class="updates"><ul>
+<li><span class="u-date">1/1</span><span>デザインと動きを大きく作り直しました。グループカラーの全ページ対応、ペンライトの全画面表示、予定のカレンダー追加、推しのハイライトなど</span></li>
 <li><span class="u-date">12/30</span><span>「<a href="links/">公式リンク集</a>」を公開しました</span></li>
 <li><span class="u-date">11/26</span><span>新機能「<a href="my-lives/">参戦記録</a>」「<a href="my-nine/">私を構成する9人・9曲</a>」「<a href="penlight/">サイリウムカラー</a>」「<a href="tenure/">在籍日数ランキング</a>」「<a href="formation-history/">フォーメーションの変遷</a>」と、新ゲーム「<a href="games/penlight-quiz/">サイリウムクイズ</a>」を追加しました</span></li>
 <li><span class="u-date">11/4</span><span>新ゲーム「<a href="games/anagram/">アナグラム</a>」を公開しました</span></li>
