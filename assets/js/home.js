@@ -237,12 +237,14 @@ function renderSchedule(){
   if(!items.length) return;
   const now = new Date();
   const tstr = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+  const favs = new Set(loadFavNames());
   list.innerHTML = items.map(it =>
-    `<div class="sch-row" style="border-left-color:${GCOL[it.g] || "#8a8296"}">`
+    `<div class="sch-row${(it.members || []).some(n => favs.has(n)) ? " oshi" : ""}" style="border-left-color:${GCOL[it.g] || "#8a8296"}">`
     + `<span class="sch-time">${esc(it.time || "終日")}</span>`
     + `<span class="sch-main"><a href="${esc(it.url)}" target="_blank" rel="noopener"><span class="sch-title">${esc(it.title)}</span></a>`
     + (it.members && it.members.length ? `<span class="sch-mem">　${it.members.map(esc).join("・")}</span>` : "")
     + `</span><span class="sch-kind">${esc(it.kind || "")}</span>`
+    + ((it.members || []).some(n => favs.has(n)) ? `<span class="oshi-badge">推し</span>` : "")
     + `<a class="sch-cal" href="${schedCalURL(it, tstr)}" target="_blank" rel="noopener">カレンダーに追加</a></div>`).join("");
   const chk = document.getElementById("schedChecked");
   const ca = (DB.sched || {}).checked_at || (DB.sched || {}).updated || "";
@@ -311,12 +313,13 @@ function renderDisco(){
 function renderBlogRail(){
   const rail = document.getElementById("blogRail");
   if(!rail) return;
+  const favs = new Set(loadFavNames());
   const items = (DB.blogs || []).filter(b => b.thumb).slice(0, 10);
   rail.innerHTML = items.map(b =>
     `<a class="bl-card" href="blog/?open=${encodeURIComponent(b.id)}">`
     + `<img loading="lazy" src="${esc(b.thumb)}" alt="" onerror="this.style.display='none'">`
     + `<div class="bl-t">${esc(b.title)}</div>`
-    + `<div class="bl-d">${esc(b.member)} ・ ${p9fmt(b.date)}</div></a>`).join("");
+    + `<div class="bl-d">${esc(b.member)}${favs.has(b.member) ? ` <span class="oshi-badge">推し</span>` : ""} ・ ${p9fmt(b.date)}</div></a>`).join("");
 }
 function renderMv(){
   const rail = document.getElementById("mvRail");
