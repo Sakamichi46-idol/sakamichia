@@ -11,11 +11,28 @@ function plDots(entry) {
 function plRow(m) {
   const photo = plPhoto(m.name);
   const entry = PL.members[m.name];
-  return `<a class="bd-row" href="../members/?member=${encodeURIComponent(m.name)}">
+  return `<div class="pl-rowwrap"><a class="bd-row" href="../members/?member=${encodeURIComponent(m.name)}">
     ${photo ? `<img class="bd-thumb" src="${esc(photo)}" alt="" loading="lazy">` : `<span class="bd-thumb bd-nophoto"></span>`}
     <span class="bd-main"><span class="bd-name">${esc(m.name)}</span>
     <span class="bd-sub">${groupChip(m.group)}${m.gen ? `<span class="tag">${esc(m.gen)}期</span>` : ""}${m.graduated ? `<span class="tag">卒業</span>` : ""}</span></span>
-    ${plDots(entry)}</a>`;
+    ${plDots(entry)}</a>${entry ? `<button type="button" class="btn sub pl-fsbtn" data-fs="${esc(m.name)}">全画面</button>` : ""}</div>`;
+}
+let plWakeLock = null;
+function plShowFull(name) {
+  const entry = PL.members[name];
+  if (!entry) return;
+  const box = document.getElementById("plFull");
+  const hexes = entry.c.map(c => PL.colors[c] || "#cccccc");
+  box.innerHTML = hexes.map(h => `<div class="pl-half" style="background:${esc(h)}"></div>`).join("")
+    + `<div class="pl-meta"><b>${esc(name)}</b><span>${esc(entry.c.join(" × "))} ／ タップで閉じる</span></div>`;
+  box.classList.add("open");
+  try { if (document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(() => {}); } catch (e) {}
+  try { if (navigator.wakeLock) navigator.wakeLock.request("screen").then(w => { plWakeLock = w; }).catch(() => {}); } catch (e) {}
+}
+function plHideFull() {
+  document.getElementById("plFull").classList.remove("open");
+  try { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); } catch (e) {}
+  try { if (plWakeLock) { plWakeLock.release(); plWakeLock = null; } } catch (e) {}
 }
 function render() {
   const activeOnly = document.getElementById("plActiveOnly").checked;
@@ -65,3 +82,10 @@ async function init() {
   render();
 }
 init();
+
+document.getElementById("plBody").addEventListener("click", e => {
+  const b = e.target.closest(".pl-fsbtn");
+  if (b) plShowFull(b.dataset.fs);
+});
+document.getElementById("plFull").addEventListener("click", plHideFull);
+document.addEventListener("keydown", e => { if (e.key === "Escape") plHideFull(); });
