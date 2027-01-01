@@ -1,205 +1,7 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "days": {
-  "2026-12-30": [
-   {
-    "g": "乃木坂46",
-    "kind": "テレビ",
-    "time": "10:20〜10:40",
-    "title": "NHK Eテレ「NHK高校講座 日本史探究」冬季講座",
-    "members": [
-     "秋元真夏"
-    ],
-    "url": "https://www.akimotomanatsu-fc.jp/schedules/98c5ba33-f935-4a2f-bb29-8cfd67671b03",
-    "solo": true
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "テレビ",
-    "time": "14:30〜15:45",
-    "title": "TBSテレビ「年末ジャポン」",
-    "members": [
-     "梅澤美波"
-    ],
-    "url": "https://minamiumezawa.jp/s/m20/media/detail/4787?ima=0408&year=2026&mont=12&day=30",
-    "solo": true
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "テレビ",
-    "time": "21:50〜22:50",
-    "title": "NHK総合・NHK ONE「弾丸旅行でＳＨＯＷＴＩＭＥ！大リーグ超満喫」",
-    "members": [
-     "黒見明香"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107923"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "ラジオ",
-    "time": "24:00〜24:27",
-    "title": "BAYFM「乃木坂46 小川彩のbaby baby maybe」",
-    "members": [
-     "小川彩"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/106548"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "ラジオ",
-    "time": "25:00〜27:00",
-    "title": "ニッポン放送「乃木坂46のオールナイトニッポン」",
-    "members": [
-     "井上和"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107773"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "mobile",
-    "time": "",
-    "title": "のぎ動画「のぎ動画リポーター・一ノ瀬美空のドーナツ大感謝祭」",
-    "members": [],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107930"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "",
-    "time": "",
-    "title": "『阪口珠美の「たまみのとなりの席」』ゲスト出演",
-    "members": [
-     "中村麗乃"
-    ],
-    "url": "https://nakamurareno.officialfc.jp/schedules/4cb8c986-b0d0-43bf-8dd1-c7027e6ba350",
-    "solo": true
-   },
-   {
-    "g": "櫻坂46",
-    "kind": "テレビ",
-    "time": "17:30～",
-    "title": "TBS「第68回 輝く！日本レコード大賞」",
-    "members": [
-     "櫻坂46"
-    ],
-    "url": "https://sakurazaka46.com/s/s46/media/list"
-   },
-   {
-    "g": "日向坂46",
-    "kind": "ラジオ",
-    "time": "8:30〜11:00",
-    "title": "TBSラジオ「パンサー向井の#ふらっと」",
-    "members": [
-     "丹生明里"
-    ],
-    "url": "https://akarinibu.com/s/an/media/detail/12555?ima=0413&year=2026&mont=12&day=30",
-    "solo": true
-   },
-   {
-    "g": "日向坂46",
-    "kind": "テレビ",
-    "time": "12:04〜12:34",
-    "title": "再放送 IBC岩手放送「ラーメンを食べる。」",
-    "members": [
-     "丹生明里"
-    ],
-    "url": "https://akarinibu.com/s/an/media/detail/12556?ima=0413&year=2026&mont=12&day=30",
-    "solo": true
-   },
-   {
-    "g": "日向坂46",
-    "kind": "テレビ",
-    "time": "13:00〜14:00",
-    "title": "テレビ朝日「劇変スクープ どうしてこうなった!?」",
-    "members": [
-     "松田好花"
-    ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12552?ima=0331&year=2026&mont=12&day=30",
-    "solo": true
-   }
-  ],
   "2026-12-31": [
-   {
-    "g": "乃木坂46",
-    "kind": "WEB",
-    "time": "13:00〜",
-    "title": "「RUNWAY+ by GirlsAward」",
-    "members": [
-     "金川紗耶",
-     "弓木奈於"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107931"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "テレビ",
-    "time": "19:20〜23:45",
-    "title": "NHK総合「第77回NHK紅白歌合戦」",
-    "members": [],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107718"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "ラジオ",
-    "time": "22:00〜22:53",
-    "title": "TOKYO FM「SCHOOL OF LOCK!（ARTIST LOCKS!「乃木坂LOCKS!」）」",
-    "members": [
-     "賀喜遥香"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107929"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "テレビ",
-    "time": "23:45〜05:00",
-    "title": "TBS系「CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027」",
-    "members": [],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107891"
-   },
-   {
-    "g": "乃木坂46",
-    "kind": "mobile",
-    "time": "",
-    "title": "のぎ動画「乃木坂あそぶだけ #88 “こたつであそぼう！2026”」",
-    "members": [
-     "遠藤さくら",
-     "賀喜遥香"
-    ],
-    "url": "https://www.nogizaka46.com/s/n46/media/detail/107933"
-   },
-   {
-    "g": "櫻坂46",
-    "kind": "テレビ",
-    "time": "5:20～",
-    "title": "TBS「THE TIME,」",
-    "members": [
-     "松田里奈"
-    ],
-    "url": "https://sakurazaka46.com/s/s46/media/list"
-   },
-   {
-    "g": "櫻坂46",
-    "kind": "テレビ",
-    "time": "23:45～",
-    "title": "TBS系「CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027」",
-    "members": [
-     "櫻坂46"
-    ],
-    "url": "https://sakurazaka46.com/s/s46/media/list"
-   },
-   {
-    "g": "櫻坂46",
-    "kind": "テレビ",
-    "time": "25:56～",
-    "title": "テレビ朝日「サクラミーツ」",
-    "members": [
-     "大沼晶保",
-     "増本綺良",
-     "小島凪紗",
-     "谷口愛季",
-     "中嶋優月"
-    ],
-    "url": "https://sakurazaka46.com/s/s46/media/list"
-   },
    {
     "g": "櫻坂46",
     "kind": "",
@@ -221,24 +23,6 @@
     ],
     "url": "https://akarinibu.com/s/an/media/detail/12557?ima=0413&year=2026&mont=12&day=31",
     "solo": true
-   },
-   {
-    "g": "日向坂46",
-    "kind": "テレビ",
-    "time": "23:45～",
-    "title": "TBS「CDTVライブ！ライブ！年越しカウントダウンFes.２０２６→２０２７」",
-    "members": [],
-    "url": "https://www.hinatazaka46.com/s/official/media/detail/12517"
-   },
-   {
-    "g": "日向坂46",
-    "kind": "誕生日",
-    "time": "",
-    "title": "宮地 すみれの誕生日",
-    "members": [
-     "宮地すみれ"
-    ],
-    "url": "https://www.hinatazaka46.com/s/official/media/detail/7045"
    }
   ],
   "2027-01-01": [
@@ -291,7 +75,7 @@
     "members": [
      "西野七瀬"
     ],
-    "url": "https://nishinonanase.com/s/m04/media/detail/4747?ima=0339&year=2027&mont=01&day=01",
+    "url": "https://nishinonanase.com/s/m04/media/detail/4747?ima=0500&year=2027&mont=01&day=01",
     "solo": true
    },
    {
@@ -339,7 +123,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12549?ima=0332&year=2027&mont=01&day=01",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12549?ima=0455&year=2027&mont=01&day=01",
     "solo": true
    },
    {
@@ -393,7 +177,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12544?ima=0332&year=2027&mont=01&day=01",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12544?ima=0455&year=2027&mont=01&day=01",
     "solo": true
    },
    {
@@ -434,7 +218,7 @@
     "members": [
      "齋藤飛鳥"
     ],
-    "url": "https://asukasaito.jp/s/m15/media/detail/4775?ima=0344&year=2027&mont=01&day=02",
+    "url": "https://asukasaito.jp/s/m15/media/detail/4775?ima=0507&year=2027&mont=01&day=02",
     "solo": true
    },
    {
@@ -445,7 +229,7 @@
     "members": [
      "西野七瀬"
     ],
-    "url": "https://nishinonanase.com/s/m04/media/detail/4748?ima=0339&year=2027&mont=01&day=02",
+    "url": "https://nishinonanase.com/s/m04/media/detail/4748?ima=0500&year=2027&mont=01&day=02",
     "solo": true
    },
    {
@@ -456,7 +240,7 @@
     "members": [
      "梅澤美波"
     ],
-    "url": "https://minamiumezawa.jp/s/m20/media/detail/4788?ima=0409&year=2027&mont=01&day=02",
+    "url": "https://minamiumezawa.jp/s/m20/media/detail/4788?ima=0533&year=2027&mont=01&day=02",
     "solo": true
    },
    {
@@ -515,7 +299,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0414&year=2027&mont=01&day=02",
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0538&year=2027&mont=01&day=02",
     "solo": true
    }
   ],
@@ -539,7 +323,7 @@
     "members": [
      "西野七瀬"
     ],
-    "url": "https://nishinonanase.com/s/m04/media/detail/4749?ima=0339&year=2027&mont=01&day=03",
+    "url": "https://nishinonanase.com/s/m04/media/detail/4749?ima=0500&year=2027&mont=01&day=03",
     "solo": true
    },
    {
@@ -802,7 +586,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0332&year=2027&mont=01&day=05",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0455&year=2027&mont=01&day=05",
     "solo": true
    }
   ],
@@ -867,7 +651,7 @@
     "members": [
      "与田祐希"
     ],
-    "url": "https://yuukiyoda.com/s/m18/media/detail/4790?ima=0400&year=2027&mont=01&day=06",
+    "url": "https://yuukiyoda.com/s/m18/media/detail/4790?ima=0523&year=2027&mont=01&day=06",
     "solo": true
    },
    {
@@ -1130,7 +914,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0414&year=2027&mont=01&day=09",
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0538&year=2027&mont=01&day=09",
     "solo": true
    }
   ],
@@ -1288,7 +1072,9 @@
     "kind": "ラジオ",
     "time": "24:00～",
     "title": "bayfm「清水理央のCheer up！」",
-    "members": [],
+    "members": [
+     "清水理央"
+    ],
     "url": "https://www.hinatazaka46.com/s/official/media/detail/10858"
    }
   ],
@@ -1353,7 +1139,7 @@
     "members": [
      "齋藤飛鳥"
     ],
-    "url": "https://asukasaito.jp/s/m15/media/detail/4789?ima=0344&year=2027&mont=01&day=12",
+    "url": "https://asukasaito.jp/s/m15/media/detail/4789?ima=0507&year=2027&mont=01&day=12",
     "solo": true
    },
    {
@@ -1394,7 +1180,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0332&year=2027&mont=01&day=12",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0455&year=2027&mont=01&day=12",
     "solo": true
    }
   ],
@@ -1627,7 +1413,7 @@
     "members": [
      "西野七瀬"
     ],
-    "url": "https://nishinonanase.com/s/m04/media/detail/4694?ima=0339&year=2027&mont=01&day=15",
+    "url": "https://nishinonanase.com/s/m04/media/detail/4694?ima=0500&year=2027&mont=01&day=15",
     "solo": true
    },
    {
@@ -1772,7 +1558,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0414&year=2027&mont=01&day=16",
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0538&year=2027&mont=01&day=16",
     "solo": true
    }
   ],
@@ -2033,7 +1819,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0332&year=2027&mont=01&day=19",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0455&year=2027&mont=01&day=19",
     "solo": true
    }
   ],
@@ -2104,7 +1890,7 @@
     "members": [
      "西野七瀬"
     ],
-    "url": "https://nishinonanase.com/s/m04/media/detail/4750?ima=0339&year=2027&mont=01&day=20",
+    "url": "https://nishinonanase.com/s/m04/media/detail/4750?ima=0500&year=2027&mont=01&day=20",
     "solo": true
    },
    {
@@ -2308,7 +2094,7 @@
     "members": [
      "西野七瀬"
     ],
-    "url": "https://nishinonanase.com/s/m04/media/detail/4695?ima=0339&year=2027&mont=01&day=22",
+    "url": "https://nishinonanase.com/s/m04/media/detail/4695?ima=0500&year=2027&mont=01&day=22",
     "solo": true
    },
    {
@@ -2319,7 +2105,7 @@
     "members": [
      "生田絵梨花"
     ],
-    "url": "https://erikaikuta.jp/s/m12/media/detail/4737?ima=0341&year=2027&mont=01&day=22",
+    "url": "https://erikaikuta.jp/s/m12/media/detail/4737?ima=0504&year=2027&mont=01&day=22",
     "solo": true
    },
    {
@@ -2467,7 +2253,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0414&year=2027&mont=01&day=23",
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0538&year=2027&mont=01&day=23",
     "solo": true
    },
    {
@@ -2743,7 +2529,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0332&year=2027&mont=01&day=26",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0455&year=2027&mont=01&day=26",
     "solo": true
    }
   ],
@@ -2824,7 +2610,7 @@
     "members": [
      "河田陽菜"
     ],
-    "url": "https://hinakawata-official.com/s/sf3/media/detail/12473?ima=0417&year=2027&mont=01&day=27",
+    "url": "https://hinakawata-official.com/s/sf3/media/detail/12473?ima=0540&year=2027&mont=01&day=27",
     "solo": true
    }
   ],
@@ -2855,7 +2641,7 @@
     "members": [
      "齋藤飛鳥"
     ],
-    "url": "https://asukasaito.jp/s/m15/media/detail/4742?ima=0344&year=2027&mont=01&day=28",
+    "url": "https://asukasaito.jp/s/m15/media/detail/4742?ima=0507&year=2027&mont=01&day=28",
     "solo": true
    },
    {
@@ -2922,7 +2708,7 @@
     "members": [
      "河田陽菜"
     ],
-    "url": "https://hinakawata-official.com/s/sf3/media/detail/12474?ima=0417&year=2027&mont=01&day=28",
+    "url": "https://hinakawata-official.com/s/sf3/media/detail/12474?ima=0540&year=2027&mont=01&day=28",
     "solo": true
    },
    {
@@ -2941,7 +2727,7 @@
     "members": [
      "松田好花"
     ],
-    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12322?ima=0332&year=2027&mont=01&day=28",
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/12322?ima=0455&year=2027&mont=01&day=28",
     "solo": true
    }
   ],
@@ -3013,7 +2799,7 @@
     "members": [
      "桜井玲香"
     ],
-    "url": "https://reikasakurai.com/s/m08/media/detail/4730?ima=0354&year=2027&mont=01&day=29",
+    "url": "https://reikasakurai.com/s/m08/media/detail/4730?ima=0517&year=2027&mont=01&day=29",
     "solo": true
    },
    {
@@ -3058,7 +2844,7 @@
     "members": [
      "河田陽菜"
     ],
-    "url": "https://hinakawata-official.com/s/sf3/media/detail/12475?ima=0417&year=2027&mont=01&day=29",
+    "url": "https://hinakawata-official.com/s/sf3/media/detail/12475?ima=0540&year=2027&mont=01&day=29",
     "solo": true
    },
    {
@@ -3148,7 +2934,7 @@
     "members": [
      "河田陽菜"
     ],
-    "url": "https://hinakawata-official.com/s/sf3/media/detail/12476?ima=0417&year=2027&mont=01&day=30",
+    "url": "https://hinakawata-official.com/s/sf3/media/detail/12476?ima=0540&year=2027&mont=01&day=30",
     "solo": true
    },
    {
@@ -3159,7 +2945,7 @@
     "members": [
      "丹生明里"
     ],
-    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0414&year=2027&mont=01&day=30",
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0538&year=2027&mont=01&day=30",
     "solo": true
    },
    {
@@ -3264,8 +3050,1861 @@
     "members": [
      "河田陽菜"
     ],
-    "url": "https://hinakawata-official.com/s/sf3/media/detail/12477?ima=0417&year=2027&mont=01&day=31",
+    "url": "https://hinakawata-official.com/s/sf3/media/detail/12477?ima=0540&year=2027&mont=01&day=31",
     "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "18:30～19:00",
+    "title": "文化放送『日向坂46の「ひ」』",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/9892"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "25:20～",
+    "title": "テレビ東京「日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11665"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「日向坂で会いましょう」見逃し配信",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11666"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「まだまだ！日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11806"
+   }
+  ],
+  "2027-02-01": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "22:00〜25:00",
+    "title": "文化放送「レコメン！」",
+    "members": [
+     "長嶋凛桜"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107943"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "テレビ",
+    "time": "25:29〜25:59",
+    "title": "日本テレビ「乃木坂スター誕生！SIX」",
+    "members": [
+     "6期生"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107941"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "WEB連載",
+    "time": "18:00～",
+    "title": "「日向坂46平岡海月のあま〜い漂流記　お菓子い散文連載」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11510"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "bayfm「清水理央のCheer up！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10858"
+   }
+  ],
+  "2027-02-02": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "21:00〜23:00",
+    "title": "FM FUJI「フニャフニャ伝説」",
+    "members": [
+     "愛宕心響"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107945"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "23:00〜23:27",
+    "title": "BAYFM「乃木坂46 柴田柚菜のDreaming time」",
+    "members": [
+     "柴田柚菜"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/105431"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "テレビ",
+    "time": "24:00〜24:30",
+    "title": "TOKYO MX「小峠英二のなんて美だ！」",
+    "members": [
+     "池田瑛紗"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/105027"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "岩本蓮加 誕生日",
+    "members": [
+     "岩本蓮加"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/artist/36750"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "27:00〜28:30",
+    "title": "ニッポン放送「松田好花のオールナイトニッポン0」",
+    "members": [
+     "松田好花"
+    ],
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0456&year=2027&mont=02&day=02",
+    "solo": true
+   }
+  ],
+  "2027-02-03": [
+   {
+    "g": "乃木坂46",
+    "kind": "WEB",
+    "time": "19:00〜21:00",
+    "title": "SHOWROOM「猫舌SHOWROOM」",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107117"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "24:00〜24:27",
+    "title": "BAYFM「乃木坂46 小川彩のbaby baby maybe」",
+    "members": [
+     "小川彩"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106548"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "25:00〜27:00",
+    "title": "ニッポン放送「乃木坂46のオールナイトニッポン」",
+    "members": [
+     "井上和"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107946"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "弓木奈於 誕生日",
+    "members": [
+     "弓木奈於"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/artist/55387"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107727"
+   }
+  ],
+  "2027-02-04": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "22:00〜23:55",
+    "title": "TOKYO FM「SCHOOL OF LOCK!（ARTIST LOCKS!「乃木坂LOCKS!」）」",
+    "members": [
+     "賀喜遥香"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107947"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "5:20～",
+    "title": "TBS「THE TIME,」",
+    "members": [
+     "松田里奈"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "25:56～",
+    "title": "テレビ朝日「サクラミーツ」",
+    "members": [
+     "大沼晶保",
+     "増本綺良",
+     "小島凪紗",
+     "谷口愛季",
+     "中嶋優月"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "ニッポン放送「日向坂46・正源司陽子のオールナイトニッポンX(クロス)」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12548"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「日経エンタテインメント！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11830"
+   }
+  ],
+  "2027-02-05": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "17:45〜22:00",
+    "title": "AIR-G' FM北海道「IMAREAL（乃木坂46 金川紗耶のイマレコ！）」",
+    "members": [
+     "金川紗耶"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107949"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "20:00〜20:56",
+    "title": "FM FUJI「～DJ KOO PRESENTS～ BEAT GOES ON」",
+    "members": [
+     "鈴木佑捺"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106410"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "20:00〜22:00",
+    "title": "J-WAVE「SYNCREATE（THE REVERSE）」",
+    "members": [
+     "池田瑛紗"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106841"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "20:30〜20:55",
+    "title": "TOKYO FM「ベルク presents 乃木坂46の乃木坂に相談だ！」",
+    "members": [
+     "田村真佑",
+     "一ノ瀬美空"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106963"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "21:00〜23:00",
+    "title": "FM FUJI「沈黙の金曜日」",
+    "members": [
+     "弓木奈於"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107948"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107728"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "11:30～",
+    "title": "TOKYO FM「ローソン presents 日向坂46のほっとひといき！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11521"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "22:30～",
+    "title": "J-WAVE「LOGISTEED RADIONOMICS」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11487"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "J-WAVE「SONY SONPO QUEST FOR THE FUTURE」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10111"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/5192"
+   }
+  ],
+  "2027-02-06": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "11:30〜12:00",
+    "title": "TOKAI RADIO「乃木坂46　岡本姫奈のおかひな時間」",
+    "members": [
+     "岡本姫奈"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107022"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107728"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "22:00～",
+    "title": "TBSラジオ「TALK ABOUT」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "松本 和子の誕生日",
+    "members": [
+     "松本和子"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "8:30～",
+    "title": "エフエム山陰「日向坂46 平尾帆夏のひら砲らじお」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10118"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "19:00〜19:30",
+    "title": "TBSラジオ「丹生明里 HAPPY CARAVAN」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0539&year=2027&mont=02&day=06",
+    "solo": true
+   }
+  ],
+  "2027-02-07": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "18:00〜18:30",
+    "title": "文化放送「乃木坂46の「の」」",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107515"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "20:05〜22:55",
+    "title": "NHK AM「らじらー！サンデー」",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106124"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "テレビ",
+    "time": "24:15〜24:45",
+    "title": "テレビ東京系「乃木坂工事中」",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107913"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "「ミュージカル『JUMP』〜ヨルがオちてくるそのマエに〜」五百城 茉央",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107728"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "19:00～",
+    "title": "文化放送「櫻坂46の『さ』」",
+    "members": [
+     "的野美青"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "23:00～23:30",
+    "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+    "members": [
+     "小島凪紗"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "24:50～",
+    "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「ちょこさく」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "18:30～19:00",
+    "title": "文化放送『日向坂46の「ひ」』",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/9892"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "25:20～",
+    "title": "テレビ東京「日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11665"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「日向坂で会いましょう」見逃し配信",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11666"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「まだまだ！日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11806"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "渡辺 莉奈の誕生日",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/7047"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ミート＆グリート",
+    "time": "",
+    "title": "19thシングル『アーカイブ』発売記念 forTUNE meets オンラインミート＆グリート（個別トーク会）",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12406"
+   }
+  ],
+  "2027-02-08": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "22:00〜25:00",
+    "title": "文化放送「レコメン！」",
+    "members": [
+     "矢田萌華"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107944"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "テレビ",
+    "time": "25:29〜25:59",
+    "title": "日本テレビ「乃木坂スター誕生！SIX」",
+    "members": [
+     "6期生"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107941"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "bayfm「清水理央のCheer up！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10858"
+   }
+  ],
+  "2027-02-09": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "21:00〜23:00",
+    "title": "FM FUJI「フニャフニャ伝説」",
+    "members": [
+     "愛宕心響"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107945"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "23:00〜23:27",
+    "title": "BAYFM「乃木坂46 柴田柚菜のDreaming time」",
+    "members": [
+     "柴田柚菜"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/105431"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "テレビ",
+    "time": "24:00〜24:30",
+    "title": "TOKYO MX「小峠英二のなんて美だ！」",
+    "members": [
+     "池田瑛紗"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/105027"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "27:00〜28:30",
+    "title": "ニッポン放送「松田好花のオールナイトニッポン0」",
+    "members": [
+     "松田好花"
+    ],
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0456&year=2027&mont=02&day=09",
+    "solo": true
+   }
+  ],
+  "2027-02-10": [
+   {
+    "g": "乃木坂46",
+    "kind": "WEB",
+    "time": "19:00〜21:00",
+    "title": "SHOWROOM「猫舌SHOWROOM」",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107117"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "24:00〜24:27",
+    "title": "BAYFM「乃木坂46 小川彩のbaby baby maybe」",
+    "members": [
+     "小川彩"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106548"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "25:00〜27:00",
+    "title": "ニッポン放送「乃木坂46のオールナイトニッポン」",
+    "members": [
+     "井上和"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107946"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "書籍",
+    "time": "",
+    "title": "「ar」",
+    "members": [
+     "一ノ瀬美空"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107937"
+   }
+  ],
+  "2027-02-11": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "22:00〜23:55",
+    "title": "TOKYO FM「SCHOOL OF LOCK!（ARTIST LOCKS!「乃木坂LOCKS!」）」",
+    "members": [
+     "賀喜遥香"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107947"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "5:20～",
+    "title": "TBS「THE TIME,」",
+    "members": [
+     "松田里奈"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "25:56～",
+    "title": "テレビ朝日「サクラミーツ」",
+    "members": [
+     "大沼晶保",
+     "増本綺良",
+     "小島凪紗",
+     "谷口愛季",
+     "中嶋優月"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "ニッポン放送「日向坂46・正源司陽子のオールナイトニッポンX(クロス)」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12548"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "映画",
+    "time": "",
+    "title": "映画「リバイアサン」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12340"
+   }
+  ],
+  "2027-02-12": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "20:00〜20:56",
+    "title": "FM FUJI「～DJ KOO PRESENTS～ BEAT GOES ON」",
+    "members": [
+     "鈴木佑捺"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106410"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "20:00〜22:00",
+    "title": "J-WAVE「SYNCREATE（THE REVERSE）」",
+    "members": [
+     "池田瑛紗"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106841"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "20:30〜20:55",
+    "title": "TOKYO FM「ベルク presents 乃木坂46の乃木坂に相談だ！」",
+    "members": [
+     "田村真佑",
+     "一ノ瀬美空"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106963"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "21:00〜23:00",
+    "title": "FM FUJI「沈黙の金曜日」",
+    "members": [
+     "弓木奈於"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107948"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "11:30～",
+    "title": "TOKYO FM「ローソン presents 日向坂46のほっとひといき！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11521"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "22:30～",
+    "title": "J-WAVE「LOGISTEED RADIONOMICS」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11487"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "J-WAVE「SONY SONPO QUEST FOR THE FUTURE」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10111"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/5192"
+   }
+  ],
+  "2027-02-13": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "11:30〜12:00",
+    "title": "TOKAI RADIO「乃木坂46　岡本姫奈のおかひな時間」",
+    "members": [
+     "岡本姫奈"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107022"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "ミュージカル「キングアーサー」",
+    "members": [
+     "桜井玲香"
+    ],
+    "url": "https://reikasakurai.com/s/m08/media/detail/4668?ima=0518&year=2027&mont=02&day=13",
+    "solo": true
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "22:00～",
+    "title": "TBSラジオ「TALK ABOUT」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "8:30～",
+    "title": "エフエム山陰「日向坂46 平尾帆夏のひら砲らじお」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10118"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "19:00〜19:30",
+    "title": "TBSラジオ「丹生明里 HAPPY CARAVAN」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0539&year=2027&mont=02&day=13",
+    "solo": true
+   }
+  ],
+  "2027-02-14": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "18:00〜18:30",
+    "title": "文化放送「乃木坂46の「の」」",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107515"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "20:05〜22:55",
+    "title": "NHK AM「らじらー！サンデー」",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106124"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "テレビ",
+    "time": "24:15〜24:45",
+    "title": "テレビ東京系「乃木坂工事中」",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107913"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "海邉朱莉 誕生日",
+    "members": [
+     "海邉朱莉"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/artist/63104"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "19:00～",
+    "title": "文化放送「櫻坂46の『さ』」",
+    "members": [
+     "的野美青"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "23:00～23:30",
+    "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+    "members": [
+     "小島凪紗"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "24:50～",
+    "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「ちょこさく」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "18:30～19:00",
+    "title": "文化放送『日向坂46の「ひ」』",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/9892"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "25:20～",
+    "title": "テレビ東京「日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11665"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「日向坂で会いましょう」見逃し配信",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11666"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「まだまだ！日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11806"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "正源司 陽子の誕生日",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/7040"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ミート＆グリート",
+    "time": "",
+    "title": "19thシングル『アーカイブ』発売記念 forTUNE meets オンラインミート＆グリート（個別トーク会）",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12406"
+   }
+  ],
+  "2027-02-15": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "22:00〜25:00",
+    "title": "文化放送「レコメン！」",
+    "members": [
+     "長嶋凛桜"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107943"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "テレビ",
+    "time": "25:29〜25:59",
+    "title": "日本テレビ「乃木坂スター誕生！SIX」",
+    "members": [
+     "6期生"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107941"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "村山 美羽の誕生日",
+    "members": [
+     "村山美羽"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "bayfm「清水理央のCheer up！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10858"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「コマーシャル・フォト」連載",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12369"
+   }
+  ],
+  "2027-02-16": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "21:00〜23:00",
+    "title": "FM FUJI「フニャフニャ伝説」",
+    "members": [
+     "愛宕心響"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107945"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "23:00〜23:27",
+    "title": "BAYFM「乃木坂46 柴田柚菜のDreaming time」",
+    "members": [
+     "柴田柚菜"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/105431"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "テレビ",
+    "time": "24:00〜24:30",
+    "title": "TOKYO MX「小峠英二のなんて美だ！」",
+    "members": [
+     "池田瑛紗"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/105027"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "27:00〜28:30",
+    "title": "ニッポン放送「松田好花のオールナイトニッポン0」",
+    "members": [
+     "松田好花"
+    ],
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0456&year=2027&mont=02&day=16",
+    "solo": true
+   }
+  ],
+  "2027-02-17": [
+   {
+    "g": "乃木坂46",
+    "kind": "WEB",
+    "time": "19:00〜21:00",
+    "title": "SHOWROOM「猫舌SHOWROOM」",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107117"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "24:00〜24:27",
+    "title": "BAYFM「乃木坂46 小川彩のbaby baby maybe」",
+    "members": [
+     "小川彩"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106548"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "25:00〜27:00",
+    "title": "ニッポン放送「乃木坂46のオールナイトニッポン」",
+    "members": [
+     "井上和"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107946"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "井上和 誕生日",
+    "members": [
+     "井上和"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/artist/55389"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "中嶋 優月の誕生日",
+    "members": [
+     "中嶋優月"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   }
+  ],
+  "2027-02-18": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "22:00〜23:55",
+    "title": "TOKYO FM「SCHOOL OF LOCK!（ARTIST LOCKS!「乃木坂LOCKS!」）」",
+    "members": [
+     "賀喜遥香"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107947"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "5:20～",
+    "title": "TBS「THE TIME,」",
+    "members": [
+     "松田里奈"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "25:56～",
+    "title": "テレビ朝日「サクラミーツ」",
+    "members": [
+     "大沼晶保",
+     "増本綺良",
+     "小島凪紗",
+     "谷口愛季",
+     "中嶋優月"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "ニッポン放送「日向坂46・正源司陽子のオールナイトニッポンX(クロス)」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12548"
+   }
+  ],
+  "2027-02-19": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "17:45〜22:00",
+    "title": "AIR-G' FM北海道「IMAREAL（乃木坂46 金川紗耶のイマレコ！）」",
+    "members": [
+     "金川紗耶"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107949"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "20:00〜20:56",
+    "title": "FM FUJI「～DJ KOO PRESENTS～ BEAT GOES ON」",
+    "members": [
+     "鈴木佑捺"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106410"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "20:00〜22:00",
+    "title": "J-WAVE「SYNCREATE（THE REVERSE）」",
+    "members": [
+     "池田瑛紗"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106841"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "20:30〜20:55",
+    "title": "TOKYO FM「ベルク presents 乃木坂46の乃木坂に相談だ！」",
+    "members": [
+     "田村真佑",
+     "一ノ瀬美空"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106963"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "21:00〜23:00",
+    "title": "FM FUJI「沈黙の金曜日」",
+    "members": [
+     "弓木奈於"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107948"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "11:30～",
+    "title": "TOKYO FM「ローソン presents 日向坂46のほっとひといき！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11521"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "22:30～",
+    "title": "J-WAVE「LOGISTEED RADIONOMICS」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11487"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "J-WAVE「SONY SONPO QUEST FOR THE FUTURE」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10111"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/5192"
+   }
+  ],
+  "2027-02-20": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "11:30〜12:00",
+    "title": "TOKAI RADIO「乃木坂46　岡本姫奈のおかひな時間」",
+    "members": [
+     "岡本姫奈"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107022"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "ミュージカル「キングアーサー」",
+    "members": [
+     "桜井玲香"
+    ],
+    "url": "https://reikasakurai.com/s/m08/media/detail/4668?ima=0518&year=2027&mont=02&day=20",
+    "solo": true
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "22:00～",
+    "title": "TBSラジオ「TALK ABOUT」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "8:30～",
+    "title": "エフエム山陰「日向坂46 平尾帆夏のひら砲らじお」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10118"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "19:00〜19:30",
+    "title": "TBSラジオ「丹生明里 HAPPY CARAVAN」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0539&year=2027&mont=02&day=20",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "竹内 希来里の誕生日",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/7041"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「non-no」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11915"
+   }
+  ],
+  "2027-02-21": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "18:00〜18:30",
+    "title": "文化放送「乃木坂46の「の」」",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107515"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "20:05〜22:55",
+    "title": "NHK AM「らじらー！サンデー」",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106124"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "テレビ",
+    "time": "24:15〜24:45",
+    "title": "テレビ東京系「乃木坂工事中」",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107913"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "舞台/ミュージカル",
+    "time": "",
+    "title": "ミュージカル「キングアーサー」",
+    "members": [
+     "桜井玲香"
+    ],
+    "url": "https://reikasakurai.com/s/m08/media/detail/4668?ima=0518&year=2027&mont=02&day=21",
+    "solo": true
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "19:00～",
+    "title": "文化放送「櫻坂46の『さ』」",
+    "members": [
+     "的野美青"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "23:00～23:30",
+    "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+    "members": [
+     "小島凪紗"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "24:50～",
+    "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「ちょこさく」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "18:30～19:00",
+    "title": "文化放送『日向坂46の「ひ」』",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/9892"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "テレビ",
+    "time": "25:20～",
+    "title": "テレビ東京「日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11665"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「日向坂で会いましょう」見逃し配信",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11666"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "配信",
+    "time": "25:50～",
+    "title": "Lemino「まだまだ！日向坂で会いましょう」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11806"
+   }
+  ],
+  "2027-02-22": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "22:00〜25:00",
+    "title": "文化放送「レコメン！」",
+    "members": [
+     "矢田萌華"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107944"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "テレビ",
+    "time": "25:29〜25:59",
+    "title": "日本テレビ「乃木坂スター誕生！SIX」",
+    "members": [
+     "6期生"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107941"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "bayfm「清水理央のCheer up！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10858"
+   }
+  ],
+  "2027-02-23": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "21:00〜23:00",
+    "title": "FM FUJI「フニャフニャ伝説」",
+    "members": [
+     "愛宕心響"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107945"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "23:00〜23:27",
+    "title": "BAYFM「乃木坂46 柴田柚菜のDreaming time」",
+    "members": [
+     "柴田柚菜"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/105431"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "テレビ",
+    "time": "24:00〜24:30",
+    "title": "TOKYO MX「小峠英二のなんて美だ！」",
+    "members": [
+     "池田瑛紗"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/105027"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "27:00〜28:30",
+    "title": "ニッポン放送「松田好花のオールナイトニッポン0」",
+    "members": [
+     "松田好花"
+    ],
+    "url": "https://konokamatsuda-official.com/s/sf2/media/detail/11402?ima=0456&year=2027&mont=02&day=23",
+    "solo": true
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「CanCam」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12003"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "誕生日",
+    "time": "",
+    "title": "森本 茉莉の誕生日",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/3289"
+   }
+  ],
+  "2027-02-24": [
+   {
+    "g": "乃木坂46",
+    "kind": "WEB",
+    "time": "19:00〜21:00",
+    "title": "SHOWROOM「猫舌SHOWROOM」",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107117"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "24:00〜24:27",
+    "title": "BAYFM「乃木坂46 小川彩のbaby baby maybe」",
+    "members": [
+     "小川彩"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106548"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "25:00〜27:00",
+    "title": "ニッポン放送「乃木坂46のオールナイトニッポン」",
+    "members": [
+     "井上和"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107946"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "その他",
+    "time": "",
+    "title": "舞台『テンペスト』THEATER MILANO-Za（東京）公演",
+    "members": [
+     "山下美月"
+    ],
+    "url": "https://mizukiyamashita.com/s/m16/media/detail/4645?ima=0510&year=2027&mont=02&day=24",
+    "solo": true
+   }
+  ],
+  "2027-02-25": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "22:00〜23:55",
+    "title": "TOKYO FM「SCHOOL OF LOCK!（ARTIST LOCKS!「乃木坂LOCKS!」）」",
+    "members": [
+     "賀喜遥香"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107947"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "その他",
+    "time": "",
+    "title": "舞台『テンペスト』THEATER MILANO-Za（東京）公演",
+    "members": [
+     "山下美月"
+    ],
+    "url": "https://mizukiyamashita.com/s/m16/media/detail/4646?ima=0510&year=2027&mont=02&day=25",
+    "solo": true
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "5:20～",
+    "title": "TBS「THE TIME,」",
+    "members": [
+     "松田里奈"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "25:56～",
+    "title": "テレビ朝日「サクラミーツ」",
+    "members": [
+     "大沼晶保",
+     "増本綺良",
+     "小島凪紗",
+     "谷口愛季",
+     "中嶋優月"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "ニッポン放送「日向坂46・正源司陽子のオールナイトニッポンX(クロス)」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/12548"
+   }
+  ],
+  "2027-02-26": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "20:00〜20:56",
+    "title": "FM FUJI「～DJ KOO PRESENTS～ BEAT GOES ON」",
+    "members": [
+     "鈴木佑捺"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106410"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "20:00〜22:00",
+    "title": "J-WAVE「SYNCREATE（THE REVERSE）」",
+    "members": [
+     "池田瑛紗"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106841"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "20:30〜20:55",
+    "title": "TOKYO FM「ベルク presents 乃木坂46の乃木坂に相談だ！」",
+    "members": [
+     "田村真佑",
+     "一ノ瀬美空"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106963"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "21:00〜23:00",
+    "title": "FM FUJI「沈黙の金曜日」",
+    "members": [
+     "弓木奈於"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107948"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ファンクラブ",
+    "time": "",
+    "title": "櫻坂46ファンクラブ「さくみみ」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "11:30～",
+    "title": "TOKYO FM「ローソン presents 日向坂46のほっとひといき！」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11521"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "22:30～",
+    "title": "J-WAVE「LOGISTEED RADIONOMICS」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/11487"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "24:00～",
+    "title": "J-WAVE「SONY SONPO QUEST FOR THE FUTURE」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10111"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "雑誌",
+    "time": "",
+    "title": "「FRIDAY」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/5192"
+   }
+  ],
+  "2027-02-27": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "11:30〜12:00",
+    "title": "TOKAI RADIO「乃木坂46　岡本姫奈のおかひな時間」",
+    "members": [
+     "岡本姫奈"
+    ],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107022"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "その他",
+    "time": "",
+    "title": "舞台『テンペスト』THEATER MILANO-Za（東京）公演",
+    "members": [
+     "山下美月"
+    ],
+    "url": "https://mizukiyamashita.com/s/m16/media/detail/4647?ima=0510&year=2027&mont=02&day=27",
+    "solo": true
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "22:00～",
+    "title": "TBSラジオ「TALK ABOUT」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "8:30～",
+    "title": "エフエム山陰「日向坂46 平尾帆夏のひら砲らじお」",
+    "members": [],
+    "url": "https://www.hinatazaka46.com/s/official/media/detail/10118"
+   },
+   {
+    "g": "日向坂46",
+    "kind": "ラジオ",
+    "time": "19:00〜19:30",
+    "title": "TBSラジオ「丹生明里 HAPPY CARAVAN」",
+    "members": [
+     "丹生明里"
+    ],
+    "url": "https://akarinibu.com/s/an/media/detail/12056?ima=0539&year=2027&mont=02&day=27",
+    "solo": true
+   }
+  ],
+  "2027-02-28": [
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "18:00〜18:30",
+    "title": "文化放送「乃木坂46の「の」」",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107515"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "ラジオ",
+    "time": "20:05〜22:55",
+    "title": "NHK AM「らじらー！サンデー」",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/106124"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "テレビ",
+    "time": "24:15〜24:45",
+    "title": "テレビ東京系「乃木坂工事中」",
+    "members": [],
+    "url": "https://www.nogizaka46.com/s/n46/media/detail/107913"
+   },
+   {
+    "g": "乃木坂46",
+    "kind": "その他",
+    "time": "",
+    "title": "舞台『テンペスト』THEATER MILANO-Za（東京）公演",
+    "members": [
+     "山下美月"
+    ],
+    "url": "https://mizukiyamashita.com/s/m16/media/detail/4654?ima=0510&year=2027&mont=02&day=28",
+    "solo": true
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "19:00～",
+    "title": "文化放送「櫻坂46の『さ』」",
+    "members": [
+     "的野美青"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "ラジオ",
+    "time": "23:00～23:30",
+    "title": "ニッポン放送「櫻坂46 こちら有楽町星空放送局」",
+    "members": [
+     "小島凪紗"
+    ],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "テレビ",
+    "time": "24:50～",
+    "title": "テレビ東京「そこ曲がったら、櫻坂？」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「そこ曲がったら、櫻坂？」見逃し配信",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
+   },
+   {
+    "g": "櫻坂46",
+    "kind": "配信",
+    "time": "25:20～",
+    "title": "Lemino「ちょこさく」",
+    "members": [],
+    "url": "https://sakurazaka46.com/s/s46/media/list"
    },
    {
     "g": "日向坂46",
