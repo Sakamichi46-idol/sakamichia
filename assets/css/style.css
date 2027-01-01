@@ -878,6 +878,7 @@ html[data-theme="dark"] #advPanel.sheet-on{background:var(--card)}
 @media (prefers-reduced-motion: reduce){
   .ripple{display:none}
   .mz-choice.ok::after,.fq-tile.hit::after{animation:none}
+  .setlist-img-ph{animation:none}
   .advanced.sheet-on,#advPanel.sheet-on{animation:none}
 }
 

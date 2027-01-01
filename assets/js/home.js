@@ -164,8 +164,13 @@ function renderKv(){
     dotEls[v[idx]].classList.add("on");
     count.textContent = `${String(idx + 1).padStart(2, "0")} / ${String(v.length).padStart(2, "0")}`;
   }
-  function start(){ if (!calm && visIdx().length > 1 && !timer) timer = setInterval(() => show(idx + 1), 6000); }
+  let kvVisible = true;
+  function start(){ if (!calm && visIdx().length > 1 && !timer && !document.hidden && kvVisible) timer = setInterval(() => show(idx + 1), 6000); }
   function stop(){ if (timer){ clearInterval(timer); timer = null; } }
+  document.addEventListener("visibilitychange", () => { if (document.hidden) stop(); else start(); });
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(es => { kvVisible = es[0].isIntersecting; if (kvVisible) start(); else stop(); }, { threshold: 0.05 }).observe(box);
+  }
   function hold(){ stop(); if (resume) clearTimeout(resume); resume = setTimeout(start, 12000); }
   document.getElementById("kvPrev").addEventListener("click", () => { show(idx - 1); hold(); });
   document.getElementById("kvNext").addEventListener("click", () => { show(idx + 1); hold(); });
