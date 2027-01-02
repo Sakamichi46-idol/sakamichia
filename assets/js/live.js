@@ -237,6 +237,7 @@ async function init(){
     const open=advPanel.hidden;
     advPanel.hidden=!open;
     advToggle.setAttribute("aria-expanded", String(open));
+    advToggle.textContent=`詳細検索 ${open?"▲":"▼"}`;
     render();
   });
   // 条件をリセット：メインの絞り込み（キーワード・グループ・年）も含めてすべて初期状態に戻す
